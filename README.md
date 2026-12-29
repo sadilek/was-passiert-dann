@@ -27,9 +27,12 @@ steigen, Kuckucke rufen, und am Ende soll eine Glocke läuten oder eine Rakete s
 Einen Browser mit WebGPU: ein aktuelles Chrome oder Edge, oder Safari ab Version 26. Getestet ist das Spiel auf einem Mac (M4 Pro) und einem
 iPad Pro von 2018 mit iPadOS 26. Auf anderen Geräten kann es ruckeln oder nicht starten.
 
+**Auf dem Handy** spielst du quer. In Chrome für Android füllt das Spiel nach dem ersten Tippen den ganzen Bildschirm. Auf dem iPhone geht
+das nur als App, siehe unten.
+
 Bis zum ersten Level lädt das Spiel rund 100 bis 130 MB, danach nur, was du spielst. Nimm am besten ein WLAN.
 
-**Als App auf dem iPad:** in Safari auf „Teilen“ tippen, dann auf „Zum Home-Bildschirm“. Die App lädt alles auf einmal (rund 520 MB) und läuft
+**Als App auf iPad und iPhone:** in Safari auf „Teilen“ tippen, dann auf „Zum Home-Bildschirm“. Die App lädt alles auf einmal (rund 520 MB) und läuft
 dann auch ohne Internet.
 
 ## Selbst bauen

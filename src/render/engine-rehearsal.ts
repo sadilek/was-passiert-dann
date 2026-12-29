@@ -1,3 +1,5 @@
+import { comparedByHand } from './engine-compare.ts';
+
 /**
  * Every pipeline that the levels of one room ever need, written by tools/shader-aufnahme.ts to
  * public/tablet/shader/<room>.json, and what a stage of the second notebook needs beyond that: etappe-<NN>.json.
@@ -83,8 +85,8 @@ export class Rehearsal {
   private gone = new FinalizationRegistry<null>(() => { this.alive--; });
   private sweeping: Promise<void> | null = null;
 
-  /** From now on everything that this device creates goes through here. @param tidy see sweep() */
-  constructor(private device: GPUDevice, private tidy: boolean) {
+  /** From now on everything that this device creates goes through here. @param tidy see sweep() @param byHand see engine-compare.ts */
+  constructor(private device: GPUDevice, private tidy: boolean, readonly byHand: boolean) {
     const {
       createShaderModule, createBindGroupLayout, createPipelineLayout, createRenderPipeline, createRenderPipelineAsync, createComputePipeline, createComputePipelineAsync,
     } = device;
@@ -95,7 +97,7 @@ export class Rehearsal {
       return m;
     };
     // three uses its descriptors again, so everything is copied right away.
-    device.createShaderModule = (d) => new Draft(d.label ?? '', exact(d.code), make) as unknown as GPUShaderModule;
+    device.createShaderModule = (d) => new Draft(d.label ?? '', byHand ? comparedByHand(exact(d.code)) : exact(d.code), make) as unknown as GPUShaderModule;
     device.createBindGroupLayout = (d) => {
       const l = createBindGroupLayout.call(device, d);
       this.entries.set(l, structuredClone([...d.entries]));

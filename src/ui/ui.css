@@ -856,10 +856,24 @@ button.frankiert:hover .ico { rotate: -5deg; }
   .reiter { min-height: 0; padding-block: 0.1rem; font-size: 0.86rem; line-height: 1; min-width: 2.3rem; }
 }
 
+/* The same with the bars of the browser: 250 pixels. Fingers zoom without buttons. */
+@media (max-height: 20rem) and (min-aspect-ratio: 1/1) {
+  .blicke .lupe { display: none; }
+  .titelbild nav ul { display: grid; grid-template-columns: auto auto; column-gap: 2.6rem; }
+  #laden { gap: 0.6rem; }
+  #laden .zimmer { display: none; }
+  .geschichte, .geschichte:has(.tusche:not([hidden])), .ecke { --von: calc(var(--oben) + var(--ziel) + 0.3rem); }
+}
+
+/* A button for telephones, see src/app/vollbild.ts */
+:root:not([data-vollbild]) .btn.vollbild { display: none; }
+.titelbild .vollbild { position: absolute; top: var(--oben); right: var(--rand); background: rgb(17 24 34 / 0.8); }
+
 /* Upright a telephone is too narrow for the table */
 #drehen { display: none; position: fixed; inset: 0; z-index: 50; place-content: center; justify-items: center; gap: 0.8rem; padding: 2rem; text-align: center; background: var(--papier); color: var(--tinte); }
 #drehen svg { width: 9rem; height: 9rem; fill: none; stroke: currentColor; stroke-width: 0.8; stroke-linecap: round; stroke-linejoin: round; margin-bottom: 0.6rem; }
 #drehen strong { font: 400 2.4rem/1.1 var(--titel); }
+#drehen .taste { margin-top: 1rem; font-size: 1.2rem; }
 @media (max-width: 30rem) and (orientation: portrait) and (pointer: coarse) {
   :root:not([data-ohne-ui]) #drehen { display: grid; }
   dialog:not(.film) { display: none !important; }

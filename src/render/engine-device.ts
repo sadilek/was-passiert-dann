@@ -1,6 +1,12 @@
 import * as THREE from 'three/webgpu';
 import type { N } from './engine-tsl.ts';
 
+/** Has three write its usual shaders for shadows on Android as well, see engine-compare.ts. Call it before anything is drawn. */
+export function trustCompare(renderer: THREE.WebGPURenderer): void {
+  const known = (renderer.backend as N)._compatibility;
+  if (known) known[THREE.Compatibility.TEXTURE_COMPARE] = true;
+}
+
 /** What every WebGPU device has to offer. The tablet offers no more (docs/IPAD.md), so nobody may ask for more. */
 const LIMIT = 16;
 /** From here on the next feature of a material could be the one that breaks it. */

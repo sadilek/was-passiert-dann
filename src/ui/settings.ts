@@ -1,4 +1,5 @@
 import { installiert, version } from '../app/index.ts';
+import { imVollbild, vollbild, vollbildGeht } from '../app/vollbild.ts';
 import { zuhause } from '../app/zuhause.ts';
 import { geraet } from '../game/geraet.ts';
 import type { QualitySetting, Save, Settings, VolumeKind } from '../game/save.ts';
@@ -61,16 +62,10 @@ export function openSettings(host: SettingsHost): void {
     sound.ui('klick');
     changed();
   } });
-  // Installed on the home screen it has no frame that could go away.
-  const app = matchMedia('(display-mode: standalone)').matches;
-  const full = () => document.fullscreenElement !== null;
-  const fullscreen = document.fullscreenEnabled && !app ? button({
-    icon: 'vollbild', label: full() ? 'Vollbild verlassen' : 'Vollbild', class: 'taste', on: () => {
-      void (full() ? document.exitFullscreen() : document.documentElement.requestFullscreen()).then(() => {
-        fullscreen!.querySelector('span')!.textContent = full() ? 'Vollbild verlassen' : 'Vollbild';
-      }, () => undefined);
-    },
-  }) : null;
+  const word = () => (imVollbild() ? 'Vollbild verlassen' : 'Vollbild');
+  const fullscreen = vollbildGeht() ? button({ icon: 'vollbild', label: word(), class: 'taste vollbild', on: () => {
+    void vollbild(!imVollbild()).then(() => { fullscreen!.querySelector('span')!.textContent = word(); });
+  } }) : null;
   // On the home screen there is no address to add `?messlauf` to.
   const build = h('p', { class: 'fein' }, geraet() === 'tablet' && zuhause() && button({ label: 'Gerät messen', class: 'verweis', on: () => {
     host.save.flush();

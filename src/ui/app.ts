@@ -27,7 +27,7 @@ import type { Page } from './dialog.ts';
 import { button, clamp, finger, h, wait } from './dom.ts';
 import { filmAvailable, playFilm, warmFilm } from './film.ts';
 import { Gizmo } from './gizmo.ts';
-import { Hud, installHints, SPEEDS } from './hud.ts';
+import { fullscreenButton, Hud, installHints, SPEEDS } from './hud.ts';
 import { icon, star, stars } from './icons.ts';
 import type { IconName } from './icons.ts';
 import { openJournal } from './journal.ts';
@@ -525,7 +525,7 @@ export class App {
         item('Einstellungen', null, () => this.openSettings()),
         filmAvailable() && item('Vorspann ansehen', null, () => void this.playFilm()),
       )),
-      this.road,
+      this.road, fullscreenButton(),
     );
   }
 

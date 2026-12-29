@@ -13,7 +13,8 @@ import { Lighting } from './engine-lighting.ts';
 import { Coarser } from './engine-lod.ts';
 import { LightPool } from './engine-lights.ts';
 import { CardClock } from './engine-clock.ts';
-import { discard, forget, freeAfterUpload, keepShapes, MemoryMeter, settled, watchLimits } from './engine-device.ts';
+import { compareByHand } from './engine-compare.ts';
+import { discard, forget, freeAfterUpload, keepShapes, MemoryMeter, settled, trustCompare, watchLimits } from './engine-device.ts';
 import type { Speicher, Usage } from './engine-device.ts';
 import { Guard } from './engine-guard.ts';
 import { lean } from './engine-lean.ts';
@@ -209,6 +210,7 @@ export class Engine {
     const renderer = new THREE.WebGPURenderer({
       canvas: this.canvas, antialias: false, alpha: false, powerPreference: 'high-performance', forceWebGL: new URLSearchParams(location.search).has('webgl'),
     } as never);
+    trustCompare(renderer);
     renderer.lighting = new Lighting({ maxPointLights: 16, maxDirectionalLights: 2, maxSpotLights: 2, maxHemisphereLights: 1 }) as never;
     renderer.shadowMap.enabled = true; // our own shadow node still needs the switch
     renderer.toneMapping = THREE.NoToneMapping;
@@ -219,7 +221,7 @@ export class Engine {
     const { device } = renderer.backend as N;
     const tablet = geraet() === 'tablet';
     if (tablet && !renderer.hasFeature('texture-compression-astc')) ohneAstc();
-    this.rehearsal = device ? new Rehearsal(device, tablet) : null;
+    this.rehearsal = device ? new Rehearsal(device, tablet, compareByHand(device)) : null;
     this.submitter = device && tablet ? new Submitter(device, (renderer.backend as N).context, new URLSearchParams(location.search).get('abgabe') !== 'sofort') : null;
     this.dynamic.sparing = tablet;
     if (tablet) leanVaryings(renderer);

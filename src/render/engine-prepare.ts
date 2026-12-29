@@ -1,6 +1,8 @@
 import * as THREE from 'three/webgpu';
 import type { Stufe } from '../app/zimmer.ts';
 import { geraet } from '../game/geraet.ts';
+import { compareByHand } from './engine-compare.ts';
+import type { Start } from './engine-prepare.worker.ts';
 import { build } from './engine-rehearsal.ts';
 import type { Piece, RecordedPipeline, Recording } from './engine-rehearsal.ts';
 import { T } from './engine-tsl.ts';
@@ -53,7 +55,7 @@ async function inThread(device: GPUDevice): Promise<Workshop | null> {
       open.delete(data.id);
       data.error ? job?.reject(new Error(data.error)) : job?.resolve();
     };
-    worker.postMessage([...device.features]);
+    worker.postMessage({ features: [...device.features] as GPUFeatureName[], byHand: compareByHand(device) } satisfies Start);
   });
   if (!ready) {
     worker.terminate();

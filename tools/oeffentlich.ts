@@ -1,6 +1,6 @@
 /**
- * Checks the game as a visitor of the public page gets it (docs/VEROEFFENTLICHEN.md), on a computer and in the browser of a
- * tablet: it starts, loads nothing ahead, sends nothing, asks no other server, and every message in the console is a failure.
+ * Checks the game as a visitor of the public page gets it (docs/VEROEFFENTLICHEN.md), on a computer, in the browser of a
+ * tablet and on an Android telephone (for which three.js writes shaders of its own, see src/render/engine-compare.ts): it starts, loads nothing ahead, sends nothing, asks no other server, and every message in the console is a failure.
  *
  *   npx tsx tools/oeffentlich.ts dist      a build, before it is published: Chrome takes a local server for sadilek.github.io
  *   npx tsx tools/oeffentlich.ts --echt    the real page
@@ -40,10 +40,10 @@ const server = live ? null : createServer(zertifikat(), (q, r) => {
 if (server) await new Promise<void>((ok) => server.listen(PORT, '127.0.0.1', () => ok()));
 let schlecht = 0;
 const sag = (gut: boolean, t: string) => { if (!gut) schlecht++; console.log(gut ? 'ok      ' : 'SCHLECHT', t); };
-for (const art of (process.argv.includes('--nur-rechner') ? ['rechner'] : ['rechner', 'tablet'])) {
+for (const art of (process.argv.includes('--nur-rechner') ? ['rechner'] : ['rechner', 'tablet', 'telefon'])) {
   bytes = 0; let netz = 0;
   const b = await chromium.launch({ channel: 'chrome', headless: true, args: ['--enable-unsafe-webgpu', '--use-angle=metal', '--ignore-gpu-blocklist', '--mute-audio', ...(live ? [] : ['--ignore-certificate-errors', `--host-resolver-rules=MAP sadilek.github.io:443 127.0.0.1:${PORT}`])] });
-  const c = await b.newContext({ ignoreHTTPSErrors: !live, viewport: art === 'tablet' ? { width: 1366, height: 1024 } : { width: 1600, height: 900 }, hasTouch: art === 'tablet', ...(art === 'tablet' ? { userAgent: 'Mozilla/5.0 (iPad; CPU OS 26_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/26.0 Mobile/15E148 Safari/604.1' } : {}) });
+  const c = await b.newContext({ ignoreHTTPSErrors: !live, viewport: { rechner: { width: 1600, height: 900 }, tablet: { width: 1366, height: 1024 }, telefon: { width: 850, height: 246 } }[art]!, hasTouch: art !== 'rechner', ...(art === 'telefon' ? { screen: { width: 891, height: 411 }, isMobile: true, deviceScaleFactor: 2, userAgent: 'Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/146.0.0.0 Mobile Safari/537.36' } : {}), ...(art === 'tablet' ? { userAgent: 'Mozilla/5.0 (iPad; CPU OS 26_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/26.0 Mobile/15E148 Safari/604.1' } : {}) });
   const p = await c.newPage(), meldungen: string[] = [];
   p.on('console', (m) => ['error', 'warning'].includes(m.type()) && meldungen.push(m.text().slice(0, 300)));
   p.on('pageerror', (e) => meldungen.push(`pageerror ${e.message}`));
@@ -55,6 +55,11 @@ for (const art of (process.argv.includes('--nur-rechner') ? ['rechner'] : ['rech
   sag(true, `${art}: geladen nach ${((Date.now() - t0) / 1000).toFixed(1)} s, ${(bytes / 1e6 || netz / 1e6).toFixed(0)} MB`);
   await p.screenshot({ path: join(bilder, `${art}-1-start.png`) });
   if (await p.locator('#laden.bereit button').count()) await p.locator('#laden.bereit button').first().click();
+  if (art === 'telefon') {
+    // Playwright's own questions count as a gesture, so the film may have begun by itself. Any tap will do, also on the film.
+    await p.touchscreen.tap(200, 120);
+    sag(await p.waitForFunction(() => document.fullscreenElement, undefined, { timeout: 5000 }).then(() => true, () => false), 'telefon: füllt nach dem ersten Tippen den Bildschirm');
+  }
   await p.waitForTimeout(2500);
   await p.screenshot({ path: join(bilder, `${art}-2-film.png`) });
   await p.keyboard.press('Escape'); await p.waitForTimeout(4000);

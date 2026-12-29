@@ -540,6 +540,20 @@ npx tsx tools/ipad/mac.ts && npm run heimnetz -- --aus pipeline/cache/ipad/mac -
 - Der Spielstand liegt auf dem Gerät und übersteht Neustart und Update. Löschen nur mit Nachfrage.
 - Ton beginnt nach der ersten Berührung und kommt nach Anruf, Sperre und App-Wechsel zurück. Im Hintergrund ruht alles.
 
+### Telefone
+
+- Telefone bekommen die Tablet-Dateien und eine eigene Anordnung ab 480 Punkten Höhe abwärts, eine zweite ab 320 (`ui.css`, ganz unten).
+- Im Browser bleiben quer nur rund 250 Punkte Höhe. Deshalb füllt das Spiel auf Telefonen beim ersten Tippen den Bildschirm und
+  stellt sich quer (`src/app/vollbild.ts`). Wer das verlässt, wird nicht wieder hineingeschickt; ein Knopf führt zurück. Das iPhone
+  kennt kein Vollbild für Webseiten, dort hilft nur der Home-Bildschirm.
+- `display-mode: fullscreen` gilt auch für ein so gefülltes Browserfenster. Ob das Spiel als App läuft, wird deshalb nur beim Start
+  gefragt (`installiert()`), sonst lüde es ungefragt alles vor.
+- **Android bekommt von three.js andere Schatten-Shader.** Adreno-Grafikchips rechnen den Vergleich mit der Schattenkarte falsch, three
+  meidet ihn deshalb auf ganz Android und schreibt für unsere Abfragen dann ungültigen Code: Tisch und Teile fehlten (29.12.2026,
+  Pixel 7 Pro). Das Spiel verlangt jetzt überall dieselben Shader, und außer auf Mali-Chips rechnet eine eigene Funktion den
+  Vergleich nach (`src/render/engine-compare.ts`, zum Ausprobieren `?vergleich=hand`).
+- Geprüft wird das mit `tools/oeffentlich.ts` (Durchgang „telefon“). Es genügt die Kennung eines Android-Browsers auf dem Mac.
+
 ## Der Tablet-Satz (`npm run tablet`)
 
 `pipeline/tablet.ts` macht aus den fertigen Dateien die kleine Fassung und prüft am Ende die Budgets. Es nimmt nur, was sich

@@ -74,16 +74,15 @@ export async function neueVersionNehmen(): Promise<void> {
   location.reload();
 }
 
+/** Started from the home screen. Settled at the start: a page that fills the screen later looks just the same to `display-mode`. */
+const VOM_HOME_BILDSCHIRM = typeof matchMedia !== 'undefined' && typeof navigator !== 'undefined'
+  && ((navigator as { standalone?: boolean }).standalone === true || matchMedia('(display-mode: standalone), (display-mode: fullscreen)').matches);
+export const installiert = (): boolean => VOM_HOME_BILDSCHIRM;
+
 const hinweis = new Wert(kannInstallieren());
 /** Safari on the iPad, not yet on the home screen: worth a hint „Teilen → Zum Home-Bildschirm“. */
 export const installierbar = hinweis.get;
 export const onInstallierbar = hinweis.on;
-
-/** Started from the home screen. */
-export function installiert(): boolean {
-  if (typeof navigator === 'undefined') return false;
-  return (navigator as { standalone?: boolean }).standalone === true || matchMedia('(display-mode: standalone), (display-mode: fullscreen)').matches;
-}
 
 function kannInstallieren(): boolean {
   if (typeof navigator === 'undefined' || !('standalone' in navigator)) return false; // only Safari's engine on iOS has it

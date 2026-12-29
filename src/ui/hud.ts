@@ -1,3 +1,4 @@
+import { vollbild } from '../app/vollbild.ts';
 import { getPart } from '../sim/index.ts';
 import type { LevelDef } from '../sim/index.ts';
 import { button, clamp, h, replay } from './dom.ts';
@@ -25,6 +26,9 @@ export interface HudHost {
   above(): void;
 }
 export const SPEEDS: [number, string, string][] = [[0.25, '¼', 'Viertel Tempo'], [0.5, '½', 'Halbes Tempo'], [1, '1', 'Normales Tempo'], [2, '2', 'Doppeltes Tempo']];
+
+/** Only to be seen on a telephone, as long as the browser takes up half of the height (src/app/vollbild.ts). */
+export const fullscreenButton = (): HTMLButtonElement => button({ icon: 'vollbild', name: 'Vollbild', class: 'btn vollbild', on: () => void vollbild() });
 
 /** Pixels between the line above the shelf and whatever it makes way for. */
 const CLEAR = 8;
@@ -68,7 +72,7 @@ export class Hud {
     this.top.append(
       button({ icon: 'tagebuch', name: 'Tagebuch', class: 'btn frei', on: () => host.journal() }), this.task,
       h('div', { class: 'werkzeug', role: 'toolbar', 'aria-label': 'Aufbau' }, this.undoB, this.redoB, this.clearB),
-      h('div', { class: 'werkzeug' }, this.hintB, this.roomB, this.boxB, button({ icon: 'einstellungen', name: 'Einstellungen', on: () => host.settings() })),
+      h('div', { class: 'werkzeug' }, this.hintB, this.roomB, this.boxB, fullscreenButton(), button({ icon: 'einstellungen', name: 'Einstellungen', on: () => host.settings() })),
     );
     new ResizeObserver(() => this.fit()).observe(this.task);
     this.aboveB = button({ icon: 'oben', name: 'Von oben', key: 'A', on: () => host.above() });

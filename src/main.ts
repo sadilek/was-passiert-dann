@@ -1,6 +1,7 @@
 import { Farben } from './app/farben.ts';
 import { eingerichtet, erstesMal, starteApp, startetNicht, wechsleBeimStart, zimmerDa } from './app/index.ts';
 import { karteDa, zurueck } from './app/rueckkehr.ts';
+import { vollbildBeimTippen } from './app/vollbild.ts';
 import { beginneSpur } from './app/vorfall.ts';
 import { geraet } from './game/geraet.ts';
 import { Save } from './game/save.ts';
@@ -39,6 +40,7 @@ if (query.has('messlauf')) {
 /** A level that the system threw the player out of. */
 const thrown = withUi ? zurueck() : null, ort = wanted ? null : thrown;
 if (withUi && !dev) beginneSpur();
+if (withUi) vollbildBeimTippen();
 if (withUi && !dev && ort === null) await wechsleBeimStart();
 
 class NoGpu extends Error {}

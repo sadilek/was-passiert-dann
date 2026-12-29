@@ -9,6 +9,7 @@
  *   --cam tx,ty,tz,azimuth,polar,distance   camera (degrees, metres)
  *   --size 1600x900   --settle 60 (frames rendered before each shot, for temporal effects)   --eval 'js in page'
  *   --geraet tablet   iPad Pro 12.9″: tablet files and quality, 1366×1024 at 2×; portrait with --size 1024x1366
+ *   --query vergleich=hand   more switches of the page (src/main.ts)
  *   --url http://127.0.0.1:5173   use a running dev server instead of starting one
  */
 import { mkdirSync } from 'node:fs';
@@ -46,7 +47,7 @@ try {
     code = 1;
     console.log(`[pageerror] ${e.message}`);
   });
-  await page.goto(new URL(geraet ? `?dev&entwurf&geraet=${geraet}` : '?dev&entwurf', url).href);
+  await page.goto(new URL(`?dev&entwurf${geraet ? `&geraet=${geraet}` : ''}${opt('query') ? `&${opt('query')}` : ''}`, url).href);
   await page.waitForFunction('window.__game?.ready', undefined, { timeout: 90_000 });
   // Functions run in the page; `g` is window.__game (see src/game/devapi.ts).
   const g = <T,>(js: string) => page.evaluate(`(async () => { const g = window.__game; return ${js} })()`) as Promise<T>;
