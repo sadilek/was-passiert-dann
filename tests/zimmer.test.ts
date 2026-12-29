@@ -1,6 +1,6 @@
 import { existsSync, readdirSync, readFileSync, statSync } from 'node:fs';
 import { describe, expect, it } from 'vitest';
-import { ERSTE_LADUNG, satzVon } from '../src/app/build.ts';
+import { ERSTE_LADUNG, NEBENBEI, satzVon } from '../src/app/build.ts';
 import { neueTeile, nochNicht } from '../src/app/lieferung.ts';
 import { NUR_MESSLAUF } from '../src/app/verzeichnis.ts';
 import { reihenfolge, stufeVon, ZIMMER } from '../src/app/zimmer.ts';
@@ -73,7 +73,7 @@ describe('Band 2 kommt hinter den fünf Räumen', () => {
 function mitgeliefert(geraet: 'tablet' | 'rechner'): { pfad: string; bytes: number }[] {
   const alle = readdirSync('public', { recursive: true, withFileTypes: true }).filter((e) => e.isFile() && !e.name.startsWith('.')).map((e) => `${e.parentPath}/${e.name}`.slice('public/'.length));
   const da = new Set(alle), spaeter = nochNicht();
-  const files = alle.filter((f) => !ueberfluessig('mix', f, (x) => da.has(x)) && !spaeter(f) && !f.startsWith('envs/_test/') && !f.startsWith('tablet/envs/_test/') && !f.startsWith(NUR_MESSLAUF) && !f.startsWith('symbole/start-'));
+  const files = alle.filter((f) => !ueberfluessig('mix', f, (x) => da.has(x)) && !spaeter(f) && !f.startsWith('envs/_test/') && !f.startsWith('tablet/envs/_test/') && !f.startsWith(NUR_MESSLAUF) && !NEBENBEI.test(f));
   const satz = satzVon(files), fremd = geraet === 'tablet' ? 2 : 1;
   return files.filter((f) => satz(f) !== fremd).map((pfad) => ({ pfad, bytes: statSync(`public/${pfad}`).size }));
 }

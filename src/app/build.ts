@@ -14,6 +14,8 @@ const GROESSTE = 100e6, ALLES = 1e9;
  * notebook. It must not grow with it. Checked by tests/zimmer.test.ts (without the program) and tools/ipad/mac.ts.
  */
 export const ERSTE_LADUNG = { tablet: 127.8, rechner: 95.9, programm: 6.7 };
+/** Published next to the game, never loaded by it: start pictures (iPadOS fetches them when the app is installed), the picture for links, the README's video. */
+export const NEBENBEI = /^symbole\/(start-|vorschau)|^video\//;
 const WELTEN = ['werkstatt', 'dachboden', 'kueche', 'labor', 'sternwarte'];
 
 /** Not imported directly: the dev server restarts whenever something changes that its configuration imports, and that would be every level. */
@@ -114,7 +116,7 @@ export function verzeichnis(out: string): Verzeichnis {
     const { size } = statSync(join(out, f));
     total += size;
     if (size > GROESSTE) throw new Error(`${f} ist größer als 100 MB`);
-    if (/^symbole\/(start-|vorschau)|^video\//.test(f)) continue; // fetched by iPadOS when the app is installed, and by whoever shows a link to the game
+    if (NEBENBEI.test(f)) continue;
     if (f.startsWith(NUR_MESSLAUF)) continue;
     dateien[f] = [createHash('sha256').update(readFileSync(join(out, f))).digest('hex').slice(0, 16), size, satz(f)];
   }
