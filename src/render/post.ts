@@ -39,6 +39,8 @@ export class Look {
   readonly fade = T.uniform(1);
   readonly outlineColor = T.uniform(new THREE.Color(1, 0.8, 0.4));
   readonly outline = T.uniform(0);
+  /** The part of the picture that the mask of the outline shows: left, top, width, height, from 0 to 1. */
+  readonly outlineBox = T.uniform(new THREE.Vector4(0, 0, 1, 1));
   /** Frame counter for noise that has to change every frame. */
   readonly frame = T.uniform(0);
 }

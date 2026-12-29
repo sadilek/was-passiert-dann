@@ -90,14 +90,17 @@ export function filmic({ image, blurred, glow, look, outlineMask, sharpen }: Fil
 
     const o = develop(c, look.contrast, look.saturation, look.lift).toVar();
 
-    // Outline of the hovered or selected part: a constant width in screen space, brighter than the scene, never bloomed.
-    T.If(look.outline.greaterThan(0), () => {
-      const m = T.texture(outlineMask, uv).r.toVar();
+    // Outline of the hovered or selected part: a constant width in screen space, brighter than the scene, never bloomed. Only
+    // where the mask is, a small square around the part: thirteen lookups for every pixel would be felt on a tablet.
+    const at = uv.sub(look.outlineBox.xy).div(look.outlineBox.zw).toVar();
+    const beside = at.sub(0.5).abs();
+    T.If(look.outline.greaterThan(0).and(beside.x.max(beside.y).lessThan(0.5)), () => {
+      const m = T.texture(outlineMask, at).level(0).r.toVar();
       const ring = T.float(0).toVar();
-      const r = T.screenSize.y.div(1080).mul(2.1).max(1.4).toVar();
+      const r = px.div(look.outlineBox.zw).mul(T.screenSize.y.div(1080).mul(2.1).max(1.4)).toVar();
       for (let i = 0; i < 12; i++) {
         const t = (i / 12) * Math.PI * 2;
-        ring.assign(ring.max(T.texture(outlineMask, uv.add(px.mul(r).mul(T.vec2(Math.cos(t), Math.sin(t))))).r));
+        ring.assign(ring.max(T.texture(outlineMask, at.add(r.mul(T.vec2(Math.cos(t), Math.sin(t))))).level(0).r));
       }
       const edge = ring.sub(m).clamp(0, 1).toVar();
       o.assign(T.mix(o, look.outlineColor, edge.mul(look.outline).mul(0.92)));

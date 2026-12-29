@@ -552,7 +552,12 @@ npx tsx tools/ipad/mac.ts && npm run heimnetz -- --aus pipeline/cache/ipad/mac -
   meidet ihn deshalb auf ganz Android und schreibt für unsere Abfragen dann ungültigen Code: Tisch und Teile fehlten (29.12.2026,
   Pixel 7 Pro). Das Spiel verlangt jetzt überall dieselben Shader, und außer auf Mali-Chips rechnet eine eigene Funktion den
   Vergleich nach (`src/render/engine-compare.ts`, zum Ausprobieren `?vergleich=hand`).
-- Geprüft wird das mit `tools/oeffentlich.ts` (Durchgang „telefon“). Es genügt die Kennung eines Android-Browsers auf dem Mac.
+- Mit einem markierten Teil ruckelte der Schwenk (Pixel 7 Pro, 29.12.2026). Die Auflösung ist so gewählt, dass die Grafikkarte
+  gerade mitkommt, und der goldene Umriss kam obendrauf: eine Maske so groß wie das Bild und dreizehn Abfragen für jeden Bildpunkt.
+  Jetzt liegt die Maske als kleines Quadrat um das Teil (`src/render/engine-outline.ts`), und nur dort wird abgefragt. Auf dem Mac
+  sank der Aufschlag je Bild in den Levels 1 und 12 von bis zu 0,45 auf rund 0,1 ms, bei 2 bis 4,5 ms Grafikzeit; in Level 60 ging
+  der Unterschied in den Schwankungen unter. Am Gerät ist die Wirkung nicht gemessen.
+- Schatten und Vollbild prüft `tools/oeffentlich.ts` (Durchgang „telefon“). Es genügt die Kennung eines Android-Browsers auf dem Mac.
 
 ## Der Tablet-Satz (`npm run tablet`)
 

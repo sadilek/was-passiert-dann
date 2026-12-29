@@ -47,6 +47,9 @@ export class Gizmo {
   private spotFor = '';
   /** "Left" and "right" are those of the ball. On screen that may be anywhere: arrows show it, and turn with the camera. */
   private arrows: { el: HTMLElement; label: HTMLElement; side: number; angle: number }[] = [];
+  private rem = 0;
+  /** When a place for the plate was last looked for. */
+  private looked = 0;
   private dragging = false;
   /** Degrees between the running direction and the knob on the ring. */
   private aside = 0;
@@ -55,6 +58,7 @@ export class Gizmo {
     private stage: Stage, private editor: Editor,
     private host: { report(r: EditResult): void; free(): { top: number; bottom: number; sides: Cover[]; papers: Cover[] }; did(w: 'gedreht' | 'gehoben' | 'geloescht' | 'gesetzt'): void },
   ) {
+    addEventListener('resize', () => (this.rem = 0)); // it depends on the height, see ui.css
     this.svg.setAttribute('class', 'ring');
     this.svg.setAttribute('aria-hidden', 'true');
     this.ringBack.setAttribute('class', 'dunkel');
@@ -245,16 +249,16 @@ export class Gizmo {
     const far = p?.part === 'hoerrohr' ? paramsOf(p)['weite'] as number : 0;
     const s = this.editor.session;
     const loud = far ? [...s.level.fixed, ...s.placements].filter((o) => LOUD.has(o.part) && Math.hypot(o.x - p!.x, o.z - p!.z) <= far + 0.005) : [];
-    this.range.setAttribute('d', far ? circle(this.stage, p!.x, 0.002, p!.z, far) : '');
-    this.heard.setAttribute('d', loud.map((o) => circle(this.stage, o.x, o.y + 0.002, o.z, 0.016)).join(''));
+    trace(this.range, far ? circle(this.stage, p!.x, 0.002, p!.z, far) : '');
+    trace(this.heard, loud.map((o) => circle(this.stage, o.x, o.y + 0.002, o.z, 0.016)).join(''));
   }
 
   /** Straight down from the part to the first thing below it; from a magnet, straight down from its head. */
   private plumb(part: Placement, group: readonly Placement[] = []): void {
     const p = part.part === 'magnet' ? { ...part, y: part.y + MAGNET.pole } : part;
     if (!(getPart(p.part).floating || p !== part) || p.y < 0.001) {
-      this.stem.setAttribute('d', '');
-      this.mark.setAttribute('d', '');
+      trace(this.stem, '');
+      trace(this.mark, '');
       return;
     }
     const s = this.editor.session;
@@ -263,11 +267,11 @@ export class Gizmo {
     const o = all.find((q) => q.id === hit.id);
     const from = this.stage.project(p);
     const to = this.stage.project({ x: p.x, y: hit.y, z: p.z });
-    this.stem.setAttribute('d', `M${from.x.toFixed(1)} ${from.y.toFixed(1)}L${to.x.toFixed(1)} ${to.y.toFixed(1)}`);
+    trace(this.stem, `M${from.x.toFixed(1)} ${from.y.toFixed(1)}L${to.x.toFixed(1)} ${to.y.toFixed(1)}`);
     // Something that catches is marked as a whole, everything else only where it is hit.
     const catches = o !== undefined && CATCHES.has(o.part);
     const [at, r] = catches ? [o, extent(o).radius] : [p, 0.022];
-    this.mark.setAttribute('d', circle(this.stage, at.x, hit.y + 0.002, at.z, r));
+    trace(this.mark, circle(this.stage, at.x, hit.y + 0.002, at.z, r));
     this.mark.classList.toggle('faengt', catches);
   }
 
@@ -286,8 +290,8 @@ export class Gizmo {
       const f = (x: number, y: number) => `${x.toFixed(1)} ${y.toFixed(1)}`;
       d = `M${pts.map((o) => f(o.x, o.y)).join('L')}M${f(e.x - ux - uy * 0.62, e.y - uy + ux * 0.62)}L${f(e.x, e.y)}L${f(e.x - ux + uy * 0.62, e.y - uy - ux * 0.62)}`;
     }
-    this.flight.setAttribute('d', d);
-    this.flightBack.setAttribute('d', d);
+    trace(this.flight, d);
+    trace(this.flightBack, d);
     return highest;
   }
 
@@ -306,9 +310,11 @@ export class Gizmo {
       return;
     }
     const p = visible ? this.editor.get(this.editor.selected) : undefined;
+    // Asked before anything is written, or the browser would have to lay out the page twice per frame.
+    const free = p && this.host.free();
     const highest = this.fly(p);
     this.listen(p);
-    if (!p) {
+    if (!p || !free) {
       this.hide();
       return;
     }
@@ -326,12 +332,11 @@ export class Gizmo {
     const a = (p.yaw * Math.PI) / 180;
     const at = (ang: number, rad: number) => this.stage.project({ x: p.x + Math.cos(ang) * rad, y: p.y + 0.002, z: p.z - Math.sin(ang) * rad });
     const d = circle(this.stage, p.x, p.y + 0.002, p.z, r);
-    this.ring.setAttribute('d', d);
-    this.ringBack.setAttribute('d', d);
+    trace(this.ring, d);
+    trace(this.ringBack, d);
     const head = this.stage.project({ ...p, y: top });
     this.plumb(p);
-    const rem = parseFloat(getComputedStyle(document.documentElement).fontSize);
-    const free = this.host.free();
+    const rem = this.rem ||= parseFloat(getComputedStyle(document.documentElement).fontSize);
     const hull = convex(corners(p).map((c) => this.stage.project(c)));
     // From the middle of a knob to the outline of the part: a finger on the knob must not cover it.
     const knob = (finger() ? 26 : 1.15 * rem) + 4;
@@ -344,7 +349,7 @@ export class Gizmo {
     const pointed = !this.turnKnob.hidden && def.category !== 'bau';
     const ahead = RECEIVES.has(p.part) ? a + Math.PI : a;
     const tip = [at(ahead, r * 1.24), at(ahead + 0.17, r * 1.03), at(ahead - 0.17, r * 1.03)] as const;
-    this.front.setAttribute('d', pointed ? `M${tip.map((q) => `${q.x.toFixed(1)} ${q.y.toFixed(1)}`).join('L')}Z` : '');
+    trace(this.front, pointed ? `M${tip.map((q) => `${q.x.toFixed(1)} ${q.y.toFixed(1)}`).join('L')}Z` : '');
     if (!this.dragging && !this.turnKnob.hidden) {
       const spot = (off: number) => at(ahead + (off * Math.PI) / 180, r);
       const room = (off: number): number => {
@@ -401,8 +406,11 @@ export class Gizmo {
     // Chosen once for every place of the part, so that the plate does not jump about while the camera moves.
     const pose = [p.id, p.x, p.y, p.z, p.yaw, w, free.papers.length].join();
     const now = place(this.spot);
-    if (pose !== this.spotFor || now.off > 0.4 * rem || buried(now) > 0.02) {
+    const time = performance.now();
+    // On a telephone there may be no good place at all, and looking for one in every frame would be felt.
+    if (pose !== this.spotFor || (time - this.looked > 250 && (now.off > 0.4 * rem || buried(now) > 0.02))) {
       this.spotFor = pose;
+      this.looked = time;
       const s = this.editor.session;
       const others = [...s.level.fixed, ...s.placements].filter((o) => o.id !== p.id).map((o) => this.stage.screenBox(o));
       const covers = (c: { x: number; y: number }): number => others.reduce((sum, o) => {
@@ -457,6 +465,11 @@ function launch(p: Placement): [number, number][] {
 const LOUD = new Set(['ballon', 'glocke', 'grammophon', 'kanone', 'knallfrosch', 'kuckucksuhr', 'rakete', 'wecker']);
 /** Parts that something is meant to fall into. */
 const CATCHES = new Set(['korb', 'trichter', 'flaschenzug', 'trampolin']);
+
+/** Only what has changed is drawn again. */
+function trace(path: SVGPathElement, d: string): void {
+  if (path.getAttribute('d') !== d) path.setAttribute('d', d);
+}
 
 /** A circle lying flat in the room, as a path on screen. */
 function circle(stage: Stage, x: number, y: number, z: number, r: number): string {

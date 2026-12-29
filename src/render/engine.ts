@@ -21,6 +21,7 @@ import { lean } from './engine-lean.ts';
 import { IconStudio } from './engine-icons.ts';
 import { applyGlassModeTo, glassMode, Hologram, settleGlass, tuneMaterial } from './engine-materials.ts';
 import { commonLayout, commonMaps, shareShader } from './engine-common.ts';
+import { Outline } from './engine-outline.ts';
 import { lineUpCamera, prepareRoom } from './engine-prepare.ts';
 import { Rehearsal } from './engine-rehearsal.ts';
 import { Submitter } from './engine-submit.ts';
@@ -55,8 +56,6 @@ const OUTLINE: Record<Style, { color: number; strength: number }> = {
 /** Share of particles per quality level. */
 const DETAIL: Record<Quality, number> = { tablet: 0.5, niedrig: 0.35, mittel: 0.65, hoch: 1, ultra: 1.4 };
 const UP = new THREE.Vector3(0, 1, 0);
-/** Meshes on this layer are drawn into the outline mask. */
-const OUTLINE_LAYER = 2;
 /** Pictures in the dark until all parts are there, see Engine.stepwise(). */
 const STEPS = 5;
 /** How much the director cares about an event. */
@@ -108,8 +107,7 @@ export class Engine {
   private outlined: { id: string; style: Style } | null = null;
   private selected: string | null = null;
   private outlineLevel = 0;
-  private mask = new THREE.RenderTarget(1, 1, { type: THREE.UnsignedByteType, format: THREE.RedFormat, depthBuffer: false, samples: 4 });
-  private maskMaterial = new THREE.MeshBasicNodeMaterial();
+  private outline = new Outline(this.look);
   private dust: THREE.Sprite | null = null;
   private pixel = T.uniform(0.0005);
   private clock = T.uniform(0);
@@ -117,7 +115,6 @@ export class Engine {
   /** Seconds since the simulation was left. */
   private idle = 0;
   private simClock: { world: SimWorld; at: number } | null = null;
-  private state: unknown;
   private fade = { now: 1, goal: 1 };
   private canvas!: HTMLCanvasElement;
   private internal = 1;
@@ -166,11 +163,6 @@ export class Engine {
     this.scene.matrixWorldAutoUpdate = false; // updated once per frame in render()
     this.camera.layers.enable(ROOM_LAYER);
     this.scene.add(this.camera, this.lights.group, this.cables.group);
-    this.maskMaterial.name = 'Umriss';
-    this.maskMaterial.color.set(0xffffff);
-    this.maskMaterial.side = THREE.DoubleSide;
-    this.maskMaterial.blending = THREE.NoBlending; // the mask has no alpha channel to blend with
-    this.mask.texture.name = 'Umriss';
     await this.boot();
     this.controls = new CameraRig(this.camera, canvas);
     this.dynamic.enabled = !query.has('dev') && query.get('dynamik') !== '0';
@@ -321,6 +313,7 @@ export class Engine {
     for (const { view } of this.views.values()) discard(view);
     this.views.clear();
     this.warmed.clear();
+    this.outline.around([]);
     if (!this.ghost) return;
     discard(this.ghost.view);
     this.ghost.root.removeFromParent();
@@ -821,7 +814,7 @@ export class Engine {
     this.lights.max = this.settings.effectLights;
     this.lights.setShadow(this.settings.lightShadow);
     this.resize();
-    this.post = new (this.settings.forward ? ForwardPipeline : PostPipeline)(this.renderer, this.scene, this.camera, this.environment, this.settings, this.internal, this.look, this.mask.texture);
+    this.post = new (this.settings.forward ? ForwardPipeline : PostPipeline)(this.renderer, this.scene, this.camera, this.environment, this.settings, this.internal, this.look, this.outline.mask.texture);
     const dust = this.environment.config?.dust;
     if (dust) this.dust = makeDust(this.environment, dust, this.settings.dust, this.clock, this.pixel);
     if (this.dust) this.scene.add(this.dust);
@@ -839,7 +832,6 @@ export class Engine {
     this.canvas.style.height = '100%';
     this.camera.aspect = innerWidth / innerHeight;
     this.camera.updateProjectionMatrix();
-    this.mask.setSize(width, height);
     this.post?.setBaseScale(scale);
   }
 
@@ -954,40 +946,20 @@ export class Engine {
 
   private applyOutline(): void {
     const { outlined } = this;
-    if (outlined) {
-      // While fading out, the old part stays in the mask; only a new target replaces it.
-      for (const [id, { view }] of this.views) {
-        for (const root of view.objects()) root.traverse((o) => {
-          if ((o as THREE.Mesh).isMesh && !o.userData['effect'] && id === outlined.id) o.layers.enable(OUTLINE_LAYER);
-          else o.layers.disable(OUTLINE_LAYER);
-        });
-      }
-      (this.look.outlineColor.value as THREE.Color).set(OUTLINE[outlined.style].color).convertLinearToSRGB();
-    }
+    if (!outlined) return; // while fading out, the old part stays in the mask; only a new target replaces it
+    this.outline.around(this.views.get(outlined.id)?.view.objects() ?? []);
+    (this.look.outlineColor.value as THREE.Color).set(OUTLINE[outlined.style].color).convertLinearToSRGB();
   }
 
   private renderOutline(dt: number): void {
     const goal = this.outlined ? OUTLINE[this.outlined.style].strength : 0;
     this.outlineLevel += (goal - this.outlineLevel) * (1 - Math.exp(-dt * 22));
-    if (this.outlineLevel < 0.01) this.outlineLevel = 0;
+    if (this.outlineLevel < 0.01) {
+      if (this.outlineLevel && !goal) this.outline.around([]);
+      this.outlineLevel = 0;
+    }
     this.look.outline.value = this.outlineLevel;
-    if (!this.outlineLevel) return;
-    const { renderer, scene, camera } = this;
-    const layers = camera.layers.mask;
-    const s = scene as unknown as { environmentNode: unknown };
-    const { environmentNode } = s;
-    this.state = (THREE.RendererUtils as N).resetRendererAndSceneState(renderer, scene, this.state);
-    const name = scene.name;
-    s.environmentNode = null;
-    scene.overrideMaterial = this.maskMaterial;
-    scene.name = 'Umriss';
-    camera.layers.set(OUTLINE_LAYER);
-    renderer.setRenderTarget(this.mask);
-    renderer.render(scene, camera);
-    camera.layers.mask = layers;
-    scene.name = name;
-    (THREE.RendererUtils as N).restoreRendererAndSceneState(renderer, scene, this.state);
-    s.environmentNode = environmentNode;
+    if (this.outlineLevel) this.outline.draw(this.renderer, this.camera, this.settings.forward ? 1024 : 2048);
   }
 
   /** Transparent PNG data URL of a part in studio lighting, for the inventory bar. */
