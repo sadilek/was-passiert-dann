@@ -4,7 +4,9 @@ Ein Knobelspiel mit Kettenreaktionen in 3D, für Kinder und alle, die gern Domin
 
 **[▶ Jetzt spielen](https://sadilek.github.io/was-passiert-dann/)** (kostenlos, ohne Anmeldung, auf Deutsch)
 
-![Sternwarte mit einer Kettenreaktion aus Laser, Spiegel, Looping, Ballon und Rakete](docs/bilder/sternwarte.webp)
+[![Video: Level 1 wird gelöst, danach Kettenreaktionen aus Küche, Dachboden, Labor und Sternwarte](docs/bilder/vorschau.webp)](https://sadilek.github.io/was-passiert-dann/video/was-passiert-dann.mp4)
+
+<sub>Alles direkt im Spiel aufgenommen. [Das ganze Video mit Ton ansehen](https://sadilek.github.io/was-passiert-dann/video/was-passiert-dann.mp4)</sub>
 
 Adele Zwirbel ist verreist, und ihre Maschinen sind halb fertig. Zwei Tagebücher verraten, was sie vorhatte. In jedem Level fehlen ein paar Teile:
 Stell sie auf den Tisch, drück auf Start und sieh zu, was dann passiert. Murmeln rollen, Dominosteine kippen, Laser schmelzen Eis, Ballons
@@ -18,7 +20,7 @@ steigen, Kuckucke rufen, und am Ende soll eine Glocke läuten oder eine Rakete s
 | | |
 |---|---|
 | ![Küche](docs/bilder/kueche.webp) | ![Labor](docs/bilder/labor.webp) |
-| ![Dachboden](docs/bilder/dachboden.webp) | ![Tagebuch](docs/bilder/tagebuch.webp) |
+| ![Sternwarte](docs/bilder/sternwarte.webp) | ![Tagebuch](docs/bilder/tagebuch.webp) |
 
 ## Was du brauchst
 

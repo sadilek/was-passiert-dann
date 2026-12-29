@@ -21,5 +21,11 @@
 
 Der Spielstand liegt nur im Browser und hängt an der Adresse. Heimnetz und öffentliche Seite haben je einen eigenen.
 
+**Video der README:** `npx tsx tools/video.ts` spielt Level 1 mit der Maus, zeigt Ausschnitte aus fünf Lösungen und schreibt
+`public/video/was-passiert-dann.mp4` (mit Ton) und `docs/bilder/vorschau.webp` (bewegt, stumm). GitHub spielt Videodateien aus dem Repo in einer
+README nicht ab, deshalb steht dort die Vorschau mit einem Verweis auf das Video.
+
+**Prüfen, wie ein Besucher das Spiel bekommt:** `npx tsx tools/oeffentlich.ts dist` vor dem Veröffentlichen, `--echt` danach.
+
 Lizenzen: `LICENSE` (Code), `LICENSE-INHALTE.md` (Inhalte), `public/lizenzen.txt` (fremde Software im fertigen Spiel, schreibt
 `npx tsx tools/lizenzen.ts`; nach jeder neuen Version einer Bibliothek laufen lassen).

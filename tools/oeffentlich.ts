@@ -71,6 +71,8 @@ for (const art of (process.argv.includes('--nur-rechner') ? ['rechner'] : ['rech
   const liz = await p.evaluate(async () => { const a = [...document.querySelectorAll('a')].find((x) => x.textContent === 'Lizenzen')!; const r = await fetch((a as HTMLAnchorElement).href); return [r.status, (await r.text()).length]; });
   sag(liz[0] === 200 && liz[1]! > 10_000, `${art}: Lizenzen ${liz}`);
   const p2 = await c.newPage(); p2.on('pageerror', (e) => meldungen.push(`pageerror ${e.message}`)); p2.on('console', (m) => m.type() === 'error' && meldungen.push(m.text().slice(0, 300)));
+  // Leaving, the game frees its graphics memory, and three.js complains about a clock that it was just reading.
+  p.removeAllListeners('console');
   await p.close();
   await p2.goto(`${SEITE}?level=14&alle=1`);
   await p2.waitForFunction(() => !document.querySelector('#laden') || document.querySelector('#laden.fertig'), undefined, { timeout: 180_000 });

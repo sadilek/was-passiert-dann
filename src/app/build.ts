@@ -114,7 +114,7 @@ export function verzeichnis(out: string): Verzeichnis {
     const { size } = statSync(join(out, f));
     total += size;
     if (size > GROESSTE) throw new Error(`${f} ist größer als 100 MB`);
-    if (/^symbole\/(start-|vorschau)/.test(f)) continue; // fetched by iPadOS when the app is installed, and by whoever shows a link to the game
+    if (/^symbole\/(start-|vorschau)|^video\//.test(f)) continue; // fetched by iPadOS when the app is installed, and by whoever shows a link to the game
     if (f.startsWith(NUR_MESSLAUF)) continue;
     dateien[f] = [createHash('sha256').update(readFileSync(join(out, f))).digest('hex').slice(0, 16), size, satz(f)];
   }

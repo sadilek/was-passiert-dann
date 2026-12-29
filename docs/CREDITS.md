@@ -201,3 +201,8 @@ Haus, Figur, Tagebuch und Wäsche sind selbst modelliert (`pipeline/film/`).
 - Schrift: Titel in Federo (siehe „Schriften“). Beschriftungen auf Lieferwagen, Toaster, Knallfrosch und Rakete sind aus dem
   Spiel eingesetzt (`pipeline/film_plus/schild.py`).
 <!-- /film:plus -->
+
+## Video und Bilder der README
+
+`public/video/was-passiert-dann.mp4`, `docs/bilder/*.webp` und `public/symbole/vorschau.jpg`: Aufnahmen des Spiels selbst
+(`tools/video.ts`, `tools/shot.ts`), Musik und Geräusche wie im Spiel (Fassung `plus`, siehe „Ton und Musik“).
