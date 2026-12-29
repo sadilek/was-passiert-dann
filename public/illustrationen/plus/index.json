@@ -1,0 +1,922 @@
+{
+ "level-01": {
+  "datei": "level-01.webp",
+  "breite": 1200,
+  "hoehe": 900,
+  "alt": "Eine Reihe Dominosteine mit einer Lücke in der Mitte, dahinter eine kleine Messingglocke."
+ },
+ "level-02": {
+  "datei": "level-02.webp",
+  "breite": 1200,
+  "hoehe": 900,
+  "alt": "Eine Kugelbahn endet hoch in der Luft. Die Murmel zögert an der Kante, der Korb steht unten daneben."
+ },
+ "level-03": {
+  "datei": "level-03.webp",
+  "breite": 1200,
+  "hoehe": 900,
+  "alt": "Eine Mauer aus Holzklötzen verdeckt die Glocke. Davor liegt eine Stahlkugel, daneben ein Winkelmesser an einer Bande."
+ },
+ "level-04": {
+  "datei": "level-04.webp",
+  "breite": 1200,
+  "hoehe": 900,
+  "alt": "Eine einzige Stahlkugel liegt auf einem Holzklotz. Links wartet eine Glocke, rechts ein Korb."
+ },
+ "level-05": {
+  "datei": "level-05.webp",
+  "breite": 1200,
+  "hoehe": 900,
+  "alt": "Eine Balkenwaage: links zieht die Bowlingkugel die Schale auf den Boden, rechts oben schwebt eine Murmel."
+ },
+ "level-06": {
+  "datei": "level-06.webp",
+  "breite": 1200,
+  "hoehe": 900,
+  "alt": "Ein Eisengewicht hängt an einem dünnen Faden genau über einer Walnuss im Eierbecher."
+ },
+ "level-07": {
+  "datei": "level-07.webp",
+  "breite": 1200,
+  "hoehe": 900,
+  "alt": "Ein Gummiball liegt auf einem Trampolin vor einer hohen Kiste. Dahinter schaut der Korb hervor."
+ },
+ "level-08": {
+  "datei": "level-08.webp",
+  "breite": 1200,
+  "hoehe": 900,
+  "alt": "Ein Flaschenzug mit zwei Körben. Unten sitzt ein Blechauto, oben liegt eine einzelne Kugel und ist zu leicht."
+ },
+ "level-09": {
+  "datei": "level-09.webp",
+  "breite": 1200,
+  "hoehe": 900,
+  "alt": "Ein Ventilator bläst Papier und einen Strohhut davon. Eine Stahlkugel bleibt ungerührt liegen. Ein rotes Kabel führt zum Schalter."
+ },
+ "level-10": {
+  "datei": "level-10.webp",
+  "breite": 1200,
+  "hoehe": 900,
+  "alt": "Ein Toaster mit zwei Scheiben Brot, darauf liegt eine Stahlkugel. Davor ist für das Frühstück gedeckt."
+ },
+ "level-11": {
+  "datei": "level-11.webp",
+  "breite": 1200,
+  "hoehe": 900,
+  "alt": "Ein Elektromagnet hält eine Stahlkugel, einen Löffel, einen Schlüssel und eine Brille fest. Darunter wartet ein leerer Korb."
+ },
+ "level-12": {
+  "datei": "level-12.webp",
+  "breite": 1200,
+  "hoehe": 900,
+  "alt": "Ein roter Ballon und ein Kaktus halten Abstand, ein Zollstock misst ihn nach. Oben auf einem Regal stehen Dominosteine."
+ },
+ "level-13": {
+  "datei": "level-13.webp",
+  "breite": 1200,
+  "hoehe": 900,
+  "alt": "Ein roter Lichtstrahl trifft einen Spiegel und biegt ab. Dahinter schläft ein Blechroboter."
+ },
+ "level-14": {
+  "datei": "level-14.webp",
+  "breite": 1200,
+  "hoehe": 900,
+  "alt": "Eine Murmel lehnt in ihrer Bahn an einem Eiswürfel. Ein Tropfen fällt in eine Schüssel."
+ },
+ "level-15": {
+  "datei": "level-15.webp",
+  "breite": 1200,
+  "hoehe": 900,
+  "alt": "Eine kleine Messingkanone mit sehr kurzer Lunte und Winkelmesser. Die Streichholzschachtel liegt in sicherem Abstand."
+ },
+ "level-16": {
+  "datei": "level-16.webp",
+  "breite": 1200,
+  "hoehe": 900,
+  "alt": "Ein Ventilator bläst eine Kerzenflamme fast waagerecht. Davor liegen drei abgebrannte Streichhölzer."
+ },
+ "level-17": {
+  "datei": "level-17.webp",
+  "breite": 1200,
+  "hoehe": 900,
+  "alt": "Ein Ballon zieht an seinem Faden nach oben. Hoch über ihm wartet an der Kuppel eine Auslöserplatte."
+ },
+ "level-18": {
+  "datei": "level-18.webp",
+  "breite": 1200,
+  "hoehe": 900,
+  "alt": "Eine Stahlkugel mit abgewetztem Gepäckanhänger liegt am Fuß einer kleinen Trittleiter."
+ },
+ "level-19": {
+  "datei": "level-19.webp",
+  "breite": 1200,
+  "hoehe": 900,
+  "alt": "Zwei Dominoreihen, eine kurz, eine mit Umweg, treffen sich an derselben Glocke. Davor liegt eine Taschenuhr."
+ },
+ "level-20": {
+  "datei": "level-20.webp",
+  "breite": 1200,
+  "hoehe": 900,
+  "alt": "Unter einem Bettlaken steht etwas Schlankes mit roten Flossen. Eine Zündschnur führt zu einer Streichholzschachtel."
+ },
+ "raum-werkstatt": {
+  "datei": "raum-werkstatt.webp",
+  "breite": 2400,
+  "hoehe": 1200,
+  "alt": "Adeles Werkstatt: Werktisch mit Hobel, Leimtopf, Kugelbahn und einer Teetasse mitten in der Dominoreihe."
+ },
+ "raum-dachboden": {
+  "datei": "raum-dachboden.webp",
+  "breite": 2400,
+  "hoehe": 1200,
+  "alt": "Der Dachboden: Lichtbahnen aus der Luke, Koffer, Globus, drei Standuhren und ein Boxhandschuh, der aus einer Kiste schnellt."
+ },
+ "raum-kueche": {
+  "datei": "raum-kueche.webp",
+  "breite": 2400,
+  "hoehe": 1200,
+  "alt": "Die Küche: Herd, Kupferpfannen, rote und blaue Kabel quer durch den Raum. Der Toaster steht allein auf einem Hocker."
+ },
+ "raum-labor": {
+  "datei": "raum-labor.webp",
+  "breite": 2400,
+  "hoehe": 1200,
+  "alt": "Das Labor bei Nacht: Schalttafel, Kupferspule, Glaskolben und eine Teekanne. Neben der Tür steht der Eimer mit Löschsand."
+ },
+ "raum-sternwarte": {
+  "datei": "raum-sternwarte.webp",
+  "breite": 2400,
+  "hoehe": 1200,
+  "alt": "Die Sternwarte: Teleskop unter der offenen Kuppel, Kurbel, Wendeltreppe. Auf dem Tisch steht etwas unter einem Tuch."
+ },
+ "titel": {
+  "datei": "titel.webp",
+  "breite": 2560,
+  "hoehe": 1440,
+  "alt": "Adele Zwirbel von hinten an ihrem Werktisch. Sie setzt den letzten Stein in eine lange Dominoreihe."
+ },
+ "abspann": {
+  "datei": "abspann.webp",
+  "breite": 2560,
+  "hoehe": 1440,
+  "alt": "Nacht. Über dem Haus steigt eine kleine rote Rakete aus der offenen Kuppel, in allen Fenstern brennt Licht."
+ },
+ "haende": {
+  "datei": "haende.webp",
+  "breite": 1200,
+  "hoehe": 1200,
+  "alt": "Zwei Hände setzen mit einer Pinzette einen Dominostein in die Reihe."
+ },
+ "ruecken": {
+  "datei": "ruecken.webp",
+  "breite": 1200,
+  "hoehe": 1200,
+  "alt": "Adele von hinten in Reisemantel und Hut, mit Koffer und zusammengerollter Zeichnung."
+ },
+ "handschuhe": {
+  "datei": "handschuhe.webp",
+  "breite": 1200,
+  "hoehe": 1200,
+  "alt": "Abgewetzte Lederhandschuhe auf einer gefalteten Zeichnung, daneben eine Schutzbrille."
+ },
+ "etappe-01": {
+  "datei": "etappe-01.webp",
+  "breite": 2400,
+  "hoehe": 1200,
+  "alt": "Hamburg: Adele sitzt von hinten gesehen auf ihrem Koffer und schaut zu, wie an einer Weiche ein Güterwagen nach links und einer nach rechts rollt."
+ },
+ "etappe-02": {
+  "datei": "etappe-02.webp",
+  "breite": 2400,
+  "hoehe": 1200,
+  "alt": "Nordsee: Adele steht von hinten gesehen auf dem Deich, der Wind trägt ihren Hut davon. Fünf Schafe drehen ihm den Rücken zu."
+ },
+ "etappe-03": {
+  "datei": "etappe-03.webp",
+  "breite": 2400,
+  "hoehe": 1200,
+  "alt": "Lissabon: eine steile Gasse mit Straßenbahn und Balkonen. Aus einer Gießkanne läuft das Wasser genau in eine Kaffeetasse."
+ },
+ "etappe-04": {
+  "datei": "etappe-04.webp",
+  "breite": 2400,
+  "hoehe": 1200,
+  "alt": "Paris: ein Hotelzimmer mit einem drehbaren Spiegel. Er wirft den Sonnenstrahl genau aufs Kopfkissen, alle Bilder hängen schief."
+ },
+ "etappe-05": {
+  "datei": "etappe-05.webp",
+  "breite": 2400,
+  "hoehe": 1200,
+  "alt": "Wien: Adele und eine Dame mit Hörrohr sitzen von hinten gesehen in der Opernloge. Unten wartet die große Pauke."
+ },
+ "etappe-06": {
+  "datei": "etappe-06.webp",
+  "breite": 2400,
+  "hoehe": 1200,
+  "alt": "Prag: ein Aufzug ohne Türen, der nie anhält. Von Adele sieht man nur noch die Stiefel, davor zögert der Pförtner."
+ },
+ "etappe-07": {
+  "datei": "etappe-07.webp",
+  "breite": 2400,
+  "hoehe": 1200,
+  "alt": "Amsterdam: Die Klappbrücke steht offen, ein Segelkahn fährt durch. Am Ufer warten alle, ein Herr mit Apfel, eine Dame mit Buch."
+ },
+ "etappe-08": {
+  "datei": "etappe-08.webp",
+  "breite": 2400,
+  "hoehe": 1200,
+  "alt": "Schwarzwald, drei Uhr nachts: Adele steht von hinten gesehen auf einem Hocker und hält der Kuckucksuhr die Tür zu. Der Schnabel schaut schon heraus."
+ },
+ "etappe-09": {
+  "datei": "etappe-09.webp",
+  "breite": 2400,
+  "hoehe": 1200,
+  "alt": "London im Regen: Ein Herr steht mit seiner Karte vor der Tür, aber ohne Schirm. Auf seinem Hut sitzt eine Taube."
+ },
+ "etappe-10": {
+  "datei": "etappe-10.webp",
+  "breite": 2400,
+  "hoehe": 1200,
+  "alt": "Nordkap: Die Straße hört auf, der Himmel leuchtet grün. Adele sitzt von hinten gesehen am letzten Tisch, ein Rentier schaut zu."
+ },
+ "band-2": {
+  "datei": "band-2.webp",
+  "breite": 1200,
+  "hoehe": 1200,
+  "alt": "Ein aufgeschnürtes Paket: ein Tagebuch mit Reiseaufklebern, dazu Blasebalg, Gießkanne, Hörrohr und eine Weiche für die Kugelbahn."
+ },
+ "post-01": {
+  "datei": "post-01.webp",
+  "breite": 1200,
+  "hoehe": 1200,
+  "alt": "Ein Weichenhebel mit der Mütze des Rangiermeisters. Davor warten drei sehr verschiedene Stühle mit Gepäckanhängern."
+ },
+ "post-02": {
+  "datei": "post-02.webp",
+  "breite": 1200,
+  "hoehe": 1200,
+  "alt": "Windstille. Adeles Hut liegt weit draußen auf einem Pfahl im Wasser, darin sitzt eine Möwe."
+ },
+ "post-03": {
+  "datei": "post-03.webp",
+  "breite": 1200,
+  "hoehe": 1200,
+  "alt": "Drei Blumen blühen auf dem Fensterbrett. Der Kaktus daneben steht in einem Teller voll Wasser und tut, als wäre nichts."
+ },
+ "post-04": {
+  "datei": "post-04.webp",
+  "breite": 1200,
+  "hoehe": 1200,
+  "alt": "Eine Hotelzimmertür, an der Klinke hängt eine Schlafmaske. Durch das Schlüsselloch fällt ein Lichtstrahl auf ein Paar Schuhe."
+ },
+ "post-05": {
+  "datei": "post-05.webp",
+  "breite": 1200,
+  "hoehe": 1200,
+  "alt": "Auf der Samtbrüstung einer Opernloge liegen Hörrohr, Opernglas, ein langer Handschuh und ein Bonbon."
+ },
+ "post-06": {
+  "datei": "post-06.webp",
+  "breite": 1200,
+  "hoehe": 1200,
+  "alt": "Eine kleine Holzrutsche. Oben liegt eine Stahlkugel, unten an der Leiter stehen drei weitere Kugeln an."
+ },
+ "post-07": {
+  "datei": "post-07.webp",
+  "breite": 1200,
+  "hoehe": 1200,
+  "alt": "Auf einem Poller liegt ein dickes Buch, ausgelesen bis zur letzten Seite. Darauf steht der Rest eines Apfels."
+ },
+ "post-08": {
+  "datei": "post-08.webp",
+  "breite": 1200,
+  "hoehe": 1200,
+  "alt": "Eine Kuckucksuhr, sorgfältig in Packpapier gewickelt. Der Kuckuck ist trotzdem schon durch."
+ },
+ "post-09": {
+  "datei": "post-09.webp",
+  "breite": 1200,
+  "hoehe": 1200,
+  "alt": "Adele steht von hinten gesehen im Regen vor der verschlossenen Tür. Sie hat noch die Karte, aber keinen Schirm mehr."
+ },
+ "post-10": {
+  "datei": "post-10.webp",
+  "breite": 1200,
+  "hoehe": 1200,
+  "alt": "Ein Wasserkessel auf dem Kocher, davor eine Reihe Dominosteine. Zwei Tassen stehen bereit, daneben liegt eine Fahrkarte."
+ },
+ "einband-1": {
+  "datei": "einband-1.webp",
+  "breite": 900,
+  "hoehe": 1200,
+  "alt": "Das erste Tagebuch: dunkelblauer Einband mit einem großen Zahnrad aus Messing.",
+  "alpha": true
+ },
+ "einband-2": {
+  "datei": "einband-2.webp",
+  "breite": 900,
+  "hoehe": 1200,
+  "alt": "Das zweite Tagebuch: rotbraunes Kofferleder mit Reiseaufklebern, mit Paketschnur zugebunden.",
+  "alpha": true
+ },
+ "level-21": {
+  "datei": "level-21.webp",
+  "breite": 1200,
+  "hoehe": 900,
+  "alt": "Eine Murmel balanciert genau auf dem Dachfirst eines Vogelhäuschens. Links und rechts unter der Traufe steht je ein leerer Korb."
+ },
+ "level-22": {
+  "datei": "level-22.webp",
+  "breite": 1200,
+  "hoehe": 900,
+  "alt": "Eine Bowlingkugel mit Rettungsring steht an der Kaimauer. Drüben, auf der anderen Seite des Grabens, schläft der Blechroboter."
+ },
+ "level-23": {
+  "datei": "level-23.webp",
+  "breite": 1200,
+  "hoehe": 900,
+  "alt": "Links liegen drei Säcke, rechts viel zu viele. Dazwischen auf einem Hocker ein großes kariertes Taschentuch."
+ },
+ "level-24": {
+  "datei": "level-24.webp",
+  "breite": 1200,
+  "hoehe": 900,
+  "alt": "Eine Henne brütet stolz auf einer steinernen Kanonenkugel. Im Hühnerstall ist ein rundes Loch, hinten steht ein Burgturm mit der Ecke voran."
+ },
+ "level-25": {
+  "datei": "level-25.webp",
+  "breite": 1200,
+  "hoehe": 900,
+  "alt": "Ein aufziehbarer Lieferwagen steht quer in einer Einfahrt zwischen zwei Kakteen. Davor stauen sich drei Murmeln."
+ },
+ "level-26": {
+  "datei": "level-26.webp",
+  "breite": 1200,
+  "hoehe": 900,
+  "alt": "Vor einer offenen Tür stehen eine Stahlkugel mit Melone und eine Murmel mit Zylinder. Keine will zuerst hinein."
+ },
+ "level-27": {
+  "datei": "level-27.webp",
+  "breite": 1200,
+  "hoehe": 900,
+  "alt": "Das Loch im Dach ist mit einer Bratpfanne geflickt. Darin brät gerade ein Spiegelei."
+ },
+ "level-28": {
+  "datei": "level-28.webp",
+  "breite": 1200,
+  "hoehe": 900,
+  "alt": "Eine Bahnlinie klettert im Zickzack einen spitzen Berg hinauf, jede Kehre endet an einem Prellbock. An einem steht ein vergessener Koffer."
+ },
+ "level-29": {
+  "datei": "level-29.webp",
+  "breite": 1200,
+  "hoehe": 900,
+  "alt": "Ein Kran hebt ein Boot mit einer Stahlkugel aus dem Wasser. Darunter fährt eine Murmel im Ruderboot hindurch."
+ },
+ "level-30": {
+  "datei": "level-30.webp",
+  "breite": 1200,
+  "hoehe": 900,
+  "alt": "Fünf Glocken hängen der Größe nach an einem Balken. In der kleinsten hat ein Vogel sein Nest gebaut."
+ },
+ "level-31": {
+  "datei": "level-31.webp",
+  "breite": 1200,
+  "hoehe": 900,
+  "alt": "Eine Stahlkugel ist zu dick für den schmalen Spalt in der Mauer. Von der Katze sieht man gerade noch den Schwanz."
+ },
+ "level-32": {
+  "datei": "level-32.webp",
+  "breite": 1200,
+  "hoehe": 900,
+  "alt": "Eine Murmel mit Badekappe liegt ganz vorn auf dem Sprungturm. Tief unter ihr steht ein einzelner Eimer Wasser."
+ },
+ "level-33": {
+  "datei": "level-33.webp",
+  "breite": 1200,
+  "hoehe": 900,
+  "alt": "Ein Riesendomino steht in Gummistiefeln auf einer Eisscholle, die langsam taut."
+ },
+ "level-34": {
+  "datei": "level-34.webp",
+  "breite": 1200,
+  "hoehe": 900,
+  "alt": "Ein roter Ballon klemmt unter einem aufgespannten Regenschirm. Daneben wäre der ganze Himmel frei."
+ },
+ "level-35": {
+  "datei": "level-35.webp",
+  "breite": 1200,
+  "hoehe": 900,
+  "alt": "Auf einer alten Schulbank sitzt eine einzelne Murmel. Der Platz neben ihr ist noch frei."
+ },
+ "level-36": {
+  "datei": "level-36.webp",
+  "breite": 1200,
+  "hoehe": 900,
+  "alt": "Im Strandkorb brennt eine Kerze ganz ruhig. Draußen steht der Windsack waagerecht."
+ },
+ "level-37": {
+  "datei": "level-37.webp",
+  "breite": 1200,
+  "hoehe": 900,
+  "alt": "Eine Möwe fliegt gegen den Ventilator an und kommt nicht vom Fleck. Der Hering liegt gleich davor."
+ },
+ "level-38": {
+  "datei": "level-38.webp",
+  "breite": 1200,
+  "hoehe": 900,
+  "alt": "Auf der Kuh steht ein Schaf, auf dem Schaf eine Gans und auf der Gans eine Maus."
+ },
+ "level-39": {
+  "datei": "level-39.webp",
+  "breite": 1200,
+  "hoehe": 900,
+  "alt": "Eine Stahlkugel rollt über die Tasten einer kleinen Orgel. Der Hocker davor ist leer."
+ },
+ "level-40": {
+  "datei": "level-40.webp",
+  "breite": 1200,
+  "hoehe": 900,
+  "alt": "Ganz oben auf dem Leuchtturm steht ein leerer Korb. Unten wartet ein Gummiball mit Kletterseil und Wanderstock."
+ },
+ "level-41": {
+  "datei": "level-41.webp",
+  "breite": 1200,
+  "hoehe": 900,
+  "alt": "Der Kaktus hat vorsorglich einen Regenschirm aufgespannt. Die Blume daneben lässt den Kopf hängen."
+ },
+ "level-42": {
+  "datei": "level-42.webp",
+  "breite": 1200,
+  "hoehe": 900,
+  "alt": "Eine Lunte teilt sich wie ein Fluss, es brennt in beiden Armen. In der Gabelung sitzt ein Biber und kann sich nicht entscheiden."
+ },
+ "level-43": {
+  "datei": "level-43.webp",
+  "breite": 1200,
+  "hoehe": 900,
+  "alt": "Ein Gugelhupf, vier Gabeln liegen rundherum bereit. Aus dem Loch in der Mitte schaut schon eine Maus."
+ },
+ "level-44": {
+  "datei": "level-44.webp",
+  "breite": 1200,
+  "hoehe": 900,
+  "alt": "Es gießt. Oben auf dem Steg spaziert eine Ente, darunter sitzt die Katze im Trockenen."
+ },
+ "level-45": {
+  "datei": "level-45.webp",
+  "breite": 1200,
+  "hoehe": 900,
+  "alt": "Am linken Trapez hängt eine Stahlkugel an einem Hufeisenmagneten, das rechte ist noch leer. Unten liegt ein sehr kleines Kissen."
+ },
+ "level-46": {
+  "datei": "level-46.webp",
+  "breite": 1200,
+  "hoehe": 900,
+  "alt": "Oben auf der Eisentreppe wartet die Rakete. Unten liegt die Zündschnur, zusammengerollt wie eine faule Schlange."
+ },
+ "level-47": {
+  "datei": "level-47.webp",
+  "breite": 1200,
+  "hoehe": 900,
+  "alt": "Die Feuerwehr kommt: Eine Schnecke mit Helm zieht eine Gießkanne. Der Funke auf der Lunte ist längst weiter."
+ },
+ "level-48": {
+  "datei": "level-48.webp",
+  "breite": 1200,
+  "hoehe": 900,
+  "alt": "Aus dem Toaster springt Popcorn, mittendrin fliegt ein Knallfrosch. Die Schüssel steht falsch."
+ },
+ "level-49": {
+  "datei": "level-49.webp",
+  "breite": 1200,
+  "hoehe": 900,
+  "alt": "Im Vorratsregal steht zwischen Kirschen und Gurken ein Einmachglas mit einem Stück Zündschnur."
+ },
+ "level-50": {
+  "datei": "level-50.webp",
+  "breite": 1200,
+  "hoehe": 900,
+  "alt": "Aus der Mitte des Sonntagskuchens wächst eine Blume mit hängendem Kopf. Daneben steht das Grammophon."
+ },
+ "level-51": {
+  "datei": "level-51.webp",
+  "breite": 1200,
+  "hoehe": 900,
+  "alt": "Am Fuß eines Drehspiegels hängt ein Türklopfer. Er wirft den Lichtstrahl weit weg vom aufgeschlagenen Buch."
+ },
+ "level-52": {
+  "datei": "level-52.webp",
+  "breite": 1200,
+  "hoehe": 900,
+  "alt": "Der Wecker klingelt. Links und rechts stehen zwei Drehspiegel, beide noch mit Schlafmaske."
+ },
+ "level-53": {
+  "datei": "level-53.webp",
+  "breite": 1200,
+  "hoehe": 900,
+  "alt": "Die Lampe am Fuß der Treppe ist gerade ausgegangen. Auf den Stufen liegen zwei verlorene Pantoffeln."
+ },
+ "level-54": {
+  "datei": "level-54.webp",
+  "breite": 1200,
+  "hoehe": 900,
+  "alt": "Auf dem Band an der Kasse fährt ein Baguette quer voraus, dahinter eine Stahlkugel."
+ },
+ "level-55": {
+  "datei": "level-55.webp",
+  "breite": 1200,
+  "hoehe": 900,
+  "alt": "Ein Boxhandschuh vor der Lampe. Sein Schatten auf dem Bettlaken ist ein Hund."
+ },
+ "level-56": {
+  "datei": "level-56.webp",
+  "breite": 1200,
+  "hoehe": 900,
+  "alt": "Ein Drehspiegel mit Bäckermütze bedient zuerst das linke Eis. Rechts wartet auch jemand."
+ },
+ "level-57": {
+  "datei": "level-57.webp",
+  "breite": 1200,
+  "hoehe": 900,
+  "alt": "Vase, Murmel und Stahlkugel stehen vor einer Lampe. Nur die Stahlkugel wirft einen Schatten."
+ },
+ "level-58": {
+  "datei": "level-58.webp",
+  "breite": 1200,
+  "hoehe": 900,
+  "alt": "Vom eisernen Turm streicht ein Lichtstrahl über die Dächer und im Vorbeigehen auch über ein Schlafzimmerfenster."
+ },
+ "level-59": {
+  "datei": "level-59.webp",
+  "breite": 1200,
+  "hoehe": 900,
+  "alt": "Eine Spielzeugbahn fährt im Kreis. Der Bahnhof steht gleich hinter der Schranke, frei ist nur der Weg außen herum."
+ },
+ "level-60": {
+  "datei": "level-60.webp",
+  "breite": 1200,
+  "hoehe": 900,
+  "alt": "Drei Glühlampen leuchten rund um eine Drehscheibe. Der Spiegel in der Mitte trägt vorsichtshalber eine Sonnenbrille."
+ },
+ "level-61": {
+  "datei": "level-61.webp",
+  "breite": 1200,
+  "hoehe": 900,
+  "alt": "Hoch oben auf einem Turm schläft der Blechroboter. Er hält sich ein Hörrohr ans Ohr und hört trotzdem nichts."
+ },
+ "level-62": {
+  "datei": "level-62.webp",
+  "breite": 1200,
+  "hoehe": 900,
+  "alt": "Ein Hahn kräht dem ersten Blechroboter ins Ohr. Die beiden anderen schlafen ruhig weiter."
+ },
+ "level-63": {
+  "datei": "level-63.webp",
+  "breite": 1200,
+  "hoehe": 900,
+  "alt": "Zwei Stahlkugeln mit Hut warten auf der Bank. Der Platz neben der Tür ist gerade frei geworden."
+ },
+ "level-64": {
+  "datei": "level-64.webp",
+  "breite": 1200,
+  "hoehe": 900,
+  "alt": "Eine Murmel paddelt auf dem Förderband gegen den Strom. Unten überholt sie eine Schnecke."
+ },
+ "level-65": {
+  "datei": "level-65.webp",
+  "breite": 1200,
+  "hoehe": 900,
+  "alt": "Zwei Stühle: Auf dem einen sitzt der Kaktus, auf dem anderen spielt das Grammophon. Der Gummiball läuft immer noch im Kreis."
+ },
+ "level-66": {
+  "datei": "level-66.webp",
+  "breite": 1200,
+  "hoehe": 900,
+  "alt": "Der Gummiball fliegt schon wieder übers Netz. Auf dem Schiedsrichterstuhl schläft die Katze."
+ },
+ "level-67": {
+  "datei": "level-67.webp",
+  "breite": 1200,
+  "hoehe": 900,
+  "alt": "In der obersten Gondel des Riesenrads sitzt eine Stahlkugel und genießt den Augenblick."
+ },
+ "level-68": {
+  "datei": "level-68.webp",
+  "breite": 1200,
+  "hoehe": 900,
+  "alt": "Im Schilderhäuschen steht eine kleine Kanone Wache. Neben ihr liegt auf einem Samtkissen genau eine Kugel."
+ },
+ "level-69": {
+  "datei": "level-69.webp",
+  "breite": 1200,
+  "hoehe": 900,
+  "alt": "Ein tropfender Wasserhahn hat eine tiefe Mulde in den Amboss gehöhlt. Der große Hammer daneben hat Spinnweben."
+ },
+ "level-70": {
+  "datei": "level-70.webp",
+  "breite": 1200,
+  "hoehe": 900,
+  "alt": "Ein Umzug: vorn die große Pauke, dahinter Stahlkugel, Murmel und Gummiball mit Hut und Fähnchen. Am Ende der Straße wartet die Rakete."
+ },
+ "level-81": {
+  "datei": "level-81.webp",
+  "breite": 1200,
+  "hoehe": 900,
+  "alt": "Ein Fahrradlenker mit fünf Klingeln nebeneinander."
+ },
+ "level-82": {
+  "datei": "level-82.webp",
+  "breite": 1200,
+  "hoehe": 900,
+  "alt": "Ein aufziehbarer Schlepper hupt vor der geschlossenen Brücke. Oben ist noch eine Schildkröte unterwegs."
+ },
+ "level-83": {
+  "datei": "level-83.webp",
+  "breite": 1200,
+  "hoehe": 900,
+  "alt": "Drei Boote schwimmen hintereinander: ein Kahn, ein Segelboot und eine Badewanne."
+ },
+ "level-84": {
+  "datei": "level-84.webp",
+  "breite": 1200,
+  "hoehe": 900,
+  "alt": "Die Brücke ist gerade hochgeklappt. Die Murmel auf dem Rad ist schon drüben, der Gummiball steht noch davor."
+ },
+ "level-85": {
+  "datei": "level-85.webp",
+  "breite": 1200,
+  "hoehe": 900,
+  "alt": "Adele läuft von hinten gesehen gegen die Richtung des Laufbands, ein Koffer kommt ihr entgegen. Neben ihr steht immer derselbe Eimer Tulpen."
+ },
+ "level-86": {
+  "datei": "level-86.webp",
+  "breite": 1200,
+  "hoehe": 900,
+  "alt": "Eine Entenmutter führt drei Küken über ein Brett zum Hausboot. Das letzte schaut sehnsüchtig ins Wasser."
+ },
+ "level-87": {
+  "datei": "level-87.webp",
+  "breite": 1200,
+  "hoehe": 900,
+  "alt": "In der Straße fehlt genau ein Stein. Der Milchwagen ist darüber gefahren, ein Igel mit Wanderbündel besichtigt die Lücke."
+ },
+ "level-88": {
+  "datei": "level-88.webp",
+  "breite": 1200,
+  "hoehe": 900,
+  "alt": "Eine Bowlingkugel mit Fliege hält die Tür zum Café auf. Drinnen dampft der Kaffee, aber wer die Tür hält, kommt nicht hinein."
+ },
+ "level-89": {
+  "datei": "level-89.webp",
+  "breite": 1200,
+  "hoehe": 900,
+  "alt": "Oben auf der Brücke lehnt ein Fahrrad mit einem gestreiften Schal am Lenker. Unten gleitet ein Ruderboot hindurch, darin liegt derselbe Schal."
+ },
+ "level-90": {
+  "datei": "level-90.webp",
+  "breite": 1200,
+  "hoehe": 900,
+  "alt": "Auf der Gracht wartet ein Schiff vor der letzten von drei Brücken. Hinter ihm rollt eine Reihe Fahrräder hinüber."
+ },
+ "level-91": {
+  "datei": "level-91.webp",
+  "breite": 1200,
+  "hoehe": 900,
+  "alt": "Aus der Haustür ist ein hölzerner Kuckuck herausgeschossen. Rechts fliegen gerade zwei Stiefel und ein Mantelsaum aus dem Bild."
+ },
+ "level-92": {
+  "datei": "level-92.webp",
+  "breite": 1200,
+  "hoehe": 900,
+  "alt": "Drei Brüder in gleichen gelben Pullovern stehen von hinten gesehen oben auf der Skischanze. Tief im Tal steht ein Kirchturm."
+ },
+ "level-93": {
+  "datei": "level-93.webp",
+  "breite": 1200,
+  "hoehe": 900,
+  "alt": "Im Nest liegen drei kleine blaue Eier. Dazwischen steht ein Frühstücksei im Eierbecher, das Rotkehlchen wundert sich."
+ },
+ "level-94": {
+  "datei": "level-94.webp",
+  "breite": 1200,
+  "hoehe": 900,
+  "alt": "Drei Sternsinger stehen von hinten gesehen vor einer Haustür. Der kleinste zieht schon einen prall gefüllten Sack hinter sich her."
+ },
+ "level-95": {
+  "datei": "level-95.webp",
+  "breite": 1200,
+  "hoehe": 900,
+  "alt": "Eine Uhr steht auf dem Tisch des Uhrmachers vor einem Spiegel. Darin geht sie genau andersherum."
+ },
+ "level-96": {
+  "datei": "level-96.webp",
+  "breite": 1200,
+  "hoehe": 900,
+  "alt": "Auf dem Marktplatz steht ein Schild mit einem Pfeil nach links. Eine Reifenspur macht eine große Schleife und kommt rechts an."
+ },
+ "level-97": {
+  "datei": "level-97.webp",
+  "breite": 1200,
+  "hoehe": 900,
+  "alt": "Am Beckenrand stehen drei Stahlkugeln mit Badekappe Schlange. Ganz vorn auf der Kante steht eine Murmel mit Zylinder und Fliege."
+ },
+ "level-98": {
+  "datei": "level-98.webp",
+  "breite": 1200,
+  "hoehe": 900,
+  "alt": "Drei Vögel im Chorhemd singen aus vollem Hals. Der vierte holt gerade heimlich Luft."
+ },
+ "level-99": {
+  "datei": "level-99.webp",
+  "breite": 1200,
+  "hoehe": 900,
+  "alt": "Hinter der Hecke fliegen Schneebälle hervor. Getroffen wird eine Strohpuppe mit Pappkrone, der echte König fährt trocken hinterher."
+ },
+ "level-100": {
+  "datei": "level-100.webp",
+  "breite": 1200,
+  "hoehe": 900,
+  "alt": "Aus Dominosteinen gelegt: eine Eins und zwei Nullen. Mitten in der letzten Null blüht die Blume, ein Falter fliegt um die Lampe."
+ },
+ "level-101": {
+  "datei": "level-101.webp",
+  "breite": 1200,
+  "hoehe": 900,
+  "alt": "Ein goldener Pokal vor dem Theatervorhang. Zwei Hände halten je einen Henkel fest, keine lässt los."
+ },
+ "level-102": {
+  "datei": "level-102.webp",
+  "breite": 1200,
+  "hoehe": 900,
+  "alt": "Ein roter Doppeldeckerbus wartet am Zebrastreifen. Hinüber geht eine einzelne Taube, zu Fuß."
+ },
+ "level-103": {
+  "datei": "level-103.webp",
+  "breite": 1200,
+  "hoehe": 900,
+  "alt": "Eine dicke Hummel stemmt sich gegen eine geschlossene gelbe Blüte. Oben schlüpft ein winziger Käfer einfach hinein."
+ },
+ "level-104": {
+  "datei": "level-104.webp",
+  "breite": 1200,
+  "hoehe": 900,
+  "alt": "Ein Frühstückstisch für zwei. Links hat schon jemand gegessen, rechts ist noch nichts angerührt."
+ },
+ "level-105": {
+  "datei": "level-105.webp",
+  "breite": 1200,
+  "hoehe": 900,
+  "alt": "Eine Wache steht von hinten gesehen stramm, schon sehr lange. Efeu wächst am Bein hoch, auf der Mütze nistet ein Vogel."
+ },
+ "level-106": {
+  "datei": "level-106.webp",
+  "breite": 1200,
+  "hoehe": 900,
+  "alt": "Zwei Sitze in der Untergrundbahn. Auf dem linken liegt ein Hut, die Fahrkarte steckt im Hutband."
+ },
+ "level-107": {
+  "datei": "level-107.webp",
+  "breite": 1200,
+  "hoehe": 900,
+  "alt": "Eine Rakete steigt über dem Fluss auf. Dicht hinter ihr fliegt ein schwarzer Hut, als Zweiter."
+ },
+ "level-108": {
+  "datei": "level-108.webp",
+  "breite": 1200,
+  "hoehe": 900,
+  "alt": "Im Gasthaus stehen die Stühle schon auf den Tischen. Ein einzelner Gast sitzt von hinten gesehen noch da, in Pantoffeln."
+ },
+ "level-109": {
+  "datei": "level-109.webp",
+  "breite": 1200,
+  "hoehe": 900,
+  "alt": "Ein Leuchtturm mit Lampenschirm und Zugschnur wie eine Stehlampe. Am Fuß steht ein leerer Ohrensessel."
+ },
+ "level-110": {
+  "datei": "level-110.webp",
+  "breite": 1200,
+  "hoehe": 900,
+  "alt": "Adele sitzt von hinten gesehen auf einem Stuhl. Links steht das Grammophon, rechts die Rakete."
+ },
+ "level-111": {
+  "datei": "level-111.webp",
+  "breite": 1200,
+  "hoehe": 900,
+  "alt": "Sturm auf der Klippe. Fünf Papageitaucher stehen seitlich im Wind, der sechste steht gerade und wird davongeweht."
+ },
+ "level-112": {
+  "datei": "level-112.webp",
+  "breite": 1200,
+  "hoehe": 900,
+  "alt": "Ein altes Ehepaar zwängt sich von hinten gesehen Arm in Arm durch ein Drehkreuz, das nur für einen gebaut ist."
+ },
+ "level-113": {
+  "datei": "level-113.webp",
+  "breite": 1200,
+  "hoehe": 900,
+  "alt": "Zwei Schnürstiefel neben einer ausgewachsenen Birke, die ihnen nur bis zum Knöchel reicht. Ihr Schatten bedeckt gerade die Stiefelspitze."
+ },
+ "level-114": {
+  "datei": "level-114.webp",
+  "breite": 1200,
+  "hoehe": 900,
+  "alt": "Auf Socken schleicht jemand die Treppe hinunter, die Stiefel in der Hand. Unten stehen drei Milchkannen genau im Weg."
+ },
+ "level-115": {
+  "datei": "level-115.webp",
+  "breite": 1200,
+  "hoehe": 900,
+  "alt": "Fünf Leute stehen von hinten gesehen am Wasser und strecken die Arme aus. Vom Postschiff schaut gerade erst der Bug hinter dem Felsen hervor."
+ },
+ "level-116": {
+  "datei": "level-116.webp",
+  "breite": 1200,
+  "hoehe": 900,
+  "alt": "Der Wirt steht von hinten gesehen auf der Leiter und stellt die Uhr am Haus. Er richtet sich nach der Sonne, die auf dem Horizont steht."
+ },
+ "level-117": {
+  "datei": "level-117.webp",
+  "breite": 1200,
+  "hoehe": 900,
+  "alt": "Eine Aussichtsbank mit Fernrohr. Direkt davor steht eine Wand aus Gletschereis."
+ },
+ "level-118": {
+  "datei": "level-118.webp",
+  "breite": 1200,
+  "hoehe": 900,
+  "alt": "Ein Vorhang, schwer wie ein Teppich. Durch den Spalt fällt helles Licht, und ein Rentier schaut herein."
+ },
+ "level-119": {
+  "datei": "level-119.webp",
+  "breite": 1200,
+  "hoehe": 900,
+  "alt": "Ein Nachbar sitzt von hinten gesehen auf einem Theatersessel im Schnee und klatscht dem Nordlicht Beifall."
+ },
+ "level-120": {
+  "datei": "level-120.webp",
+  "breite": 1200,
+  "hoehe": 900,
+  "alt": "Das ganze Dorf spielt. Adele steht von hinten gesehen an der großen Pauke und holt zum letzten Schlag aus."
+ },
+ "level-71": {
+  "datei": "level-71.webp",
+  "breite": 1200,
+  "hoehe": 900,
+  "alt": "Adele steht von hinten gesehen vor einem Aufzug ohne Tür. Ein Fuß schwebt noch zögernd in der Luft."
+ },
+ "level-72": {
+  "datei": "level-72.webp",
+  "breite": 1200,
+  "hoehe": 900,
+  "alt": "Auf der Treppe drängt sich die Schlange dicht an dicht. Unten auf dem flachen Boden ist der Letzte stehen geblieben und schaut einer Taube nach."
+ },
+ "level-73": {
+  "datei": "level-73.webp",
+  "breite": 1200,
+  "hoehe": 900,
+  "alt": "Eine Aufzugtür mit halbrunder Zeigerscheibe. Der Zeiger steht genau zwischen zwei Stockwerken, davor wartet ein Hund."
+ },
+ "level-74": {
+  "datei": "level-74.webp",
+  "breite": 1200,
+  "hoehe": 900,
+  "alt": "Ein Angler sitzt von hinten gesehen auf der Landspitze zwischen zwei Flüssen. In jedem hängt eine Angel."
+ },
+ "level-75": {
+  "datei": "level-75.webp",
+  "breite": 1200,
+  "hoehe": 900,
+  "alt": "Ein Müller wirft Korn in die Luft. Die Spreu fliegt davon und landet auf dem Herrn im schwarzen Anzug nebenan."
+ },
+ "level-76": {
+  "datei": "level-76.webp",
+  "breite": 1200,
+  "hoehe": 900,
+  "alt": "Eine Straßenbahn füllt ihren ganzen Kreis aus und fährt sich beinahe selbst hinten auf."
+ },
+ "level-77": {
+  "datei": "level-77.webp",
+  "breite": 1200,
+  "hoehe": 900,
+  "alt": "Zwei gleiche Brüder gehen von hinten gesehen durch zwei verschiedene Türen. Beide stecken noch im selben langen Schal."
+ },
+ "level-78": {
+  "datei": "level-78.webp",
+  "breite": 1200,
+  "hoehe": 900,
+  "alt": "Ein Rummelwagen steht kopf, und dem Fahrgast fällt alles aus den Taschen. Unten wartet ein Hund auf die Wurst."
+ },
+ "level-79": {
+  "datei": "level-79.webp",
+  "breite": 1200,
+  "hoehe": 900,
+  "alt": "Vor dem Kaffeehaus sitzt auf jedem Stuhl eine Taube. Der Kellner nimmt von hinten gesehen die Bestellung auf."
+ },
+ "level-80": {
+  "datei": "level-80.webp",
+  "breite": 1200,
+  "hoehe": 900,
+  "alt": "Ein älterer Herr hüpft von hinten gesehen durch die Kästchen auf dem Schulhof und liest dabei Zeitung."
+ }
+}

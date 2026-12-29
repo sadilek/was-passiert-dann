@@ -1,0 +1,182 @@
+{
+  "abspann": {
+    "datei": "abspann.webp",
+    "breite": 2080,
+    "hoehe": 1170,
+    "alt": "Nacht im Garten: Die Rakete steigt über Adeles Haus in den Sternenhimmel. Die Kuppel steht offen, in allen fünf Räumen brennt Licht, auf dem Fensterbrett steht der Kaktus."
+  },
+  "haende": {
+    "datei": "haende.webp",
+    "breite": 1200,
+    "hoehe": 1200,
+    "alt": "Zwei ältere Hände mit hochgekrempelten Ärmeln stellen mit einer Pinzette einen Dominostein in die Reihe."
+  },
+  "handschuhe": {
+    "datei": "handschuhe.webp",
+    "breite": 1200,
+    "hoehe": 1200,
+    "alt": "Abgewetzte Lederhandschuhe liegen übereinander auf einer gefalteten Zeichnung, daneben eine Schutzbrille."
+  },
+  "level-01": {
+    "datei": "level-01.webp",
+    "breite": 1200,
+    "hoehe": 900,
+    "alt": "Eine Reihe Dominosteine mit einer Lücke in der Mitte, dahinter eine kleine Messingglocke."
+  },
+  "level-02": {
+    "datei": "level-02.webp",
+    "breite": 1200,
+    "hoehe": 900,
+    "alt": "Eine Kugelbahn endet hoch in der Luft. Die Murmel zögert an der Kante, der Korb steht unten daneben."
+  },
+  "level-03": {
+    "datei": "level-03.webp",
+    "breite": 1200,
+    "hoehe": 900,
+    "alt": "Eine Mauer aus Holzklötzen verdeckt die Glocke. Davor liegt eine Stahlkugel, daneben ein Winkelmesser an einer Bande."
+  },
+  "level-04": {
+    "datei": "level-04.webp",
+    "breite": 1200,
+    "hoehe": 900,
+    "alt": "Eine einzige Kugel liegt auf einem Holzklotz. Links wartet eine Glocke, rechts ein Korb."
+  },
+  "level-05": {
+    "datei": "level-05.webp",
+    "breite": 1200,
+    "hoehe": 900,
+    "alt": "Eine Balkenwaage: Links drückt die Bowlingkugel die Schale bis auf den Boden, rechts oben schwebt eine Murmel."
+  },
+  "level-06": {
+    "datei": "level-06.webp",
+    "breite": 1200,
+    "hoehe": 900,
+    "alt": "Ein Eisengewicht hängt an einem dünnen Faden genau über einer Walnuss im Eierbecher."
+  },
+  "level-07": {
+    "datei": "level-07.webp",
+    "breite": 1200,
+    "hoehe": 900,
+    "alt": "Ein kleiner Gummiball liegt auf einem Trampolin vor einer hohen Kiste. Dahinter steht der Korb."
+  },
+  "level-08": {
+    "datei": "level-08.webp",
+    "breite": 1200,
+    "hoehe": 900,
+    "alt": "Ein Flaschenzug mit zwei Körben. Unten sitzt ein Blechauto, oben liegt eine einzelne Kugel und ist zu leicht."
+  },
+  "level-09": {
+    "datei": "level-09.webp",
+    "breite": 1200,
+    "hoehe": 900,
+    "alt": "Ein Ventilator bläst Papier und einen Strohhut davon. Eine Stahlkugel bleibt ungerührt liegen. Ein rotes Kabel führt zum Schalter."
+  },
+  "level-10": {
+    "datei": "level-10.webp",
+    "breite": 1200,
+    "hoehe": 900,
+    "alt": "Ein Toaster mit zwei Scheiben Brot, darauf liegt eine Stahlkugel. Davor ist für das Frühstück gedeckt."
+  },
+  "level-11": {
+    "datei": "level-11.webp",
+    "breite": 1200,
+    "hoehe": 900,
+    "alt": "Ein Elektromagnet hält eine Stahlkugel, einen Löffel, einen Schlüssel und eine Brille fest. Darunter wartet der leere Korb."
+  },
+  "level-12": {
+    "datei": "level-12.webp",
+    "breite": 1200,
+    "hoehe": 900,
+    "alt": "Ein roter Ballon und ein Kaktus halten Abstand, ein Zollstock misst ihn nach. Oben auf einem Regal stehen Dominosteine."
+  },
+  "level-13": {
+    "datei": "level-13.webp",
+    "breite": 1200,
+    "hoehe": 900,
+    "alt": "Ein roter Lichtstrahl trifft einen Spiegel und biegt ab. Dahinter schläft ein Blechroboter."
+  },
+  "level-14": {
+    "datei": "level-14.webp",
+    "breite": 1200,
+    "hoehe": 900,
+    "alt": "Eine Murmel lehnt in ihrer Bahn an einem Eiswürfel. Ein Tropfen fällt in eine Schüssel."
+  },
+  "level-15": {
+    "datei": "level-15.webp",
+    "breite": 1200,
+    "hoehe": 900,
+    "alt": "Eine kleine Messingkanone mit sehr kurzer Lunte. Die Streichholzschachtel liegt in respektvollem Abstand."
+  },
+  "level-16": {
+    "datei": "level-16.webp",
+    "breite": 1200,
+    "hoehe": 900,
+    "alt": "Ein Ventilator bläst gegen eine Kerze, ihre Flamme liegt waagerecht. Davor liegen drei abgebrannte Streichhölzer."
+  },
+  "level-17": {
+    "datei": "level-17.webp",
+    "breite": 1200,
+    "hoehe": 900,
+    "alt": "Ein Ballon zieht an seinem Faden nach oben, unten hält ihn ein Messinggewicht. Hoch darüber wartet eine Auslöserplatte."
+  },
+  "level-18": {
+    "datei": "level-18.webp",
+    "breite": 1200,
+    "hoehe": 900,
+    "alt": "Eine Stahlkugel mit abgewetztem Gepäckanhänger liegt am Fuß einer kleinen Trittleiter."
+  },
+  "level-19": {
+    "datei": "level-19.webp",
+    "breite": 1200,
+    "hoehe": 900,
+    "alt": "Zwei Dominoreihen, eine kurz, eine mit Umweg, treffen sich an derselben Glocke. Davor liegt eine Taschenuhr."
+  },
+  "level-20": {
+    "datei": "level-20.webp",
+    "breite": 1200,
+    "hoehe": 900,
+    "alt": "Unter einem Bettlaken steht etwas Schlankes mit vier roten Flossen. Eine Zündschnur führt zu einer Streichholzschachtel."
+  },
+  "raum-dachboden": {
+    "datei": "raum-dachboden.webp",
+    "breite": 1800,
+    "hoehe": 900,
+    "alt": "Der Dachboden: Lichtbahnen fallen durch die Luke auf Koffer, Globus und Standuhren. Aus einer Kiste ragt ein Boxhandschuh an einer Schere."
+  },
+  "raum-kueche": {
+    "datei": "raum-kueche.webp",
+    "breite": 1800,
+    "hoehe": 900,
+    "alt": "Die Küche mit Emailleherd, Kupferpfannen und Kräuterbündeln. Rote und blaue Kabel laufen quer hindurch, der Toaster steht allein auf einem Hocker."
+  },
+  "raum-labor": {
+    "datei": "raum-labor.webp",
+    "breite": 1800,
+    "hoehe": 900,
+    "alt": "Das Labor bei Nacht: Kolben, Kupferspule und Schalttafel im Schein einer einzigen Lampe. Ein roter Strahl trifft einen Spiegel, neben der Tür steht ein Eimer Löschsand."
+  },
+  "raum-sternwarte": {
+    "datei": "raum-sternwarte.webp",
+    "breite": 1800,
+    "hoehe": 900,
+    "alt": "Die Sternwarte: Das große Teleskop zeigt durch den offenen Kuppelspalt in die Sterne. Auf einem Tischchen steht etwas Schlankes unter einem Tuch."
+  },
+  "raum-werkstatt": {
+    "datei": "raum-werkstatt.webp",
+    "breite": 1800,
+    "hoehe": 900,
+    "alt": "Adeles Werktisch mit Schraubstock, Hobel und Leimtopf vor Sprossenfenster und Werkzeugwand. In der Dominoreihe steht eine Teetasse."
+  },
+  "ruecken": {
+    "datei": "ruecken.webp",
+    "breite": 1200,
+    "hoehe": 1200,
+    "alt": "Adele von hinten in Reisemantel und Hut, in der einen Hand den Koffer, unter dem Arm eine gerollte Zeichnung."
+  },
+  "titel": {
+    "datei": "titel.webp",
+    "breite": 2080,
+    "hoehe": 1170,
+    "alt": "Adele von hinten an ihrem Werktisch, Bleistift und Schraubendreher im Haarknoten. Vor ihr steht eine Maschine aus Kugelbahn, Wippe, Dominosteinen und Glocke, sie setzt gerade den letzten Stein."
+  }
+}

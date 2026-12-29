@@ -1,0 +1,19 @@
+{
+  "id": "./",
+  "name": "Was passiert dann?",
+  "short_name": "Was passiert dann?",
+  "description": "Hundertzwanzig halbfertige Maschinen, zwei Tagebücher und die Frage, was dann passiert. Ein Knobelspiel mit Kettenreaktionen.",
+  "lang": "de",
+  "start_url": "./",
+  "scope": "./",
+  "display": "fullscreen",
+  "orientation": "landscape",
+  "background_color": "#e6eae0",
+  "theme_color": "#10161e",
+  "categories": ["games", "kids"],
+  "icons": [
+    { "src": "symbole/symbol-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "symbole/symbol-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "symbole/symbol-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}

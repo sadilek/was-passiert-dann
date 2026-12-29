@@ -1,0 +1,2999 @@
+{
+ "envs/dachboden": {
+  "quelle": "d741b43ac46491341655",
+  "art": "raum",
+  "dreiecke": 228465,
+  "gpu": 66451246,
+  "notiz": "484k Dreiecke vorher, Abweichung 0.83 px, Farbtexturen zu 82 % scharf, 424 helle Punkte aus den Lightmaps genommen",
+  "dateien": [
+   "envs/dachboden/env.json",
+   "envs/dachboden/lm_arch.ktx2",
+   "envs/dachboden/lm_props.ktx2",
+   "envs/dachboden/lm_tisch.ktx2",
+   "envs/dachboden/pano.ktx2",
+   "envs/dachboden/room.glb"
+  ],
+  "bytes": 62040129
+ },
+ "envs/kueche": {
+  "quelle": "dd2497fceb21cfbe7c07",
+  "art": "raum",
+  "dreiecke": 210070,
+  "gpu": 65287042,
+  "notiz": "362k Dreiecke vorher, Abweichung 0.45 px, Farbtexturen zu 89 % scharf, 291 helle Punkte aus den Lightmaps genommen",
+  "dateien": [
+   "envs/kueche/env.json",
+   "envs/kueche/lm_arch.ktx2",
+   "envs/kueche/lm_props.ktx2",
+   "envs/kueche/lm_rand.ktx2",
+   "envs/kueche/lm_tisch.ktx2",
+   "envs/kueche/pano.ktx2",
+   "envs/kueche/room.glb"
+  ],
+  "bytes": 61468422
+ },
+ "envs/labor": {
+  "quelle": "04c6b0c3574966712961",
+  "art": "raum",
+  "dreiecke": 213980,
+  "gpu": 64682456,
+  "notiz": "338k Dreiecke vorher, Abweichung 0.45 px, Farbtexturen zu 91 % scharf, 115 helle Punkte aus den Lightmaps genommen",
+  "dateien": [
+   "envs/labor/env.json",
+   "envs/labor/lm_arch.ktx2",
+   "envs/labor/lm_props.ktx2",
+   "envs/labor/lm_tisch.ktx2",
+   "envs/labor/pano.ktx2",
+   "envs/labor/room.glb"
+  ],
+  "bytes": 61161859
+ },
+ "envs/sternwarte": {
+  "quelle": "0b039aa11641b0aa88ea",
+  "art": "raum",
+  "dreiecke": 229635,
+  "gpu": 65781222,
+  "notiz": "394k Dreiecke vorher, Abweichung 0.45 px, Farbtexturen zu 79 % scharf, 389 helle Punkte aus den Lightmaps genommen",
+  "dateien": [
+   "envs/sternwarte/env.json",
+   "envs/sternwarte/lm_arch.ktx2",
+   "envs/sternwarte/lm_props.ktx2",
+   "envs/sternwarte/lm_tisch.ktx2",
+   "envs/sternwarte/pano.ktx2",
+   "envs/sternwarte/room.glb"
+  ],
+  "bytes": 62022486
+ },
+ "envs/werkstatt": {
+  "quelle": "52b47f57db55aaade2be",
+  "art": "raum",
+  "dreiecke": 233540,
+  "gpu": 68464528,
+  "notiz": "849k Dreiecke vorher, Abweichung 1.89 px, Farbtexturen zu 81 % scharf, 1565 helle Punkte aus den Lightmaps genommen",
+  "dateien": [
+   "envs/werkstatt/env.json",
+   "envs/werkstatt/lm_arch.ktx2",
+   "envs/werkstatt/lm_props.ktx2",
+   "envs/werkstatt/lm_rand.ktx2",
+   "envs/werkstatt/lm_tisch.ktx2",
+   "envs/werkstatt/pano.ktx2",
+   "envs/werkstatt/room.glb"
+  ],
+  "bytes": 62746474
+ },
+ "illustrationen/plus/abspann.webp": {
+  "quelle": "db6ae2919466472c3256",
+  "art": "bild",
+  "dreiecke": 0,
+  "gpu": 0,
+  "notiz": "571 → 314 kB",
+  "dateien": [
+   "illustrationen/plus/abspann.avif"
+  ],
+  "bytes": 313995
+ },
+ "illustrationen/plus/band-2.webp": {
+  "quelle": "db8691a055d5005d59ee",
+  "art": "bild",
+  "dreiecke": 0,
+  "gpu": 0,
+  "notiz": "235 → 157 kB",
+  "dateien": [
+   "illustrationen/plus/band-2.avif"
+  ],
+  "bytes": 156971
+ },
+ "illustrationen/plus/einband-1.webp": {
+  "quelle": "cbb8e2191a80fc5cee68",
+  "art": "bild",
+  "dreiecke": 0,
+  "gpu": 0,
+  "notiz": "173 → 103 kB",
+  "dateien": [
+   "illustrationen/plus/einband-1.avif"
+  ],
+  "bytes": 102922
+ },
+ "illustrationen/plus/einband-2.webp": {
+  "quelle": "ef1563ed5e9fef8d1c63",
+  "art": "bild",
+  "dreiecke": 0,
+  "gpu": 0,
+  "notiz": "201 → 110 kB",
+  "dateien": [
+   "illustrationen/plus/einband-2.avif"
+  ],
+  "bytes": 110416
+ },
+ "illustrationen/plus/etappe-01.webp": {
+  "quelle": "7a27d67331032e30c6b9",
+  "art": "bild",
+  "dreiecke": 0,
+  "gpu": 0,
+  "notiz": "310 → 86 kB",
+  "dateien": [
+   "illustrationen/plus/etappe-01.avif"
+  ],
+  "bytes": 86224
+ },
+ "illustrationen/plus/etappe-02.webp": {
+  "quelle": "a77e92feadfcff229e54",
+  "art": "bild",
+  "dreiecke": 0,
+  "gpu": 0,
+  "notiz": "218 → 61 kB",
+  "dateien": [
+   "illustrationen/plus/etappe-02.avif"
+  ],
+  "bytes": 61118
+ },
+ "illustrationen/plus/etappe-03.webp": {
+  "quelle": "21648aecf7b5d53de71b",
+  "art": "bild",
+  "dreiecke": 0,
+  "gpu": 0,
+  "notiz": "449 → 120 kB",
+  "dateien": [
+   "illustrationen/plus/etappe-03.avif"
+  ],
+  "bytes": 120109
+ },
+ "illustrationen/plus/etappe-04.webp": {
+  "quelle": "ff23fd46a7db76facc88",
+  "art": "bild",
+  "dreiecke": 0,
+  "gpu": 0,
+  "notiz": "249 → 68 kB",
+  "dateien": [
+   "illustrationen/plus/etappe-04.avif"
+  ],
+  "bytes": 67524
+ },
+ "illustrationen/plus/etappe-05.webp": {
+  "quelle": "d58a40b5d6c3f09bcd6a",
+  "art": "bild",
+  "dreiecke": 0,
+  "gpu": 0,
+  "notiz": "439 → 104 kB",
+  "dateien": [
+   "illustrationen/plus/etappe-05.avif"
+  ],
+  "bytes": 104396
+ },
+ "illustrationen/plus/etappe-06.webp": {
+  "quelle": "556ce69447244917dc5d",
+  "art": "bild",
+  "dreiecke": 0,
+  "gpu": 0,
+  "notiz": "409 → 94 kB",
+  "dateien": [
+   "illustrationen/plus/etappe-06.avif"
+  ],
+  "bytes": 93763
+ },
+ "illustrationen/plus/etappe-07.webp": {
+  "quelle": "c81284ca23354cbc3dad",
+  "art": "bild",
+  "dreiecke": 0,
+  "gpu": 0,
+  "notiz": "347 → 89 kB",
+  "dateien": [
+   "illustrationen/plus/etappe-07.avif"
+  ],
+  "bytes": 88772
+ },
+ "illustrationen/plus/etappe-08.webp": {
+  "quelle": "455cc23b919e140a1039",
+  "art": "bild",
+  "dreiecke": 0,
+  "gpu": 0,
+  "notiz": "239 → 64 kB",
+  "dateien": [
+   "illustrationen/plus/etappe-08.avif"
+  ],
+  "bytes": 64262
+ },
+ "illustrationen/plus/etappe-09.webp": {
+  "quelle": "9c2f631e09f96876e78e",
+  "art": "bild",
+  "dreiecke": 0,
+  "gpu": 0,
+  "notiz": "303 → 77 kB",
+  "dateien": [
+   "illustrationen/plus/etappe-09.avif"
+  ],
+  "bytes": 77469
+ },
+ "illustrationen/plus/etappe-10.webp": {
+  "quelle": "007912909b2b892279f6",
+  "art": "bild",
+  "dreiecke": 0,
+  "gpu": 0,
+  "notiz": "273 → 79 kB",
+  "dateien": [
+   "illustrationen/plus/etappe-10.avif"
+  ],
+  "bytes": 78524
+ },
+ "illustrationen/plus/haende.webp": {
+  "quelle": "9b1bf2c99f42e9dc7c3a",
+  "art": "bild",
+  "dreiecke": 0,
+  "gpu": 0,
+  "notiz": "98 → 66 kB",
+  "dateien": [
+   "illustrationen/plus/haende.avif"
+  ],
+  "bytes": 65508
+ },
+ "illustrationen/plus/handschuhe.webp": {
+  "quelle": "3aa621800cb375062fb2",
+  "art": "bild",
+  "dreiecke": 0,
+  "gpu": 0,
+  "notiz": "144 → 98 kB",
+  "dateien": [
+   "illustrationen/plus/handschuhe.avif"
+  ],
+  "bytes": 97718
+ },
+ "illustrationen/plus/level-01.webp": {
+  "quelle": "af7d0c86920f62164235",
+  "art": "bild",
+  "dreiecke": 0,
+  "gpu": 0,
+  "notiz": "63 → 25 kB",
+  "dateien": [
+   "illustrationen/plus/level-01.avif"
+  ],
+  "bytes": 24806
+ },
+ "illustrationen/plus/level-02.webp": {
+  "quelle": "07325387154078da4b73",
+  "art": "bild",
+  "dreiecke": 0,
+  "gpu": 0,
+  "notiz": "76 → 29 kB",
+  "dateien": [
+   "illustrationen/plus/level-02.avif"
+  ],
+  "bytes": 28929
+ },
+ "illustrationen/plus/level-03.webp": {
+  "quelle": "9aa1623d6df3da7b3a3d",
+  "art": "bild",
+  "dreiecke": 0,
+  "gpu": 0,
+  "notiz": "86 → 32 kB",
+  "dateien": [
+   "illustrationen/plus/level-03.avif"
+  ],
+  "bytes": 32200
+ },
+ "illustrationen/plus/level-04.webp": {
+  "quelle": "0de9fdf71ee1e22a7827",
+  "art": "bild",
+  "dreiecke": 0,
+  "gpu": 0,
+  "notiz": "84 → 31 kB",
+  "dateien": [
+   "illustrationen/plus/level-04.avif"
+  ],
+  "bytes": 31299
+ },
+ "illustrationen/plus/level-05.webp": {
+  "quelle": "fc3e36fa1fd066b8d7c4",
+  "art": "bild",
+  "dreiecke": 0,
+  "gpu": 0,
+  "notiz": "98 → 36 kB",
+  "dateien": [
+   "illustrationen/plus/level-05.avif"
+  ],
+  "bytes": 36454
+ },
+ "illustrationen/plus/level-06.webp": {
+  "quelle": "ac6a354c39d2c6d79a4f",
+  "art": "bild",
+  "dreiecke": 0,
+  "gpu": 0,
+  "notiz": "56 → 21 kB",
+  "dateien": [
+   "illustrationen/plus/level-06.avif"
+  ],
+  "bytes": 21325
+ },
+ "illustrationen/plus/level-07.webp": {
+  "quelle": "df75ae295563c5eecafc",
+  "art": "bild",
+  "dreiecke": 0,
+  "gpu": 0,
+  "notiz": "138 → 48 kB",
+  "dateien": [
+   "illustrationen/plus/level-07.avif"
+  ],
+  "bytes": 47823
+ },
+ "illustrationen/plus/level-08.webp": {
+  "quelle": "662477cacc8bac25eceb",
+  "art": "bild",
+  "dreiecke": 0,
+  "gpu": 0,
+  "notiz": "109 → 41 kB",
+  "dateien": [
+   "illustrationen/plus/level-08.avif"
+  ],
+  "bytes": 40672
+ },
+ "illustrationen/plus/level-09.webp": {
+  "quelle": "1edf096cf3eae352d74c",
+  "art": "bild",
+  "dreiecke": 0,
+  "gpu": 0,
+  "notiz": "126 → 47 kB",
+  "dateien": [
+   "illustrationen/plus/level-09.avif"
+  ],
+  "bytes": 47067
+ },
+ "illustrationen/plus/level-10.webp": {
+  "quelle": "f7cc9bf07055c9fca917",
+  "art": "bild",
+  "dreiecke": 0,
+  "gpu": 0,
+  "notiz": "166 → 58 kB",
+  "dateien": [
+   "illustrationen/plus/level-10.avif"
+  ],
+  "bytes": 58052
+ },
+ "illustrationen/plus/level-100.webp": {
+  "quelle": "68f42d0c8f755d25e8e6",
+  "art": "bild",
+  "dreiecke": 0,
+  "gpu": 0,
+  "notiz": "107 → 39 kB",
+  "dateien": [
+   "illustrationen/plus/level-100.avif"
+  ],
+  "bytes": 38635
+ },
+ "illustrationen/plus/level-101.webp": {
+  "quelle": "37d3367a5d6e5a5a74c9",
+  "art": "bild",
+  "dreiecke": 0,
+  "gpu": 0,
+  "notiz": "122 → 38 kB",
+  "dateien": [
+   "illustrationen/plus/level-101.avif"
+  ],
+  "bytes": 38305
+ },
+ "illustrationen/plus/level-102.webp": {
+  "quelle": "1f1f425c2ed532481b73",
+  "art": "bild",
+  "dreiecke": 0,
+  "gpu": 0,
+  "notiz": "151 → 39 kB",
+  "dateien": [
+   "illustrationen/plus/level-102.avif"
+  ],
+  "bytes": 38988
+ },
+ "illustrationen/plus/level-103.webp": {
+  "quelle": "18e721cfbf812bf258e1",
+  "art": "bild",
+  "dreiecke": 0,
+  "gpu": 0,
+  "notiz": "127 → 42 kB",
+  "dateien": [
+   "illustrationen/plus/level-103.avif"
+  ],
+  "bytes": 42194
+ },
+ "illustrationen/plus/level-104.webp": {
+  "quelle": "fdccc0f9e1c64823d788",
+  "art": "bild",
+  "dreiecke": 0,
+  "gpu": 0,
+  "notiz": "140 → 46 kB",
+  "dateien": [
+   "illustrationen/plus/level-104.avif"
+  ],
+  "bytes": 46301
+ },
+ "illustrationen/plus/level-105.webp": {
+  "quelle": "3971b7102bbf40cca67d",
+  "art": "bild",
+  "dreiecke": 0,
+  "gpu": 0,
+  "notiz": "65 → 18 kB",
+  "dateien": [
+   "illustrationen/plus/level-105.avif"
+  ],
+  "bytes": 18133
+ },
+ "illustrationen/plus/level-106.webp": {
+  "quelle": "d0dbd9c5b6583c126c7e",
+  "art": "bild",
+  "dreiecke": 0,
+  "gpu": 0,
+  "notiz": "152 → 43 kB",
+  "dateien": [
+   "illustrationen/plus/level-106.avif"
+  ],
+  "bytes": 42805
+ },
+ "illustrationen/plus/level-107.webp": {
+  "quelle": "ed63622dc64e789f3e1f",
+  "art": "bild",
+  "dreiecke": 0,
+  "gpu": 0,
+  "notiz": "74 → 25 kB",
+  "dateien": [
+   "illustrationen/plus/level-107.avif"
+  ],
+  "bytes": 25386
+ },
+ "illustrationen/plus/level-108.webp": {
+  "quelle": "555d5c509aef8bdd4b8f",
+  "art": "bild",
+  "dreiecke": 0,
+  "gpu": 0,
+  "notiz": "114 → 35 kB",
+  "dateien": [
+   "illustrationen/plus/level-108.avif"
+  ],
+  "bytes": 35116
+ },
+ "illustrationen/plus/level-109.webp": {
+  "quelle": "87ffe7216cdd2c907859",
+  "art": "bild",
+  "dreiecke": 0,
+  "gpu": 0,
+  "notiz": "66 → 22 kB",
+  "dateien": [
+   "illustrationen/plus/level-109.avif"
+  ],
+  "bytes": 22250
+ },
+ "illustrationen/plus/level-11.webp": {
+  "quelle": "786755e73349bb6e2701",
+  "art": "bild",
+  "dreiecke": 0,
+  "gpu": 0,
+  "notiz": "84 → 30 kB",
+  "dateien": [
+   "illustrationen/plus/level-11.avif"
+  ],
+  "bytes": 29958
+ },
+ "illustrationen/plus/level-110.webp": {
+  "quelle": "2ad8fd1f695348f61256",
+  "art": "bild",
+  "dreiecke": 0,
+  "gpu": 0,
+  "notiz": "119 → 39 kB",
+  "dateien": [
+   "illustrationen/plus/level-110.avif"
+  ],
+  "bytes": 38821
+ },
+ "illustrationen/plus/level-111.webp": {
+  "quelle": "6a2ac82da6a57a877589",
+  "art": "bild",
+  "dreiecke": 0,
+  "gpu": 0,
+  "notiz": "122 → 41 kB",
+  "dateien": [
+   "illustrationen/plus/level-111.avif"
+  ],
+  "bytes": 40884
+ },
+ "illustrationen/plus/level-112.webp": {
+  "quelle": "11f63bae3fd0e1f97ae6",
+  "art": "bild",
+  "dreiecke": 0,
+  "gpu": 0,
+  "notiz": "156 → 46 kB",
+  "dateien": [
+   "illustrationen/plus/level-112.avif"
+  ],
+  "bytes": 46073
+ },
+ "illustrationen/plus/level-113.webp": {
+  "quelle": "f5b17764b72a7034c6fc",
+  "art": "bild",
+  "dreiecke": 0,
+  "gpu": 0,
+  "notiz": "140 → 47 kB",
+  "dateien": [
+   "illustrationen/plus/level-113.avif"
+  ],
+  "bytes": 46505
+ },
+ "illustrationen/plus/level-114.webp": {
+  "quelle": "a6c94ea904ba0add25c8",
+  "art": "bild",
+  "dreiecke": 0,
+  "gpu": 0,
+  "notiz": "107 → 34 kB",
+  "dateien": [
+   "illustrationen/plus/level-114.avif"
+  ],
+  "bytes": 33543
+ },
+ "illustrationen/plus/level-115.webp": {
+  "quelle": "aa0753507d5e904bc37f",
+  "art": "bild",
+  "dreiecke": 0,
+  "gpu": 0,
+  "notiz": "181 → 53 kB",
+  "dateien": [
+   "illustrationen/plus/level-115.avif"
+  ],
+  "bytes": 53181
+ },
+ "illustrationen/plus/level-116.webp": {
+  "quelle": "2636c2481b5549186890",
+  "art": "bild",
+  "dreiecke": 0,
+  "gpu": 0,
+  "notiz": "127 → 38 kB",
+  "dateien": [
+   "illustrationen/plus/level-116.avif"
+  ],
+  "bytes": 38149
+ },
+ "illustrationen/plus/level-117.webp": {
+  "quelle": "00a44877d175a4c803fe",
+  "art": "bild",
+  "dreiecke": 0,
+  "gpu": 0,
+  "notiz": "111 → 38 kB",
+  "dateien": [
+   "illustrationen/plus/level-117.avif"
+  ],
+  "bytes": 37580
+ },
+ "illustrationen/plus/level-118.webp": {
+  "quelle": "6283123c4837e2c1a5ca",
+  "art": "bild",
+  "dreiecke": 0,
+  "gpu": 0,
+  "notiz": "229 → 74 kB",
+  "dateien": [
+   "illustrationen/plus/level-118.avif"
+  ],
+  "bytes": 73668
+ },
+ "illustrationen/plus/level-119.webp": {
+  "quelle": "6288a9f9370f30c84cf3",
+  "art": "bild",
+  "dreiecke": 0,
+  "gpu": 0,
+  "notiz": "107 → 35 kB",
+  "dateien": [
+   "illustrationen/plus/level-119.avif"
+  ],
+  "bytes": 35420
+ },
+ "illustrationen/plus/level-12.webp": {
+  "quelle": "1d5b237ba0c2cbab1f12",
+  "art": "bild",
+  "dreiecke": 0,
+  "gpu": 0,
+  "notiz": "96 → 36 kB",
+  "dateien": [
+   "illustrationen/plus/level-12.avif"
+  ],
+  "bytes": 36302
+ },
+ "illustrationen/plus/level-120.webp": {
+  "quelle": "471fb6c55a13080fc146",
+  "art": "bild",
+  "dreiecke": 0,
+  "gpu": 0,
+  "notiz": "186 → 60 kB",
+  "dateien": [
+   "illustrationen/plus/level-120.avif"
+  ],
+  "bytes": 59554
+ },
+ "illustrationen/plus/level-13.webp": {
+  "quelle": "ce566903a6b2e61ef7ff",
+  "art": "bild",
+  "dreiecke": 0,
+  "gpu": 0,
+  "notiz": "79 → 29 kB",
+  "dateien": [
+   "illustrationen/plus/level-13.avif"
+  ],
+  "bytes": 29187
+ },
+ "illustrationen/plus/level-14.webp": {
+  "quelle": "15a20a582ee9b2592ad4",
+  "art": "bild",
+  "dreiecke": 0,
+  "gpu": 0,
+  "notiz": "89 → 33 kB",
+  "dateien": [
+   "illustrationen/plus/level-14.avif"
+  ],
+  "bytes": 33307
+ },
+ "illustrationen/plus/level-15.webp": {
+  "quelle": "97477dd07a6424345226",
+  "art": "bild",
+  "dreiecke": 0,
+  "gpu": 0,
+  "notiz": "69 → 26 kB",
+  "dateien": [
+   "illustrationen/plus/level-15.avif"
+  ],
+  "bytes": 26039
+ },
+ "illustrationen/plus/level-16.webp": {
+  "quelle": "afbdabfcbe76f1dd8f1c",
+  "art": "bild",
+  "dreiecke": 0,
+  "gpu": 0,
+  "notiz": "120 → 44 kB",
+  "dateien": [
+   "illustrationen/plus/level-16.avif"
+  ],
+  "bytes": 44150
+ },
+ "illustrationen/plus/level-17.webp": {
+  "quelle": "4440ff1ac3f1ff3f9271",
+  "art": "bild",
+  "dreiecke": 0,
+  "gpu": 0,
+  "notiz": "50 → 19 kB",
+  "dateien": [
+   "illustrationen/plus/level-17.avif"
+  ],
+  "bytes": 18947
+ },
+ "illustrationen/plus/level-18.webp": {
+  "quelle": "9ef25d55a27b7ce0d9a4",
+  "art": "bild",
+  "dreiecke": 0,
+  "gpu": 0,
+  "notiz": "98 → 35 kB",
+  "dateien": [
+   "illustrationen/plus/level-18.avif"
+  ],
+  "bytes": 34794
+ },
+ "illustrationen/plus/level-19.webp": {
+  "quelle": "f39941b029385cdc3200",
+  "art": "bild",
+  "dreiecke": 0,
+  "gpu": 0,
+  "notiz": "107 → 41 kB",
+  "dateien": [
+   "illustrationen/plus/level-19.avif"
+  ],
+  "bytes": 40971
+ },
+ "illustrationen/plus/level-20.webp": {
+  "quelle": "8ace3632a118bfbc17ac",
+  "art": "bild",
+  "dreiecke": 0,
+  "gpu": 0,
+  "notiz": "82 → 31 kB",
+  "dateien": [
+   "illustrationen/plus/level-20.avif"
+  ],
+  "bytes": 30589
+ },
+ "illustrationen/plus/level-21.webp": {
+  "quelle": "fc30f48a0d46745620d0",
+  "art": "bild",
+  "dreiecke": 0,
+  "gpu": 0,
+  "notiz": "119 → 38 kB",
+  "dateien": [
+   "illustrationen/plus/level-21.avif"
+  ],
+  "bytes": 37833
+ },
+ "illustrationen/plus/level-22.webp": {
+  "quelle": "fce60d9cfc63b6f3c791",
+  "art": "bild",
+  "dreiecke": 0,
+  "gpu": 0,
+  "notiz": "161 → 53 kB",
+  "dateien": [
+   "illustrationen/plus/level-22.avif"
+  ],
+  "bytes": 52687
+ },
+ "illustrationen/plus/level-23.webp": {
+  "quelle": "eb0043b68467bc7a12fb",
+  "art": "bild",
+  "dreiecke": 0,
+  "gpu": 0,
+  "notiz": "157 → 53 kB",
+  "dateien": [
+   "illustrationen/plus/level-23.avif"
+  ],
+  "bytes": 52866
+ },
+ "illustrationen/plus/level-24.webp": {
+  "quelle": "cb47921e85aa9a1e59f7",
+  "art": "bild",
+  "dreiecke": 0,
+  "gpu": 0,
+  "notiz": "134 → 44 kB",
+  "dateien": [
+   "illustrationen/plus/level-24.avif"
+  ],
+  "bytes": 43984
+ },
+ "illustrationen/plus/level-25.webp": {
+  "quelle": "dea36a13df1501a253d5",
+  "art": "bild",
+  "dreiecke": 0,
+  "gpu": 0,
+  "notiz": "145 → 47 kB",
+  "dateien": [
+   "illustrationen/plus/level-25.avif"
+  ],
+  "bytes": 46670
+ },
+ "illustrationen/plus/level-26.webp": {
+  "quelle": "2d2588396b16a0e57389",
+  "art": "bild",
+  "dreiecke": 0,
+  "gpu": 0,
+  "notiz": "90 → 27 kB",
+  "dateien": [
+   "illustrationen/plus/level-26.avif"
+  ],
+  "bytes": 26944
+ },
+ "illustrationen/plus/level-27.webp": {
+  "quelle": "dfc50a40cb68a812561d",
+  "art": "bild",
+  "dreiecke": 0,
+  "gpu": 0,
+  "notiz": "158 → 52 kB",
+  "dateien": [
+   "illustrationen/plus/level-27.avif"
+  ],
+  "bytes": 51682
+ },
+ "illustrationen/plus/level-28.webp": {
+  "quelle": "c9a2c55054f764e428cd",
+  "art": "bild",
+  "dreiecke": 0,
+  "gpu": 0,
+  "notiz": "145 → 49 kB",
+  "dateien": [
+   "illustrationen/plus/level-28.avif"
+  ],
+  "bytes": 48879
+ },
+ "illustrationen/plus/level-29.webp": {
+  "quelle": "408574fbec047c9b21b7",
+  "art": "bild",
+  "dreiecke": 0,
+  "gpu": 0,
+  "notiz": "99 → 33 kB",
+  "dateien": [
+   "illustrationen/plus/level-29.avif"
+  ],
+  "bytes": 32792
+ },
+ "illustrationen/plus/level-30.webp": {
+  "quelle": "9ba22a666d822f648a25",
+  "art": "bild",
+  "dreiecke": 0,
+  "gpu": 0,
+  "notiz": "122 → 38 kB",
+  "dateien": [
+   "illustrationen/plus/level-30.avif"
+  ],
+  "bytes": 38103
+ },
+ "illustrationen/plus/level-31.webp": {
+  "quelle": "8a3cef3c4c0458cf3de8",
+  "art": "bild",
+  "dreiecke": 0,
+  "gpu": 0,
+  "notiz": "137 → 45 kB",
+  "dateien": [
+   "illustrationen/plus/level-31.avif"
+  ],
+  "bytes": 45108
+ },
+ "illustrationen/plus/level-32.webp": {
+  "quelle": "b885f1276cdb0a061c67",
+  "art": "bild",
+  "dreiecke": 0,
+  "gpu": 0,
+  "notiz": "65 → 21 kB",
+  "dateien": [
+   "illustrationen/plus/level-32.avif"
+  ],
+  "bytes": 21033
+ },
+ "illustrationen/plus/level-33.webp": {
+  "quelle": "a41526bccd89d9d99856",
+  "art": "bild",
+  "dreiecke": 0,
+  "gpu": 0,
+  "notiz": "79 → 26 kB",
+  "dateien": [
+   "illustrationen/plus/level-33.avif"
+  ],
+  "bytes": 25604
+ },
+ "illustrationen/plus/level-34.webp": {
+  "quelle": "eebdb6e898505bffeb99",
+  "art": "bild",
+  "dreiecke": 0,
+  "gpu": 0,
+  "notiz": "131 → 40 kB",
+  "dateien": [
+   "illustrationen/plus/level-34.avif"
+  ],
+  "bytes": 40013
+ },
+ "illustrationen/plus/level-35.webp": {
+  "quelle": "797eaa3d03f94ffd9dcc",
+  "art": "bild",
+  "dreiecke": 0,
+  "gpu": 0,
+  "notiz": "161 → 50 kB",
+  "dateien": [
+   "illustrationen/plus/level-35.avif"
+  ],
+  "bytes": 49786
+ },
+ "illustrationen/plus/level-36.webp": {
+  "quelle": "37030c0dec5bfa8a2f4b",
+  "art": "bild",
+  "dreiecke": 0,
+  "gpu": 0,
+  "notiz": "160 → 51 kB",
+  "dateien": [
+   "illustrationen/plus/level-36.avif"
+  ],
+  "bytes": 50930
+ },
+ "illustrationen/plus/level-37.webp": {
+  "quelle": "a5660568b7917c964732",
+  "art": "bild",
+  "dreiecke": 0,
+  "gpu": 0,
+  "notiz": "140 → 46 kB",
+  "dateien": [
+   "illustrationen/plus/level-37.avif"
+  ],
+  "bytes": 46259
+ },
+ "illustrationen/plus/level-38.webp": {
+  "quelle": "fb88300e9ba8b793233d",
+  "art": "bild",
+  "dreiecke": 0,
+  "gpu": 0,
+  "notiz": "86 → 29 kB",
+  "dateien": [
+   "illustrationen/plus/level-38.avif"
+  ],
+  "bytes": 29471
+ },
+ "illustrationen/plus/level-39.webp": {
+  "quelle": "11b7affef93b78f1b29a",
+  "art": "bild",
+  "dreiecke": 0,
+  "gpu": 0,
+  "notiz": "128 → 39 kB",
+  "dateien": [
+   "illustrationen/plus/level-39.avif"
+  ],
+  "bytes": 39344
+ },
+ "illustrationen/plus/level-40.webp": {
+  "quelle": "d93e53dbfe0efc54de6a",
+  "art": "bild",
+  "dreiecke": 0,
+  "gpu": 0,
+  "notiz": "73 → 23 kB",
+  "dateien": [
+   "illustrationen/plus/level-40.avif"
+  ],
+  "bytes": 23392
+ },
+ "illustrationen/plus/level-41.webp": {
+  "quelle": "89d2203b1f582398bf7d",
+  "art": "bild",
+  "dreiecke": 0,
+  "gpu": 0,
+  "notiz": "113 → 37 kB",
+  "dateien": [
+   "illustrationen/plus/level-41.avif"
+  ],
+  "bytes": 36521
+ },
+ "illustrationen/plus/level-42.webp": {
+  "quelle": "84c7e23a6cee1171bb5c",
+  "art": "bild",
+  "dreiecke": 0,
+  "gpu": 0,
+  "notiz": "69 → 24 kB",
+  "dateien": [
+   "illustrationen/plus/level-42.avif"
+  ],
+  "bytes": 23730
+ },
+ "illustrationen/plus/level-43.webp": {
+  "quelle": "3eaf266b472e3bbf9a02",
+  "art": "bild",
+  "dreiecke": 0,
+  "gpu": 0,
+  "notiz": "163 → 53 kB",
+  "dateien": [
+   "illustrationen/plus/level-43.avif"
+  ],
+  "bytes": 53221
+ },
+ "illustrationen/plus/level-44.webp": {
+  "quelle": "422c674170d31a7b8d0b",
+  "art": "bild",
+  "dreiecke": 0,
+  "gpu": 0,
+  "notiz": "128 → 42 kB",
+  "dateien": [
+   "illustrationen/plus/level-44.avif"
+  ],
+  "bytes": 42365
+ },
+ "illustrationen/plus/level-45.webp": {
+  "quelle": "971e9b4488dfc551d3a2",
+  "art": "bild",
+  "dreiecke": 0,
+  "gpu": 0,
+  "notiz": "44 → 16 kB",
+  "dateien": [
+   "illustrationen/plus/level-45.avif"
+  ],
+  "bytes": 15826
+ },
+ "illustrationen/plus/level-46.webp": {
+  "quelle": "e56c61a26b1065d2ac6f",
+  "art": "bild",
+  "dreiecke": 0,
+  "gpu": 0,
+  "notiz": "73 → 25 kB",
+  "dateien": [
+   "illustrationen/plus/level-46.avif"
+  ],
+  "bytes": 24735
+ },
+ "illustrationen/plus/level-47.webp": {
+  "quelle": "7b23df0d779e6ac2d858",
+  "art": "bild",
+  "dreiecke": 0,
+  "gpu": 0,
+  "notiz": "73 → 24 kB",
+  "dateien": [
+   "illustrationen/plus/level-47.avif"
+  ],
+  "bytes": 24320
+ },
+ "illustrationen/plus/level-48.webp": {
+  "quelle": "16b82d4540b89d19079a",
+  "art": "bild",
+  "dreiecke": 0,
+  "gpu": 0,
+  "notiz": "92 → 31 kB",
+  "dateien": [
+   "illustrationen/plus/level-48.avif"
+  ],
+  "bytes": 31423
+ },
+ "illustrationen/plus/level-49.webp": {
+  "quelle": "f81e76fc2930323373ff",
+  "art": "bild",
+  "dreiecke": 0,
+  "gpu": 0,
+  "notiz": "164 → 49 kB",
+  "dateien": [
+   "illustrationen/plus/level-49.avif"
+  ],
+  "bytes": 49224
+ },
+ "illustrationen/plus/level-50.webp": {
+  "quelle": "2d3509beceae92869ea9",
+  "art": "bild",
+  "dreiecke": 0,
+  "gpu": 0,
+  "notiz": "140 → 45 kB",
+  "dateien": [
+   "illustrationen/plus/level-50.avif"
+  ],
+  "bytes": 45340
+ },
+ "illustrationen/plus/level-51.webp": {
+  "quelle": "c683a8e198372c1e2882",
+  "art": "bild",
+  "dreiecke": 0,
+  "gpu": 0,
+  "notiz": "92 → 29 kB",
+  "dateien": [
+   "illustrationen/plus/level-51.avif"
+  ],
+  "bytes": 28637
+ },
+ "illustrationen/plus/level-52.webp": {
+  "quelle": "5c8a0cf93ee88ca690cf",
+  "art": "bild",
+  "dreiecke": 0,
+  "gpu": 0,
+  "notiz": "161 → 47 kB",
+  "dateien": [
+   "illustrationen/plus/level-52.avif"
+  ],
+  "bytes": 47079
+ },
+ "illustrationen/plus/level-53.webp": {
+  "quelle": "e2c5047b2e3779d332b1",
+  "art": "bild",
+  "dreiecke": 0,
+  "gpu": 0,
+  "notiz": "117 → 39 kB",
+  "dateien": [
+   "illustrationen/plus/level-53.avif"
+  ],
+  "bytes": 39247
+ },
+ "illustrationen/plus/level-54.webp": {
+  "quelle": "e8f554c0e62b0cd1f2fd",
+  "art": "bild",
+  "dreiecke": 0,
+  "gpu": 0,
+  "notiz": "126 → 40 kB",
+  "dateien": [
+   "illustrationen/plus/level-54.avif"
+  ],
+  "bytes": 40328
+ },
+ "illustrationen/plus/level-55.webp": {
+  "quelle": "31e738ea25e281e762e8",
+  "art": "bild",
+  "dreiecke": 0,
+  "gpu": 0,
+  "notiz": "94 → 30 kB",
+  "dateien": [
+   "illustrationen/plus/level-55.avif"
+  ],
+  "bytes": 30311
+ },
+ "illustrationen/plus/level-56.webp": {
+  "quelle": "42ba85eeae72feadca5f",
+  "art": "bild",
+  "dreiecke": 0,
+  "gpu": 0,
+  "notiz": "116 → 38 kB",
+  "dateien": [
+   "illustrationen/plus/level-56.avif"
+  ],
+  "bytes": 37627
+ },
+ "illustrationen/plus/level-57.webp": {
+  "quelle": "e7ae654cb80aac3f8901",
+  "art": "bild",
+  "dreiecke": 0,
+  "gpu": 0,
+  "notiz": "76 → 24 kB",
+  "dateien": [
+   "illustrationen/plus/level-57.avif"
+  ],
+  "bytes": 24097
+ },
+ "illustrationen/plus/level-58.webp": {
+  "quelle": "e7c22f52d6e1fffebb45",
+  "art": "bild",
+  "dreiecke": 0,
+  "gpu": 0,
+  "notiz": "119 → 41 kB",
+  "dateien": [
+   "illustrationen/plus/level-58.avif"
+  ],
+  "bytes": 40844
+ },
+ "illustrationen/plus/level-59.webp": {
+  "quelle": "d56647793ccfb43cd02b",
+  "art": "bild",
+  "dreiecke": 0,
+  "gpu": 0,
+  "notiz": "129 → 44 kB",
+  "dateien": [
+   "illustrationen/plus/level-59.avif"
+  ],
+  "bytes": 43802
+ },
+ "illustrationen/plus/level-60.webp": {
+  "quelle": "457a5c9ae96086540710",
+  "art": "bild",
+  "dreiecke": 0,
+  "gpu": 0,
+  "notiz": "144 → 49 kB",
+  "dateien": [
+   "illustrationen/plus/level-60.avif"
+  ],
+  "bytes": 48725
+ },
+ "illustrationen/plus/level-61.webp": {
+  "quelle": "cf68d9fcf503a3e094a1",
+  "art": "bild",
+  "dreiecke": 0,
+  "gpu": 0,
+  "notiz": "83 → 28 kB",
+  "dateien": [
+   "illustrationen/plus/level-61.avif"
+  ],
+  "bytes": 27605
+ },
+ "illustrationen/plus/level-62.webp": {
+  "quelle": "357621e23a00a084885b",
+  "art": "bild",
+  "dreiecke": 0,
+  "gpu": 0,
+  "notiz": "122 → 42 kB",
+  "dateien": [
+   "illustrationen/plus/level-62.avif"
+  ],
+  "bytes": 42186
+ },
+ "illustrationen/plus/level-63.webp": {
+  "quelle": "3a0ab1340301a0a79b0a",
+  "art": "bild",
+  "dreiecke": 0,
+  "gpu": 0,
+  "notiz": "117 → 36 kB",
+  "dateien": [
+   "illustrationen/plus/level-63.avif"
+  ],
+  "bytes": 36117
+ },
+ "illustrationen/plus/level-64.webp": {
+  "quelle": "c55e5b455619d71a0ccf",
+  "art": "bild",
+  "dreiecke": 0,
+  "gpu": 0,
+  "notiz": "170 → 53 kB",
+  "dateien": [
+   "illustrationen/plus/level-64.avif"
+  ],
+  "bytes": 52806
+ },
+ "illustrationen/plus/level-65.webp": {
+  "quelle": "160f559d9ebfb36f8d91",
+  "art": "bild",
+  "dreiecke": 0,
+  "gpu": 0,
+  "notiz": "150 → 47 kB",
+  "dateien": [
+   "illustrationen/plus/level-65.avif"
+  ],
+  "bytes": 47403
+ },
+ "illustrationen/plus/level-66.webp": {
+  "quelle": "b160510dccc46c298a54",
+  "art": "bild",
+  "dreiecke": 0,
+  "gpu": 0,
+  "notiz": "132 → 46 kB",
+  "dateien": [
+   "illustrationen/plus/level-66.avif"
+  ],
+  "bytes": 45734
+ },
+ "illustrationen/plus/level-67.webp": {
+  "quelle": "40e4d2a28cd97304a226",
+  "art": "bild",
+  "dreiecke": 0,
+  "gpu": 0,
+  "notiz": "129 → 42 kB",
+  "dateien": [
+   "illustrationen/plus/level-67.avif"
+  ],
+  "bytes": 41747
+ },
+ "illustrationen/plus/level-68.webp": {
+  "quelle": "c6c133715890f92ae583",
+  "art": "bild",
+  "dreiecke": 0,
+  "gpu": 0,
+  "notiz": "90 → 27 kB",
+  "dateien": [
+   "illustrationen/plus/level-68.avif"
+  ],
+  "bytes": 26879
+ },
+ "illustrationen/plus/level-69.webp": {
+  "quelle": "adb8046ae7e7fa082e1b",
+  "art": "bild",
+  "dreiecke": 0,
+  "gpu": 0,
+  "notiz": "102 → 33 kB",
+  "dateien": [
+   "illustrationen/plus/level-69.avif"
+  ],
+  "bytes": 33050
+ },
+ "illustrationen/plus/level-70.webp": {
+  "quelle": "41143bc60c04530ad08f",
+  "art": "bild",
+  "dreiecke": 0,
+  "gpu": 0,
+  "notiz": "75 → 25 kB",
+  "dateien": [
+   "illustrationen/plus/level-70.avif"
+  ],
+  "bytes": 24692
+ },
+ "illustrationen/plus/level-71.webp": {
+  "quelle": "b8240723a70607b2d063",
+  "art": "bild",
+  "dreiecke": 0,
+  "gpu": 0,
+  "notiz": "126 → 37 kB",
+  "dateien": [
+   "illustrationen/plus/level-71.avif"
+  ],
+  "bytes": 37042
+ },
+ "illustrationen/plus/level-72.webp": {
+  "quelle": "6bc24cd03c223440624b",
+  "art": "bild",
+  "dreiecke": 0,
+  "gpu": 0,
+  "notiz": "80 → 26 kB",
+  "dateien": [
+   "illustrationen/plus/level-72.avif"
+  ],
+  "bytes": 26096
+ },
+ "illustrationen/plus/level-73.webp": {
+  "quelle": "02e047beb9f046169210",
+  "art": "bild",
+  "dreiecke": 0,
+  "gpu": 0,
+  "notiz": "103 → 31 kB",
+  "dateien": [
+   "illustrationen/plus/level-73.avif"
+  ],
+  "bytes": 30529
+ },
+ "illustrationen/plus/level-74.webp": {
+  "quelle": "a07300e30a9f0d5ee4f3",
+  "art": "bild",
+  "dreiecke": 0,
+  "gpu": 0,
+  "notiz": "133 → 43 kB",
+  "dateien": [
+   "illustrationen/plus/level-74.avif"
+  ],
+  "bytes": 42788
+ },
+ "illustrationen/plus/level-75.webp": {
+  "quelle": "e939181776207948e5ea",
+  "art": "bild",
+  "dreiecke": 0,
+  "gpu": 0,
+  "notiz": "124 → 42 kB",
+  "dateien": [
+   "illustrationen/plus/level-75.avif"
+  ],
+  "bytes": 42108
+ },
+ "illustrationen/plus/level-76.webp": {
+  "quelle": "495957992410c49cc7ca",
+  "art": "bild",
+  "dreiecke": 0,
+  "gpu": 0,
+  "notiz": "183 → 59 kB",
+  "dateien": [
+   "illustrationen/plus/level-76.avif"
+  ],
+  "bytes": 58881
+ },
+ "illustrationen/plus/level-77.webp": {
+  "quelle": "6b9c8b94bb7e10000650",
+  "art": "bild",
+  "dreiecke": 0,
+  "gpu": 0,
+  "notiz": "173 → 55 kB",
+  "dateien": [
+   "illustrationen/plus/level-77.avif"
+  ],
+  "bytes": 54810
+ },
+ "illustrationen/plus/level-78.webp": {
+  "quelle": "19b2324c6a8585866601",
+  "art": "bild",
+  "dreiecke": 0,
+  "gpu": 0,
+  "notiz": "87 → 29 kB",
+  "dateien": [
+   "illustrationen/plus/level-78.avif"
+  ],
+  "bytes": 28873
+ },
+ "illustrationen/plus/level-79.webp": {
+  "quelle": "cebdbad2586e0db0f420",
+  "art": "bild",
+  "dreiecke": 0,
+  "gpu": 0,
+  "notiz": "157 → 47 kB",
+  "dateien": [
+   "illustrationen/plus/level-79.avif"
+  ],
+  "bytes": 46621
+ },
+ "illustrationen/plus/level-80.webp": {
+  "quelle": "d42b77b070893cf6969c",
+  "art": "bild",
+  "dreiecke": 0,
+  "gpu": 0,
+  "notiz": "76 → 22 kB",
+  "dateien": [
+   "illustrationen/plus/level-80.avif"
+  ],
+  "bytes": 22322
+ },
+ "illustrationen/plus/level-81.webp": {
+  "quelle": "17e24d5aea604ee45865",
+  "art": "bild",
+  "dreiecke": 0,
+  "gpu": 0,
+  "notiz": "97 → 32 kB",
+  "dateien": [
+   "illustrationen/plus/level-81.avif"
+  ],
+  "bytes": 32241
+ },
+ "illustrationen/plus/level-82.webp": {
+  "quelle": "55fa76f174b9a0371f82",
+  "art": "bild",
+  "dreiecke": 0,
+  "gpu": 0,
+  "notiz": "112 → 35 kB",
+  "dateien": [
+   "illustrationen/plus/level-82.avif"
+  ],
+  "bytes": 35039
+ },
+ "illustrationen/plus/level-83.webp": {
+  "quelle": "7cabeb4578e1695c5738",
+  "art": "bild",
+  "dreiecke": 0,
+  "gpu": 0,
+  "notiz": "52 → 16 kB",
+  "dateien": [
+   "illustrationen/plus/level-83.avif"
+  ],
+  "bytes": 15794
+ },
+ "illustrationen/plus/level-84.webp": {
+  "quelle": "af0b93146bcfd74ccfd6",
+  "art": "bild",
+  "dreiecke": 0,
+  "gpu": 0,
+  "notiz": "62 → 21 kB",
+  "dateien": [
+   "illustrationen/plus/level-84.avif"
+  ],
+  "bytes": 20505
+ },
+ "illustrationen/plus/level-85.webp": {
+  "quelle": "f81c36594149baa19b30",
+  "art": "bild",
+  "dreiecke": 0,
+  "gpu": 0,
+  "notiz": "123 → 41 kB",
+  "dateien": [
+   "illustrationen/plus/level-85.avif"
+  ],
+  "bytes": 40852
+ },
+ "illustrationen/plus/level-86.webp": {
+  "quelle": "e95a1367fd52dba7305d",
+  "art": "bild",
+  "dreiecke": 0,
+  "gpu": 0,
+  "notiz": "79 → 26 kB",
+  "dateien": [
+   "illustrationen/plus/level-86.avif"
+  ],
+  "bytes": 25968
+ },
+ "illustrationen/plus/level-87.webp": {
+  "quelle": "9f91e81fe6d844e25905",
+  "art": "bild",
+  "dreiecke": 0,
+  "gpu": 0,
+  "notiz": "91 → 29 kB",
+  "dateien": [
+   "illustrationen/plus/level-87.avif"
+  ],
+  "bytes": 29477
+ },
+ "illustrationen/plus/level-88.webp": {
+  "quelle": "cff767a0737fe4cd045f",
+  "art": "bild",
+  "dreiecke": 0,
+  "gpu": 0,
+  "notiz": "99 → 32 kB",
+  "dateien": [
+   "illustrationen/plus/level-88.avif"
+  ],
+  "bytes": 31821
+ },
+ "illustrationen/plus/level-89.webp": {
+  "quelle": "ecd9346c9cf17d99cb45",
+  "art": "bild",
+  "dreiecke": 0,
+  "gpu": 0,
+  "notiz": "145 → 46 kB",
+  "dateien": [
+   "illustrationen/plus/level-89.avif"
+  ],
+  "bytes": 45536
+ },
+ "illustrationen/plus/level-90.webp": {
+  "quelle": "1114ba7e233c7a36bfa5",
+  "art": "bild",
+  "dreiecke": 0,
+  "gpu": 0,
+  "notiz": "137 → 46 kB",
+  "dateien": [
+   "illustrationen/plus/level-90.avif"
+  ],
+  "bytes": 46438
+ },
+ "illustrationen/plus/level-91.webp": {
+  "quelle": "e6ade7a3c2353f6c4cf7",
+  "art": "bild",
+  "dreiecke": 0,
+  "gpu": 0,
+  "notiz": "158 → 46 kB",
+  "dateien": [
+   "illustrationen/plus/level-91.avif"
+  ],
+  "bytes": 45623
+ },
+ "illustrationen/plus/level-92.webp": {
+  "quelle": "68f28fffa685b9c2fb5f",
+  "art": "bild",
+  "dreiecke": 0,
+  "gpu": 0,
+  "notiz": "131 → 43 kB",
+  "dateien": [
+   "illustrationen/plus/level-92.avif"
+  ],
+  "bytes": 42744
+ },
+ "illustrationen/plus/level-93.webp": {
+  "quelle": "e8492f38b47e4efe38c8",
+  "art": "bild",
+  "dreiecke": 0,
+  "gpu": 0,
+  "notiz": "165 → 56 kB",
+  "dateien": [
+   "illustrationen/plus/level-93.avif"
+  ],
+  "bytes": 56038
+ },
+ "illustrationen/plus/level-94.webp": {
+  "quelle": "5d1abdcfc8dc98a76d70",
+  "art": "bild",
+  "dreiecke": 0,
+  "gpu": 0,
+  "notiz": "123 → 39 kB",
+  "dateien": [
+   "illustrationen/plus/level-94.avif"
+  ],
+  "bytes": 38506
+ },
+ "illustrationen/plus/level-95.webp": {
+  "quelle": "c343cf9c4ede2f954d21",
+  "art": "bild",
+  "dreiecke": 0,
+  "gpu": 0,
+  "notiz": "136 → 45 kB",
+  "dateien": [
+   "illustrationen/plus/level-95.avif"
+  ],
+  "bytes": 45023
+ },
+ "illustrationen/plus/level-96.webp": {
+  "quelle": "4b801efbdbfaf43d7bc7",
+  "art": "bild",
+  "dreiecke": 0,
+  "gpu": 0,
+  "notiz": "49 → 17 kB",
+  "dateien": [
+   "illustrationen/plus/level-96.avif"
+  ],
+  "bytes": 17151
+ },
+ "illustrationen/plus/level-97.webp": {
+  "quelle": "d4e876279065394091cb",
+  "art": "bild",
+  "dreiecke": 0,
+  "gpu": 0,
+  "notiz": "127 → 41 kB",
+  "dateien": [
+   "illustrationen/plus/level-97.avif"
+  ],
+  "bytes": 41400
+ },
+ "illustrationen/plus/level-98.webp": {
+  "quelle": "9dbab8bee460d5f3c58e",
+  "art": "bild",
+  "dreiecke": 0,
+  "gpu": 0,
+  "notiz": "195 → 54 kB",
+  "dateien": [
+   "illustrationen/plus/level-98.avif"
+  ],
+  "bytes": 53681
+ },
+ "illustrationen/plus/level-99.webp": {
+  "quelle": "232e85229ac93bed706a",
+  "art": "bild",
+  "dreiecke": 0,
+  "gpu": 0,
+  "notiz": "110 → 38 kB",
+  "dateien": [
+   "illustrationen/plus/level-99.avif"
+  ],
+  "bytes": 37784
+ },
+ "illustrationen/plus/post-01.webp": {
+  "quelle": "b7929566a8be8f0838db",
+  "art": "bild",
+  "dreiecke": 0,
+  "gpu": 0,
+  "notiz": "156 → 101 kB",
+  "dateien": [
+   "illustrationen/plus/post-01.avif"
+  ],
+  "bytes": 100911
+ },
+ "illustrationen/plus/post-02.webp": {
+  "quelle": "a62d3850e34f1a8f393a",
+  "art": "bild",
+  "dreiecke": 0,
+  "gpu": 0,
+  "notiz": "99 → 68 kB",
+  "dateien": [
+   "illustrationen/plus/post-02.avif"
+  ],
+  "bytes": 67627
+ },
+ "illustrationen/plus/post-03.webp": {
+  "quelle": "3f74a54054005c202f41",
+  "art": "bild",
+  "dreiecke": 0,
+  "gpu": 0,
+  "notiz": "173 → 117 kB",
+  "dateien": [
+   "illustrationen/plus/post-03.avif"
+  ],
+  "bytes": 116646
+ },
+ "illustrationen/plus/post-04.webp": {
+  "quelle": "bfac0538d33eadc1c867",
+  "art": "bild",
+  "dreiecke": 0,
+  "gpu": 0,
+  "notiz": "125 → 83 kB",
+  "dateien": [
+   "illustrationen/plus/post-04.avif"
+  ],
+  "bytes": 82551
+ },
+ "illustrationen/plus/post-05.webp": {
+  "quelle": "eca961b00e27fad615ba",
+  "art": "bild",
+  "dreiecke": 0,
+  "gpu": 0,
+  "notiz": "194 → 125 kB",
+  "dateien": [
+   "illustrationen/plus/post-05.avif"
+  ],
+  "bytes": 125198
+ },
+ "illustrationen/plus/post-06.webp": {
+  "quelle": "e7cc92d63108057a1758",
+  "art": "bild",
+  "dreiecke": 0,
+  "gpu": 0,
+  "notiz": "100 → 64 kB",
+  "dateien": [
+   "illustrationen/plus/post-06.avif"
+  ],
+  "bytes": 63595
+ },
+ "illustrationen/plus/post-07.webp": {
+  "quelle": "f0e0755a3a9e52431165",
+  "art": "bild",
+  "dreiecke": 0,
+  "gpu": 0,
+  "notiz": "167 → 114 kB",
+  "dateien": [
+   "illustrationen/plus/post-07.avif"
+  ],
+  "bytes": 113721
+ },
+ "illustrationen/plus/post-08.webp": {
+  "quelle": "39663521d8c58ce14dc7",
+  "art": "bild",
+  "dreiecke": 0,
+  "gpu": 0,
+  "notiz": "191 → 127 kB",
+  "dateien": [
+   "illustrationen/plus/post-08.avif"
+  ],
+  "bytes": 126809
+ },
+ "illustrationen/plus/post-09.webp": {
+  "quelle": "d33d66f9e3a8b35aed73",
+  "art": "bild",
+  "dreiecke": 0,
+  "gpu": 0,
+  "notiz": "234 → 143 kB",
+  "dateien": [
+   "illustrationen/plus/post-09.avif"
+  ],
+  "bytes": 142621
+ },
+ "illustrationen/plus/post-10.webp": {
+  "quelle": "3604661417b2304c6d38",
+  "art": "bild",
+  "dreiecke": 0,
+  "gpu": 0,
+  "notiz": "108 → 74 kB",
+  "dateien": [
+   "illustrationen/plus/post-10.avif"
+  ],
+  "bytes": 73876
+ },
+ "illustrationen/plus/raum-dachboden.webp": {
+  "quelle": "58ce19ed7190889932e9",
+  "art": "bild",
+  "dreiecke": 0,
+  "gpu": 0,
+  "notiz": "332 → 87 kB",
+  "dateien": [
+   "illustrationen/plus/raum-dachboden.avif"
+  ],
+  "bytes": 87330
+ },
+ "illustrationen/plus/raum-kueche.webp": {
+  "quelle": "08cbd2db259293a75192",
+  "art": "bild",
+  "dreiecke": 0,
+  "gpu": 0,
+  "notiz": "270 → 70 kB",
+  "dateien": [
+   "illustrationen/plus/raum-kueche.avif"
+  ],
+  "bytes": 69935
+ },
+ "illustrationen/plus/raum-labor.webp": {
+  "quelle": "bfeb2b52697f64e57bfc",
+  "art": "bild",
+  "dreiecke": 0,
+  "gpu": 0,
+  "notiz": "344 → 88 kB",
+  "dateien": [
+   "illustrationen/plus/raum-labor.avif"
+  ],
+  "bytes": 87939
+ },
+ "illustrationen/plus/raum-sternwarte.webp": {
+  "quelle": "4253b4c72a8fbef30601",
+  "art": "bild",
+  "dreiecke": 0,
+  "gpu": 0,
+  "notiz": "301 → 80 kB",
+  "dateien": [
+   "illustrationen/plus/raum-sternwarte.avif"
+  ],
+  "bytes": 79512
+ },
+ "illustrationen/plus/raum-werkstatt.webp": {
+  "quelle": "7186b094a08330c4291e",
+  "art": "bild",
+  "dreiecke": 0,
+  "gpu": 0,
+  "notiz": "330 → 88 kB",
+  "dateien": [
+   "illustrationen/plus/raum-werkstatt.avif"
+  ],
+  "bytes": 88021
+ },
+ "illustrationen/plus/ruecken.webp": {
+  "quelle": "2da20aa9786d785c1c11",
+  "art": "bild",
+  "dreiecke": 0,
+  "gpu": 0,
+  "notiz": "112 → 75 kB",
+  "dateien": [
+   "illustrationen/plus/ruecken.avif"
+  ],
+  "bytes": 74609
+ },
+ "illustrationen/plus/titel.webp": {
+  "quelle": "19d0f3e00fbf98115786",
+  "art": "bild",
+  "dreiecke": 0,
+  "gpu": 0,
+  "notiz": "324 → 186 kB",
+  "dateien": [
+   "illustrationen/plus/titel.avif"
+  ],
+  "bytes": 185878
+ },
+ "illustrationen/plus/wand/eieruhr.webp": {
+  "quelle": "af41556b63fe8152b90c",
+  "art": "bild",
+  "dreiecke": 0,
+  "gpu": 1542826.6666666667,
+  "notiz": "1700×1202 → 640×452",
+  "dateien": [
+   "illustrationen/plus/wand/eieruhr.webp"
+  ],
+  "bytes": 37502
+ },
+ "illustrationen/plus/wand/fluegel.webp": {
+  "quelle": "ec038e905ebb801302f4",
+  "art": "bild",
+  "dreiecke": 0,
+  "gpu": 1542826.6666666667,
+  "notiz": "1700×1202 → 640×452",
+  "dateien": [
+   "illustrationen/plus/wand/fluegel.webp"
+  ],
+  "bytes": 39092
+ },
+ "illustrationen/plus/wand/getriebe.webp": {
+  "quelle": "476dc83b30a5a0bfd4b2",
+  "art": "bild",
+  "dreiecke": 0,
+  "gpu": 1542826.6666666667,
+  "notiz": "1700×1202 → 640×452",
+  "dateien": [
+   "illustrationen/plus/wand/getriebe.webp"
+  ],
+  "bytes": 41512
+ },
+ "illustrationen/plus/wand/kalender.webp": {
+  "quelle": "74507c877e1b4825d09b",
+  "art": "bild",
+  "dreiecke": 0,
+  "gpu": 1624746.6666666667,
+  "notiz": "1040×1400 → 476×640",
+  "dateien": [
+   "illustrationen/plus/wand/kalender.webp"
+  ],
+  "bytes": 27388
+ },
+ "illustrationen/plus/wand/katapult.webp": {
+  "quelle": "93af4176558ab57bae92",
+  "art": "bild",
+  "dreiecke": 0,
+  "gpu": 1542826.6666666667,
+  "notiz": "1200×1698 → 452×640",
+  "dateien": [
+   "illustrationen/plus/wand/katapult.webp"
+  ],
+  "bytes": 38492
+ },
+ "illustrationen/plus/wand/lehrtafel.webp": {
+  "quelle": "862077798c64b594573d",
+  "art": "bild",
+  "dreiecke": 0,
+  "gpu": 1460906.6666666667,
+  "notiz": "2048×1364 → 640×428",
+  "dateien": [
+   "illustrationen/plus/wand/lehrtafel.webp"
+  ],
+  "bytes": 46112
+ },
+ "illustrationen/plus/wand/mondkarte.webp": {
+  "quelle": "1f9ea5cf97ceeb5be392",
+  "art": "bild",
+  "dreiecke": 0,
+  "gpu": 1788586.6666666667,
+  "notiz": "1400×1707 → 524×640",
+  "dateien": [
+   "illustrationen/plus/wand/mondkarte.webp"
+  ],
+  "bytes": 67016
+ },
+ "illustrationen/plus/wand/murmelwerk.webp": {
+  "quelle": "ba728fb96ccbbcd3ce21",
+  "art": "bild",
+  "dreiecke": 0,
+  "gpu": 1542826.6666666667,
+  "notiz": "1700×1201 → 640×452",
+  "dateien": [
+   "illustrationen/plus/wand/murmelwerk.webp"
+  ],
+  "bytes": 42352
+ },
+ "illustrationen/plus/wand/rakete.webp": {
+  "quelle": "1c632d062615f30d72ae",
+  "art": "bild",
+  "dreiecke": 0,
+  "gpu": 1556480,
+  "notiz": "1200×1680 → 456×640",
+  "dateien": [
+   "illustrationen/plus/wand/rakete.webp"
+  ],
+  "bytes": 36562
+ },
+ "illustrationen/plus/wand/raketenplan.webp": {
+  "quelle": "0a9e1e30beded0964bff",
+  "art": "bild",
+  "dreiecke": 0,
+  "gpu": 1529173.3333333333,
+  "notiz": "1200×1720 → 448×640",
+  "dateien": [
+   "illustrationen/plus/wand/raketenplan.webp"
+  ],
+  "bytes": 42540
+ },
+ "illustrationen/plus/wand/schaltplan.webp": {
+  "quelle": "06a2dce4da3a99383d11",
+  "art": "bild",
+  "dreiecke": 0,
+  "gpu": 2129920,
+  "notiz": "1400×1435 → 624×640",
+  "dateien": [
+   "illustrationen/plus/wand/schaltplan.webp"
+  ],
+  "bytes": 56350
+ },
+ "illustrationen/plus/wand/sternkarte.webp": {
+  "quelle": "1e4762e2a55b63a5e3d1",
+  "art": "bild",
+  "dreiecke": 0,
+  "gpu": 1597440,
+  "notiz": "1500×2050 → 468×640",
+  "dateien": [
+   "illustrationen/plus/wand/sternkarte.webp"
+  ],
+  "bytes": 64692
+ },
+ "illustrationen/plus/wand/tafel.webp": {
+  "quelle": "3dfbd60c962f9679323b",
+  "art": "bild",
+  "dreiecke": 0,
+  "gpu": 1515520,
+  "notiz": "1200×1733 → 444×640",
+  "dateien": [
+   "illustrationen/plus/wand/tafel.webp"
+  ],
+  "bytes": 29664
+ },
+ "illustrationen/plus/wand/weltkarte.webp": {
+  "quelle": "b7bccaaabb1da12e32cf",
+  "art": "bild",
+  "dreiecke": 0,
+  "gpu": 1242453.3333333333,
+  "notiz": "2400×1366 → 640×364",
+  "dateien": [
+   "illustrationen/plus/wand/weltkarte.webp"
+  ],
+  "bytes": 49388
+ },
+ "illustrationen/pur/abspann.webp": {
+  "quelle": "ce1c9dea19caaaded6ec",
+  "art": "bild",
+  "dreiecke": 0,
+  "gpu": 0,
+  "notiz": "1038 → 274 kB",
+  "dateien": [
+   "illustrationen/pur/abspann.avif"
+  ],
+  "bytes": 273553
+ },
+ "illustrationen/pur/haende.webp": {
+  "quelle": "da7aa329095aab7a76be",
+  "art": "bild",
+  "dreiecke": 0,
+  "gpu": 0,
+  "notiz": "282 → 129 kB",
+  "dateien": [
+   "illustrationen/pur/haende.avif"
+  ],
+  "bytes": 128625
+ },
+ "illustrationen/pur/handschuhe.webp": {
+  "quelle": "5d3046d5b6d5c799502a",
+  "art": "bild",
+  "dreiecke": 0,
+  "gpu": 0,
+  "notiz": "435 → 187 kB",
+  "dateien": [
+   "illustrationen/pur/handschuhe.avif"
+  ],
+  "bytes": 187175
+ },
+ "illustrationen/pur/level-01.webp": {
+  "quelle": "ba3ee81faf827076a98d",
+  "art": "bild",
+  "dreiecke": 0,
+  "gpu": 0,
+  "notiz": "109 → 33 kB",
+  "dateien": [
+   "illustrationen/pur/level-01.avif"
+  ],
+  "bytes": 32791
+ },
+ "illustrationen/pur/level-02.webp": {
+  "quelle": "e140ef188caa5969020a",
+  "art": "bild",
+  "dreiecke": 0,
+  "gpu": 0,
+  "notiz": "205 → 51 kB",
+  "dateien": [
+   "illustrationen/pur/level-02.avif"
+  ],
+  "bytes": 51195
+ },
+ "illustrationen/pur/level-03.webp": {
+  "quelle": "9f8ef522a6a614b81127",
+  "art": "bild",
+  "dreiecke": 0,
+  "gpu": 0,
+  "notiz": "163 → 42 kB",
+  "dateien": [
+   "illustrationen/pur/level-03.avif"
+  ],
+  "bytes": 42349
+ },
+ "illustrationen/pur/level-04.webp": {
+  "quelle": "808a0344b5068d750faf",
+  "art": "bild",
+  "dreiecke": 0,
+  "gpu": 0,
+  "notiz": "140 → 38 kB",
+  "dateien": [
+   "illustrationen/pur/level-04.avif"
+  ],
+  "bytes": 38487
+ },
+ "illustrationen/pur/level-05.webp": {
+  "quelle": "94f6ac18dbe49d894b75",
+  "art": "bild",
+  "dreiecke": 0,
+  "gpu": 0,
+  "notiz": "203 → 57 kB",
+  "dateien": [
+   "illustrationen/pur/level-05.avif"
+  ],
+  "bytes": 56579
+ },
+ "illustrationen/pur/level-06.webp": {
+  "quelle": "a0ab4783748799f889a7",
+  "art": "bild",
+  "dreiecke": 0,
+  "gpu": 0,
+  "notiz": "127 → 34 kB",
+  "dateien": [
+   "illustrationen/pur/level-06.avif"
+  ],
+  "bytes": 33899
+ },
+ "illustrationen/pur/level-07.webp": {
+  "quelle": "1830b6dd6b3e02637b93",
+  "art": "bild",
+  "dreiecke": 0,
+  "gpu": 0,
+  "notiz": "300 → 74 kB",
+  "dateien": [
+   "illustrationen/pur/level-07.avif"
+  ],
+  "bytes": 73671
+ },
+ "illustrationen/pur/level-08.webp": {
+  "quelle": "19338fed9c9941e5d699",
+  "art": "bild",
+  "dreiecke": 0,
+  "gpu": 0,
+  "notiz": "198 → 50 kB",
+  "dateien": [
+   "illustrationen/pur/level-08.avif"
+  ],
+  "bytes": 50223
+ },
+ "illustrationen/pur/level-09.webp": {
+  "quelle": "30fb62a30dd25f062714",
+  "art": "bild",
+  "dreiecke": 0,
+  "gpu": 0,
+  "notiz": "229 → 68 kB",
+  "dateien": [
+   "illustrationen/pur/level-09.avif"
+  ],
+  "bytes": 67564
+ },
+ "illustrationen/pur/level-10.webp": {
+  "quelle": "2270e01b1ed3e7a2e976",
+  "art": "bild",
+  "dreiecke": 0,
+  "gpu": 0,
+  "notiz": "249 → 61 kB",
+  "dateien": [
+   "illustrationen/pur/level-10.avif"
+  ],
+  "bytes": 60668
+ },
+ "illustrationen/pur/level-11.webp": {
+  "quelle": "f42d926ebe8e01253299",
+  "art": "bild",
+  "dreiecke": 0,
+  "gpu": 0,
+  "notiz": "241 → 66 kB",
+  "dateien": [
+   "illustrationen/pur/level-11.avif"
+  ],
+  "bytes": 66183
+ },
+ "illustrationen/pur/level-12.webp": {
+  "quelle": "98000a7eb540188dd8b5",
+  "art": "bild",
+  "dreiecke": 0,
+  "gpu": 0,
+  "notiz": "191 → 50 kB",
+  "dateien": [
+   "illustrationen/pur/level-12.avif"
+  ],
+  "bytes": 49636
+ },
+ "illustrationen/pur/level-13.webp": {
+  "quelle": "f86ab29884e58a2f0d88",
+  "art": "bild",
+  "dreiecke": 0,
+  "gpu": 0,
+  "notiz": "216 → 57 kB",
+  "dateien": [
+   "illustrationen/pur/level-13.avif"
+  ],
+  "bytes": 57376
+ },
+ "illustrationen/pur/level-14.webp": {
+  "quelle": "af449cde7c94fcc6101f",
+  "art": "bild",
+  "dreiecke": 0,
+  "gpu": 0,
+  "notiz": "253 → 62 kB",
+  "dateien": [
+   "illustrationen/pur/level-14.avif"
+  ],
+  "bytes": 62218
+ },
+ "illustrationen/pur/level-15.webp": {
+  "quelle": "c6725f219a6d50febeed",
+  "art": "bild",
+  "dreiecke": 0,
+  "gpu": 0,
+  "notiz": "212 → 57 kB",
+  "dateien": [
+   "illustrationen/pur/level-15.avif"
+  ],
+  "bytes": 56646
+ },
+ "illustrationen/pur/level-16.webp": {
+  "quelle": "22d7d36cac96e7ac92f5",
+  "art": "bild",
+  "dreiecke": 0,
+  "gpu": 0,
+  "notiz": "220 → 62 kB",
+  "dateien": [
+   "illustrationen/pur/level-16.avif"
+  ],
+  "bytes": 61817
+ },
+ "illustrationen/pur/level-17.webp": {
+  "quelle": "8aa332803b142dbc1198",
+  "art": "bild",
+  "dreiecke": 0,
+  "gpu": 0,
+  "notiz": "132 → 33 kB",
+  "dateien": [
+   "illustrationen/pur/level-17.avif"
+  ],
+  "bytes": 33237
+ },
+ "illustrationen/pur/level-18.webp": {
+  "quelle": "7e0cf8150be749b66ceb",
+  "art": "bild",
+  "dreiecke": 0,
+  "gpu": 0,
+  "notiz": "235 → 61 kB",
+  "dateien": [
+   "illustrationen/pur/level-18.avif"
+  ],
+  "bytes": 60808
+ },
+ "illustrationen/pur/level-19.webp": {
+  "quelle": "ca529d340bf514ebf1f6",
+  "art": "bild",
+  "dreiecke": 0,
+  "gpu": 0,
+  "notiz": "206 → 61 kB",
+  "dateien": [
+   "illustrationen/pur/level-19.avif"
+  ],
+  "bytes": 61032
+ },
+ "illustrationen/pur/level-20.webp": {
+  "quelle": "8e4d036af4adae21d657",
+  "art": "bild",
+  "dreiecke": 0,
+  "gpu": 0,
+  "notiz": "104 → 31 kB",
+  "dateien": [
+   "illustrationen/pur/level-20.avif"
+  ],
+  "bytes": 30622
+ },
+ "illustrationen/pur/raum-dachboden.webp": {
+  "quelle": "f6d37c71dce4161befa5",
+  "art": "bild",
+  "dreiecke": 0,
+  "gpu": 0,
+  "notiz": "800 → 226 kB",
+  "dateien": [
+   "illustrationen/pur/raum-dachboden.avif"
+  ],
+  "bytes": 226169
+ },
+ "illustrationen/pur/raum-kueche.webp": {
+  "quelle": "2602ca0af0ef6e6512a4",
+  "art": "bild",
+  "dreiecke": 0,
+  "gpu": 0,
+  "notiz": "600 → 184 kB",
+  "dateien": [
+   "illustrationen/pur/raum-kueche.avif"
+  ],
+  "bytes": 183611
+ },
+ "illustrationen/pur/raum-labor.webp": {
+  "quelle": "7d29708ae73b73ffd461",
+  "art": "bild",
+  "dreiecke": 0,
+  "gpu": 0,
+  "notiz": "1025 → 265 kB",
+  "dateien": [
+   "illustrationen/pur/raum-labor.avif"
+  ],
+  "bytes": 264569
+ },
+ "illustrationen/pur/raum-sternwarte.webp": {
+  "quelle": "2f618a7b2d9f6af90796",
+  "art": "bild",
+  "dreiecke": 0,
+  "gpu": 0,
+  "notiz": "951 → 210 kB",
+  "dateien": [
+   "illustrationen/pur/raum-sternwarte.avif"
+  ],
+  "bytes": 210285
+ },
+ "illustrationen/pur/raum-werkstatt.webp": {
+  "quelle": "bd77273e7766ed6ae8db",
+  "art": "bild",
+  "dreiecke": 0,
+  "gpu": 0,
+  "notiz": "637 → 184 kB",
+  "dateien": [
+   "illustrationen/pur/raum-werkstatt.avif"
+  ],
+  "bytes": 184243
+ },
+ "illustrationen/pur/ruecken.webp": {
+  "quelle": "d437d3cd9709d5894263",
+  "art": "bild",
+  "dreiecke": 0,
+  "gpu": 0,
+  "notiz": "295 → 110 kB",
+  "dateien": [
+   "illustrationen/pur/ruecken.avif"
+  ],
+  "bytes": 110210
+ },
+ "illustrationen/pur/titel.webp": {
+  "quelle": "9fa3e7a49426aa84b511",
+  "art": "bild",
+  "dreiecke": 0,
+  "gpu": 0,
+  "notiz": "1082 → 333 kB",
+  "dateien": [
+   "illustrationen/pur/titel.avif"
+  ],
+  "bytes": 333017
+ },
+ "models/parts/aufziehauto.glb": {
+  "quelle": "3f2e65801fc423ca7bb2",
+  "art": "teil",
+  "dreiecke": 11263,
+  "gpu": 1610358,
+  "notiz": "36k vorher, 0.61 px, Farbtexturen zu 100 % scharf",
+  "dateien": [
+   "models/parts/aufziehauto.glb"
+  ],
+  "bytes": 1501220
+ },
+ "models/parts/ballon.glb": {
+  "quelle": "6edb3fd644d2f930e084",
+  "art": "teil",
+  "dreiecke": 8858,
+  "gpu": 207148,
+  "notiz": "14k vorher, 0.45 px, Farbtexturen zu 100 % scharf",
+  "dateien": [
+   "models/parts/ballon.glb"
+  ],
+  "bytes": 139936
+ },
+ "models/parts/bande.glb": {
+  "quelle": "90d4c330c87b05120fdb",
+  "art": "teil",
+  "dreiecke": 5660,
+  "gpu": 1250860,
+  "notiz": "8k vorher, 0.45 px, Farbtexturen zu 100 % scharf",
+  "dateien": [
+   "models/parts/bande.glb"
+  ],
+  "bytes": 1189304
+ },
+ "models/parts/blasebalg.glb": {
+  "quelle": "ae3381c1e2169612fefa",
+  "art": "teil",
+  "dreiecke": 16002,
+  "gpu": 1641764,
+  "notiz": "30k vorher, 0.70 px, Farbtexturen zu 95 % scharf",
+  "dateien": [
+   "models/parts/blasebalg.glb"
+  ],
+  "bytes": 1481932
+ },
+ "models/parts/blume.glb": {
+  "quelle": "5aa6b4cdefe84b309b89",
+  "art": "teil",
+  "dreiecke": 5351,
+  "gpu": 1472346,
+  "notiz": "15k vorher, 0.45 px, Farbtexturen zu 100 % scharf",
+  "dateien": [
+   "models/parts/blume.glb"
+  ],
+  "bytes": 1435980
+ },
+ "models/parts/bowlingkugel.glb": {
+  "quelle": "c28a6628631560cf1628",
+  "art": "teil",
+  "dreiecke": 10107,
+  "gpu": 1536614,
+  "notiz": "14k vorher, 0.45 px, Farbtexturen zu 100 % scharf",
+  "dateien": [
+   "models/parts/bowlingkugel.glb"
+  ],
+  "bytes": 1443460
+ },
+ "models/parts/boxhandschuh.glb": {
+  "quelle": "0422abc411989eb5b81c",
+  "art": "teil",
+  "dreiecke": 17848,
+  "gpu": 1758800,
+  "notiz": "43k vorher, 1.02 px, Farbtexturen zu 96 % scharf",
+  "dateien": [
+   "models/parts/boxhandschuh.glb"
+  ],
+  "bytes": 1570144
+ },
+ "models/parts/domino.glb": {
+  "quelle": "9a87772aaf4ece0ef988",
+  "art": "teil",
+  "dreiecke": 4846,
+  "gpu": 1420464,
+  "notiz": "7k vorher, 0.45 px, Farbtexturen zu 96 % scharf",
+  "dateien": [
+   "models/parts/domino.glb"
+  ],
+  "bytes": 1385780
+ },
+ "models/parts/dominoriese.glb": {
+  "quelle": "c172266a2dc3e4b3244f",
+  "art": "teil",
+  "dreiecke": 4034,
+  "gpu": 1451804,
+  "notiz": "5k vorher, 0.45 px, Farbtexturen zu 100 % scharf",
+  "dateien": [
+   "models/parts/dominoriese.glb"
+  ],
+  "bytes": 1413272
+ },
+ "models/parts/drehspiegel.glb": {
+  "quelle": "0e07fd30b6f1e7f7083b",
+  "art": "teil",
+  "dreiecke": 13001,
+  "gpu": 1659386,
+  "notiz": "38k vorher, 0.70 px, Farbtexturen zu 96 % scharf",
+  "dateien": [
+   "models/parts/drehspiegel.glb"
+  ],
+  "bytes": 1504016
+ },
+ "models/parts/druckplatte.glb": {
+  "quelle": "d0cd637b501a9e4936a7",
+  "art": "teil",
+  "dreiecke": 4496,
+  "gpu": 1482148,
+  "notiz": "15k vorher, 0.45 px, Farbtexturen zu 100 % scharf",
+  "dateien": [
+   "models/parts/druckplatte.glb"
+  ],
+  "bytes": 1439356
+ },
+ "models/parts/eisblock.glb": {
+  "quelle": "c7f33b067e24a61ee97c",
+  "art": "teil",
+  "dreiecke": 5571,
+  "gpu": 95858,
+  "notiz": "23k vorher, 0.45 px, Farbtexturen zu 100 % scharf",
+  "dateien": [
+   "models/parts/eisblock.glb"
+  ],
+  "bytes": 48552
+ },
+ "models/parts/flaschenzug.glb": {
+  "quelle": "038d2909b0f76428d4c9",
+  "art": "teil",
+  "dreiecke": 17468,
+  "gpu": 1685220,
+  "notiz": "44k vorher, 3.16 px, Farbtexturen zu 95 % scharf",
+  "dateien": [
+   "models/parts/flaschenzug.glb"
+  ],
+  "bytes": 1513604
+ },
+ "models/parts/foerderband.glb": {
+  "quelle": "7e686d719b78daa3e231",
+  "art": "teil",
+  "dreiecke": 17846,
+  "gpu": 1808020,
+  "notiz": "41k vorher, 1.08 px, Farbtexturen zu 89 % scharf",
+  "dateien": [
+   "models/parts/foerderband.glb"
+  ],
+  "bytes": 1576916
+ },
+ "models/parts/fotozelle.glb": {
+  "quelle": "043ccda022558b53f4ff",
+  "art": "teil",
+  "dreiecke": 10988,
+  "gpu": 1610824,
+  "notiz": "22k vorher, 0.45 px, Farbtexturen zu 98 % scharf",
+  "dateien": [
+   "models/parts/fotozelle.glb"
+  ],
+  "bytes": 1494068
+ },
+ "models/parts/giesskanne.glb": {
+  "quelle": "77b92a7385f16585828a",
+  "art": "teil",
+  "dreiecke": 15795,
+  "gpu": 1663806,
+  "notiz": "35k vorher, 0.70 px, Farbtexturen zu 96 % scharf",
+  "dateien": [
+   "models/parts/giesskanne.glb"
+  ],
+  "bytes": 1513008
+ },
+ "models/parts/glocke.glb": {
+  "quelle": "6773c19419b493730c31",
+  "art": "teil",
+  "dreiecke": 9708,
+  "gpu": 1539968,
+  "notiz": "22k vorher, 0.45 px, Farbtexturen zu 100 % scharf",
+  "dateien": [
+   "models/parts/glocke.glb"
+  ],
+  "bytes": 1460776
+ },
+ "models/parts/grammophon.glb": {
+  "quelle": "5fdd92915b3e3005972d",
+  "art": "teil",
+  "dreiecke": 17461,
+  "gpu": 1745590,
+  "notiz": "56k vorher, 1.19 px, Farbtexturen zu 96 % scharf",
+  "dateien": [
+   "models/parts/grammophon.glb"
+  ],
+  "bytes": 1546276
+ },
+ "models/parts/gummiball.glb": {
+  "quelle": "0c4b227cd487e8eb29d9",
+  "art": "teil",
+  "dreiecke": 2504,
+  "gpu": 509200,
+  "notiz": "6k vorher, 0.45 px, Farbtexturen zu 100 % scharf",
+  "dateien": [
+   "models/parts/gummiball.glb"
+  ],
+  "bytes": 493772
+ },
+ "models/parts/haengegewicht.glb": {
+  "quelle": "307a3a50f92c9291eed5",
+  "art": "teil",
+  "dreiecke": 13314,
+  "gpu": 1602072,
+  "notiz": "36k vorher, 0.70 px, Farbtexturen zu 96 % scharf",
+  "dateien": [
+   "models/parts/haengegewicht.glb"
+  ],
+  "bytes": 1471092
+ },
+ "models/parts/hoerrohr.glb": {
+  "quelle": "e53a35293401328e2d98",
+  "art": "teil",
+  "dreiecke": 13240,
+  "gpu": 1663488,
+  "notiz": "39k vorher, 0.70 px, Farbtexturen zu 100 % scharf",
+  "dateien": [
+   "models/parts/hoerrohr.glb"
+  ],
+  "bytes": 1541600
+ },
+ "models/parts/kaktus.glb": {
+  "quelle": "ae7f6954e7706ada0e05",
+  "art": "teil",
+  "dreiecke": 17850,
+  "gpu": 1857420,
+  "notiz": "45k vorher, 0.88 px, Farbtexturen zu 100 % scharf",
+  "dateien": [
+   "models/parts/kaktus.glb"
+  ],
+  "bytes": 1603188
+ },
+ "models/parts/kanone.glb": {
+  "quelle": "393bca83d55aa2d08810",
+  "art": "teil",
+  "dreiecke": 33080,
+  "gpu": 1992280,
+  "notiz": "55k vorher, 1.26 px, Farbtexturen zu 94 % scharf",
+  "dateien": [
+   "models/parts/kanone.glb"
+  ],
+  "bytes": 1665984
+ },
+ "models/parts/katapult.glb": {
+  "quelle": "3ca96160ff1979eaa898",
+  "art": "teil",
+  "dreiecke": 17102,
+  "gpu": 1715024,
+  "notiz": "39k vorher, 0.70 px, Farbtexturen zu 97 % scharf",
+  "dateien": [
+   "models/parts/katapult.glb"
+  ],
+  "bytes": 1538116
+ },
+ "models/parts/kerze.glb": {
+  "quelle": "a51c4abc968c62391f3e",
+  "art": "teil",
+  "dreiecke": 9005,
+  "gpu": 768042,
+  "notiz": "40k vorher, 0.45 px, Farbtexturen zu 100 % scharf",
+  "dateien": [
+   "models/parts/kerze.glb"
+  ],
+  "bytes": 685288
+ },
+ "models/parts/klappbruecke.glb": {
+  "quelle": "2c7fa63c370758419018",
+  "art": "teil",
+  "dreiecke": 14011,
+  "gpu": 1624286,
+  "notiz": "26k vorher, 0.70 px, Farbtexturen zu 95 % scharf",
+  "dateien": [
+   "models/parts/klappbruecke.glb"
+  ],
+  "bytes": 1474700
+ },
+ "models/parts/klotz.glb": {
+  "quelle": "ea8378a0a2fd502bf1a0",
+  "art": "teil",
+  "dreiecke": 1985,
+  "gpu": 1404046,
+  "notiz": "8k vorher, 0.45 px, Farbtexturen zu 97 % scharf",
+  "dateien": [
+   "models/parts/klotz.glb"
+  ],
+  "bytes": 1380104
+ },
+ "models/parts/knallfrosch.glb": {
+  "quelle": "eca9c05416a2cf631743",
+  "art": "teil",
+  "dreiecke": 17266,
+  "gpu": 1885408,
+  "notiz": "25k vorher, 0.70 px, Farbtexturen zu 99 % scharf",
+  "dateien": [
+   "models/parts/knallfrosch.glb"
+  ],
+  "bytes": 1666860
+ },
+ "models/parts/korb.glb": {
+  "quelle": "bca3af0ca6987f830332",
+  "art": "teil",
+  "dreiecke": 27509,
+  "gpu": 1866642,
+  "notiz": "44k vorher, 1.54 px, Farbtexturen zu 96 % scharf",
+  "dateien": [
+   "models/parts/korb.glb"
+  ],
+  "bytes": 1616620
+ },
+ "models/parts/kuckucksuhr.glb": {
+  "quelle": "83d26631db55412af811",
+  "art": "teil",
+  "dreiecke": 17819,
+  "gpu": 1978202,
+  "notiz": "42k vorher, 1.89 px, Farbtexturen zu 97 % scharf",
+  "dateien": [
+   "models/parts/kuckucksuhr.glb"
+  ],
+  "bytes": 1694564
+ },
+ "models/parts/kurve_links.glb": {
+  "quelle": "087b309579615defab6e",
+  "art": "teil",
+  "dreiecke": 3450,
+  "gpu": 1241268,
+  "notiz": "8k vorher, 0.45 px, Farbtexturen zu 100 % scharf",
+  "dateien": [
+   "models/parts/kurve_links.glb"
+  ],
+  "bytes": 1208908
+ },
+ "models/parts/kurve_rechts.glb": {
+  "quelle": "c8a5a4121ce9ce6ed47a",
+  "art": "teil",
+  "dreiecke": 3497,
+  "gpu": 1269598,
+  "notiz": "8k vorher, 0.45 px, Farbtexturen zu 100 % scharf",
+  "dateien": [
+   "models/parts/kurve_rechts.glb"
+  ],
+  "bytes": 1236368
+ },
+ "models/parts/lampe.glb": {
+  "quelle": "c2c0bdf13db8c91dfa90",
+  "art": "teil",
+  "dreiecke": 17152,
+  "gpu": 1743024,
+  "notiz": "47k vorher, 1.32 px, Farbtexturen zu 100 % scharf",
+  "dateien": [
+   "models/parts/lampe.glb"
+  ],
+  "bytes": 1517864
+ },
+ "models/parts/laser.glb": {
+  "quelle": "ff3b13f60389aa8edcbf",
+  "art": "teil",
+  "dreiecke": 11280,
+  "gpu": 1595624,
+  "notiz": "17k vorher, 0.45 px, Farbtexturen zu 96 % scharf",
+  "dateien": [
+   "models/parts/laser.glb"
+  ],
+  "bytes": 1461792
+ },
+ "models/parts/looping.glb": {
+  "quelle": "d33e0ff5f87c6769ac7f",
+  "art": "teil",
+  "dreiecke": 11468,
+  "gpu": 1579540,
+  "notiz": "22k vorher, 0.45 px, Farbtexturen zu 96 % scharf",
+  "dateien": [
+   "models/parts/looping.glb"
+  ],
+  "bytes": 1450272
+ },
+ "models/parts/magnet.glb": {
+  "quelle": "c608dfe16789fdf0693d",
+  "art": "teil",
+  "dreiecke": 17504,
+  "gpu": 1752756,
+  "notiz": "39k vorher, 1.71 px, Farbtexturen zu 96 % scharf",
+  "dateien": [
+   "models/parts/magnet.glb"
+  ],
+  "bytes": 1540256
+ },
+ "models/parts/murmel.glb": {
+  "quelle": "3bd6e2cb301d7f0c7844",
+  "art": "teil",
+  "dreiecke": 8526,
+  "gpu": 422688,
+  "notiz": "20k vorher, 0.45 px, Farbtexturen zu 100 % scharf",
+  "dateien": [
+   "models/parts/murmel.glb"
+  ],
+  "bytes": 351476
+ },
+ "models/parts/paternoster.glb": {
+  "quelle": "9cbee00b24ad8153266b",
+  "art": "teil",
+  "dreiecke": 17706,
+  "gpu": 1811108,
+  "notiz": "44k vorher, 2.10 px, Farbtexturen zu 97 % scharf",
+  "dateien": [
+   "models/parts/paternoster.glb"
+  ],
+  "bytes": 1603540
+ },
+ "models/parts/pendelhammer.glb": {
+  "quelle": "ba8bfcc7ea0e1e43191d",
+  "art": "teil",
+  "dreiecke": 16378,
+  "gpu": 1687264,
+  "notiz": "34k vorher, 0.70 px, Farbtexturen zu 97 % scharf",
+  "dateien": [
+   "models/parts/pendelhammer.glb"
+  ],
+  "bytes": 1528368
+ },
+ "models/parts/podest_10.glb": {
+  "quelle": "8d178f3198dc09270473",
+  "art": "teil",
+  "dreiecke": 1780,
+  "gpu": 1378232,
+  "notiz": "3k vorher, 0.45 px, Farbtexturen zu 97 % scharf",
+  "dateien": [
+   "models/parts/podest_10.glb"
+  ],
+  "bytes": 1360136
+ },
+ "models/parts/podest_20.glb": {
+  "quelle": "8b0ddc5bc63d68c8929b",
+  "art": "teil",
+  "dreiecke": 3010,
+  "gpu": 1372552,
+  "notiz": "6k vorher, 0.45 px, Farbtexturen zu 95 % scharf",
+  "dateien": [
+   "models/parts/podest_20.glb"
+  ],
+  "bytes": 1339044
+ },
+ "models/parts/podest_30.glb": {
+  "quelle": "c0c8a2a9a524163c755b",
+  "art": "teil",
+  "dreiecke": 4417,
+  "gpu": 1445054,
+  "notiz": "8k vorher, 0.45 px, Farbtexturen zu 96 % scharf",
+  "dateien": [
+   "models/parts/podest_30.glb"
+  ],
+  "bytes": 1393260
+ },
+ "models/parts/podest_40.glb": {
+  "quelle": "ce475f8f3b7817327802",
+  "art": "teil",
+  "dreiecke": 5766,
+  "gpu": 1492332,
+  "notiz": "11k vorher, 0.45 px, Farbtexturen zu 97 % scharf",
+  "dateien": [
+   "models/parts/podest_40.glb"
+  ],
+  "bytes": 1423512
+ },
+ "models/parts/rakete.glb": {
+  "quelle": "4b7b5a9c9433cf213717",
+  "art": "teil",
+  "dreiecke": 17764,
+  "gpu": 1825428,
+  "notiz": "47k vorher, 1.26 px, Farbtexturen zu 96 % scharf",
+  "dateien": [
+   "models/parts/rakete.glb"
+  ],
+  "bytes": 1617432
+ },
+ "models/parts/rampe_gross.glb": {
+  "quelle": "d457b29c58cd0d6cca8d",
+  "art": "teil",
+  "dreiecke": 3374,
+  "gpu": 1395176,
+  "notiz": "9k vorher, 0.45 px, Farbtexturen zu 96 % scharf",
+  "dateien": [
+   "models/parts/rampe_gross.glb"
+  ],
+  "bytes": 1359948
+ },
+ "models/parts/rampe_klein.glb": {
+  "quelle": "80692e43339640e7e1d2",
+  "art": "teil",
+  "dreiecke": 2579,
+  "gpu": 1285594,
+  "notiz": "7k vorher, 0.45 px, Farbtexturen zu 100 % scharf",
+  "dateien": [
+   "models/parts/rampe_klein.glb"
+  ],
+  "bytes": 1259612
+ },
+ "models/parts/relais.glb": {
+  "quelle": "a2f40fa3445ed2ee5393",
+  "art": "teil",
+  "dreiecke": 7314,
+  "gpu": 1534576,
+  "notiz": "16k vorher, 0.45 px, Farbtexturen zu 100 % scharf",
+  "dateien": [
+   "models/parts/relais.glb"
+  ],
+  "bytes": 1465252
+ },
+ "models/parts/roboter.glb": {
+  "quelle": "de535d7daa9de25eecb2",
+  "art": "teil",
+  "dreiecke": 17619,
+  "gpu": 1773418,
+  "notiz": "45k vorher, 1.32 px, Farbtexturen zu 98 % scharf",
+  "dateien": [
+   "models/parts/roboter.glb"
+  ],
+  "bytes": 1591244
+ },
+ "models/parts/rohr.glb": {
+  "quelle": "ecbf1a2d46765ae36e80",
+  "art": "teil",
+  "dreiecke": 13432,
+  "gpu": 1654828,
+  "notiz": "23k vorher, 0.70 px, Farbtexturen zu 100 % scharf",
+  "dateien": [
+   "models/parts/rohr.glb"
+  ],
+  "bytes": 1508648
+ },
+ "models/parts/schalter.glb": {
+  "quelle": "7565411cc86a4b1928c2",
+  "art": "teil",
+  "dreiecke": 9244,
+  "gpu": 1239484,
+  "notiz": "20k vorher, 0.45 px, Farbtexturen zu 100 % scharf",
+  "dateien": [
+   "models/parts/schalter.glb"
+  ],
+  "bytes": 1147380
+ },
+ "models/parts/schere.glb": {
+  "quelle": "4b8c5bfa97a46291c05f",
+  "art": "teil",
+  "dreiecke": 11430,
+  "gpu": 1607616,
+  "notiz": "27k vorher, 0.68 px, Farbtexturen zu 100 % scharf",
+  "dateien": [
+   "models/parts/schere.glb"
+  ],
+  "bytes": 1504340
+ },
+ "models/parts/schiene.glb": {
+  "quelle": "3712063f4910d6df0756",
+  "art": "teil",
+  "dreiecke": 1768,
+  "gpu": 1209136,
+  "notiz": "5k vorher, 0.45 px, Farbtexturen zu 100 % scharf",
+  "dateien": [
+   "models/parts/schiene.glb"
+  ],
+  "bytes": 1191376
+ },
+ "models/parts/spiegel.glb": {
+  "quelle": "cc78ee1847bfd6f487aa",
+  "art": "teil",
+  "dreiecke": 6348,
+  "gpu": 1509964,
+  "notiz": "13k vorher, 0.45 px, Farbtexturen zu 97 % scharf",
+  "dateien": [
+   "models/parts/spiegel.glb"
+  ],
+  "bytes": 1434016
+ },
+ "models/parts/stahlkugel.glb": {
+  "quelle": "d841ec67a16d0cf2ad85",
+  "art": "teil",
+  "dreiecke": 4272,
+  "gpu": 297328,
+  "notiz": "5k vorher, 0.45 px, Farbtexturen zu 100 % scharf",
+  "dateien": [
+   "models/parts/stahlkugel.glb"
+  ],
+  "bytes": 266020
+ },
+ "models/parts/streichholz.glb": {
+  "quelle": "1aa9fc59559d7288b0d3",
+  "art": "teil",
+  "dreiecke": 6635,
+  "gpu": 1522606,
+  "notiz": "17k vorher, 0.45 px, Farbtexturen zu 97 % scharf",
+  "dateien": [
+   "models/parts/streichholz.glb"
+  ],
+  "bytes": 1450896
+ },
+ "models/parts/stuetze.glb": {
+  "quelle": "51959f8e4bdce47db957",
+  "art": "teil",
+  "dreiecke": 6216,
+  "gpu": 555856,
+  "notiz": "10k vorher, 0.45 px, Farbtexturen zu 100 % scharf",
+  "dateien": [
+   "models/parts/stuetze.glb"
+  ],
+  "bytes": 508440
+ },
+ "models/parts/toaster.glb": {
+  "quelle": "48c1a3e897c3bb7daf5f",
+  "art": "teil",
+  "dreiecke": 11465,
+  "gpu": 1652958,
+  "notiz": "29k vorher, 0.58 px, Farbtexturen zu 97 % scharf",
+  "dateien": [
+   "models/parts/toaster.glb"
+  ],
+  "bytes": 1509228
+ },
+ "models/parts/trampolin.glb": {
+  "quelle": "13331a64d591c7a7986e",
+  "art": "teil",
+  "dreiecke": 17450,
+  "gpu": 1744356,
+  "notiz": "46k vorher, 1.39 px, Farbtexturen zu 97 % scharf",
+  "dateien": [
+   "models/parts/trampolin.glb"
+  ],
+  "bytes": 1564684
+ },
+ "models/parts/trichter.glb": {
+  "quelle": "f20308f1a41d728743d8",
+  "art": "teil",
+  "dreiecke": 11074,
+  "gpu": 1561356,
+  "notiz": "24k vorher, 0.52 px, Farbtexturen zu 96 % scharf",
+  "dateien": [
+   "models/parts/trichter.glb"
+  ],
+  "bytes": 1449676
+ },
+ "models/parts/ventilator.glb": {
+  "quelle": "8918dda2e7b3b8f1b5fa",
+  "art": "teil",
+  "dreiecke": 17503,
+  "gpu": 1784594,
+  "notiz": "45k vorher, 1.39 px, Farbtexturen zu 96 % scharf",
+  "dateien": [
+   "models/parts/ventilator.glb"
+  ],
+  "bytes": 1549096
+ },
+ "models/parts/wecker.glb": {
+  "quelle": "38cd56c7c41f9e29f2f0",
+  "art": "teil",
+  "dreiecke": 17308,
+  "gpu": 1730060,
+  "notiz": "36k vorher, 0.70 px, Farbtexturen zu 97 % scharf",
+  "dateien": [
+   "models/parts/wecker.glb"
+  ],
+  "bytes": 1536204
+ },
+ "models/parts/weiche.glb": {
+  "quelle": "37f21b7eff749448af66",
+  "art": "teil",
+  "dreiecke": 8650,
+  "gpu": 1486652,
+  "notiz": "22k vorher, 0.45 px, Farbtexturen zu 95 % scharf",
+  "dateien": [
+   "models/parts/weiche.glb"
+  ],
+  "bytes": 1400372
+ },
+ "models/parts/wippe.glb": {
+  "quelle": "bd1deb3446167c6eb0db",
+  "art": "teil",
+  "dreiecke": 14624,
+  "gpu": 1644356,
+  "notiz": "33k vorher, 0.70 px, Farbtexturen zu 96 % scharf",
+  "dateien": [
+   "models/parts/wippe.glb"
+  ],
+  "bytes": 1493604
+ },
+ "models/parts/zuendschnur.glb": {
+  "quelle": "84418ffcf0823b6c4d1c",
+  "art": "teil",
+  "dreiecke": 1788,
+  "gpu": 103632,
+  "notiz": "2k vorher, 0.45 px, Farbtexturen zu 100 % scharf",
+  "dateien": [
+   "models/parts/zuendschnur.glb"
+  ],
+  "bytes": 88336
+ },
+ "models/parts/zuendschnurkurve_links.glb": {
+  "quelle": "799abf624da9f8efd9c6",
+  "art": "teil",
+  "dreiecke": 1468,
+  "gpu": 96784,
+  "notiz": "1k vorher, 0.45 px, Farbtexturen zu 100 % scharf",
+  "dateien": [
+   "models/parts/zuendschnurkurve_links.glb"
+  ],
+  "bytes": 85324
+ },
+ "models/parts/zuendschnurkurve_rechts.glb": {
+  "quelle": "290d87fde5e6fda7f008",
+  "art": "teil",
+  "dreiecke": 1468,
+  "gpu": 96784,
+  "notiz": "1k vorher, 0.45 px, Farbtexturen zu 100 % scharf",
+  "dateien": [
+   "models/parts/zuendschnurkurve_rechts.glb"
+  ],
+  "bytes": 85324
+ },
+ "vfx/rauch_a.webp": {
+  "quelle": "a15d00b50905d00996aa",
+  "art": "bild",
+  "dreiecke": 0,
+  "gpu": 5592405.333333333,
+  "notiz": "1024×1024 → 1024×1024",
+  "dateien": [
+   "vfx/rauch_a.webp"
+  ],
+  "bytes": 232166
+ },
+ "vfx/rauch_b.webp": {
+  "quelle": "cf20d990d5e1ce203094",
+  "art": "bild",
+  "dreiecke": 0,
+  "gpu": 5592405.333333333,
+  "notiz": "1024×1024 → 1024×1024",
+  "dateien": [
+   "vfx/rauch_b.webp"
+  ],
+  "bytes": 67714
+ }
+}

@@ -1,0 +1,2064 @@
+{
+ "mechanik": {
+  "what": [
+   {
+    "id": "r1",
+    "part": "rampe",
+    "x": -1.0,
+    "y": 0,
+    "z": -0.45,
+    "yaw": 0,
+    "params": {
+     "groesse": "gross"
+    }
+   },
+   {
+    "id": "k1",
+    "part": "stahlkugel",
+    "x": -1.2,
+    "y": 0.25,
+    "z": -0.45,
+    "yaw": 0
+   },
+   {
+    "id": "box",
+    "part": "boxhandschuh",
+    "x": -0.45,
+    "y": 0,
+    "z": -0.45,
+    "yaw": 0
+   },
+   {
+    "id": "riese",
+    "part": "dominoriese",
+    "x": -0.15,
+    "y": 0,
+    "z": -0.45,
+    "yaw": 0
+   },
+   {
+    "id": "riese2",
+    "part": "dominoriese",
+    "x": 0.05,
+    "y": 0,
+    "z": -0.45,
+    "yaw": 0
+   },
+   {
+    "id": "reihe",
+    "part": "dominoreihe",
+    "x": 0.35,
+    "y": 0,
+    "z": -0.45,
+    "yaw": 0
+   },
+   {
+    "id": "auto",
+    "part": "aufziehauto",
+    "x": 0.65,
+    "y": 0,
+    "z": -0.45,
+    "yaw": 0
+   },
+   {
+    "id": "g",
+    "part": "glocke",
+    "x": 1.05,
+    "y": 0,
+    "z": -0.45,
+    "yaw": 0
+   },
+   {
+    "id": "r2",
+    "part": "rampe",
+    "x": -1.05,
+    "y": 0,
+    "z": 0,
+    "yaw": 0,
+    "params": {
+     "groesse": "klein"
+    }
+   },
+   {
+    "id": "k2",
+    "part": "murmel",
+    "x": -1.15,
+    "y": 0.1,
+    "z": 0,
+    "yaw": 0
+   },
+   {
+    "id": "kat",
+    "part": "katapult",
+    "x": -0.35,
+    "y": 0,
+    "z": 0,
+    "yaw": 0,
+    "params": {
+     "spannung": "mittel"
+    }
+   },
+   {
+    "id": "gb",
+    "part": "gummiball",
+    "x": -0.5,
+    "y": 0.05,
+    "z": 0,
+    "yaw": 0
+   },
+   {
+    "id": "t",
+    "part": "trampolin",
+    "x": 0.45,
+    "y": 0,
+    "z": 0,
+    "yaw": 0,
+    "params": {
+     "neigung": 15
+    }
+   },
+   {
+    "id": "r3",
+    "part": "rampe",
+    "x": -1.05,
+    "y": 0,
+    "z": 0.45,
+    "yaw": 0,
+    "params": {
+     "groesse": "klein"
+    }
+   },
+   {
+    "id": "r3b",
+    "part": "rampe",
+    "x": -1.05,
+    "y": 0.3,
+    "z": 0.3,
+    "yaw": 0,
+    "params": {
+     "groesse": "klein"
+    }
+   },
+   {
+    "id": "k3",
+    "part": "stahlkugel",
+    "x": -1.15,
+    "y": 0.1,
+    "z": 0.45,
+    "yaw": 0
+   },
+   {
+    "id": "ham",
+    "part": "pendelhammer",
+    "x": -0.2,
+    "y": 0,
+    "z": 0.45,
+    "yaw": 0
+   },
+   {
+    "id": "bow",
+    "part": "bowlingkugel",
+    "x": 0,
+    "y": 0,
+    "z": 0.45,
+    "yaw": 0
+   },
+   {
+    "id": "klotz",
+    "part": "klotz",
+    "x": 0.6,
+    "y": 0,
+    "z": 0.45,
+    "yaw": 0
+   }
+  ],
+  "world": "werkstatt",
+  "build": 2,
+  "seconds": 16,
+  "goal": [
+   {
+    "part": "g",
+    "state": "done"
+   }
+  ],
+  "timeout": 20
+ },
+ "wippe": {
+  "what": [
+   {
+    "id": "kerze",
+    "part": "kerze",
+    "x": -0.65,
+    "y": 0,
+    "z": 0.05,
+    "yaw": 0,
+    "params": {
+     "an": true
+    }
+   },
+   {
+    "id": "hg",
+    "part": "haengegewicht",
+    "x": -0.6,
+    "y": 0,
+    "z": 0,
+    "yaw": 0
+   },
+   {
+    "id": "w",
+    "part": "wippe",
+    "x": -0.2,
+    "y": 0,
+    "z": 0,
+    "yaw": 0
+   },
+   {
+    "id": "last",
+    "part": "stahlkugel",
+    "x": 0.05,
+    "y": 0.05,
+    "z": 0,
+    "yaw": 0
+   },
+   {
+    "id": "korb",
+    "part": "korb",
+    "x": 0.35,
+    "y": 0,
+    "z": 0,
+    "yaw": 0,
+    "params": {
+     "anzahl": 1
+    }
+   },
+   {
+    "id": "r2",
+    "part": "rampe",
+    "x": -1.05,
+    "y": 0,
+    "z": -0.45,
+    "yaw": 0,
+    "params": {
+     "groesse": "klein"
+    }
+   },
+   {
+    "id": "k2",
+    "part": "stahlkugel",
+    "x": -1.15,
+    "y": 0.1,
+    "z": -0.45,
+    "yaw": 0
+   },
+   {
+    "id": "sch",
+    "part": "schere",
+    "x": -0.4,
+    "y": 0,
+    "z": -0.45,
+    "yaw": 0
+   },
+   {
+    "id": "bal",
+    "part": "ballon",
+    "x": -0.3,
+    "y": 0,
+    "z": -0.45,
+    "yaw": 0,
+    "params": {
+     "faden": 0.2
+    }
+   },
+   {
+    "id": "kak",
+    "part": "kaktus",
+    "x": 0.3,
+    "y": 0,
+    "z": -0.45,
+    "yaw": 0
+   },
+   {
+    "id": "fz",
+    "part": "flaschenzug",
+    "x": 0.6,
+    "y": 0,
+    "z": 0.4,
+    "yaw": 0
+   },
+   {
+    "id": "s1",
+    "part": "stahlkugel",
+    "x": 0.35,
+    "y": 0.6,
+    "z": 0.4,
+    "yaw": 0
+   }
+  ],
+  "world": "dachboden",
+  "build": 2,
+  "seconds": 16,
+  "goal": [
+   {
+    "part": "korb",
+    "state": "done"
+   }
+  ]
+ },
+ "strom": {
+  "what": [
+   {
+    "id": "r2",
+    "part": "rampe",
+    "x": -1.05,
+    "y": 0,
+    "z": 0,
+    "yaw": 0,
+    "params": {
+     "groesse": "klein"
+    }
+   },
+   {
+    "id": "k2",
+    "part": "stahlkugel",
+    "x": -1.15,
+    "y": 0.1,
+    "z": 0,
+    "yaw": 0
+   },
+   {
+    "id": "s",
+    "part": "schalter",
+    "x": -0.6,
+    "y": 0,
+    "z": 0,
+    "yaw": 0,
+    "params": {
+     "channel": "rot"
+    }
+   },
+   {
+    "id": "v",
+    "part": "ventilator",
+    "x": -0.3,
+    "y": 0,
+    "z": -0.4,
+    "yaw": 0,
+    "params": {
+     "channel": "rot"
+    }
+   },
+   {
+    "id": "gb",
+    "part": "gummiball",
+    "x": 0,
+    "y": 0,
+    "z": -0.4,
+    "yaw": 0
+   },
+   {
+    "id": "l",
+    "part": "lampe",
+    "x": -0.3,
+    "y": 0,
+    "z": 0.4,
+    "yaw": 0,
+    "params": {
+     "channel": "rot"
+    }
+   },
+   {
+    "id": "m",
+    "part": "magnet",
+    "x": 0.1,
+    "y": 0,
+    "z": 0.3,
+    "yaw": 0,
+    "params": {
+     "channel": "rot",
+     "ruhe": "an"
+    }
+   },
+   {
+    "id": "mk",
+    "part": "stahlkugel",
+    "x": 0.1,
+    "y": 0.35,
+    "z": 0.3,
+    "yaw": 0
+   },
+   {
+    "id": "dp",
+    "part": "druckplatte",
+    "x": 0.1,
+    "y": 0,
+    "z": 0.3,
+    "yaw": 0,
+    "params": {
+     "channel": "blau",
+     "gewicht": 1
+    }
+   },
+   {
+    "id": "las",
+    "part": "laser",
+    "x": 0.2,
+    "y": 0,
+    "z": 0,
+    "yaw": 0,
+    "params": {
+     "channel": "blau",
+     "dauer": false
+    }
+   },
+   {
+    "id": "fo",
+    "part": "fotozelle",
+    "x": 0.6,
+    "y": 0,
+    "z": 0,
+    "yaw": 0,
+    "params": {
+     "channel": "gruen",
+     "bei": "licht"
+    }
+   },
+   {
+    "id": "to",
+    "part": "toaster",
+    "x": 0.8,
+    "y": 0,
+    "z": -0.4,
+    "yaw": 0,
+    "params": {
+     "channel": "gruen",
+     "wurf": "vorn"
+    }
+   },
+   {
+    "id": "tk",
+    "part": "murmel",
+    "x": 0.8,
+    "y": 0.2,
+    "z": -0.4,
+    "yaw": 0
+   },
+   {
+    "id": "we",
+    "part": "wecker",
+    "x": 0.5,
+    "y": 0,
+    "z": 0.45,
+    "yaw": 0,
+    "params": {
+     "channel": "blau",
+     "ausgang": "gelb",
+     "sekunden": 2
+    }
+   },
+   {
+    "id": "ro",
+    "part": "roboter",
+    "x": 0.9,
+    "y": 0,
+    "z": 0.45,
+    "yaw": 0,
+    "params": {
+     "channel": "gelb"
+    }
+   },
+   {
+    "id": "fb",
+    "part": "foerderband",
+    "x": -0.8,
+    "y": 0,
+    "z": 0.45,
+    "yaw": 0,
+    "params": {
+     "channel": "rot",
+     "dauer": true
+    }
+   },
+   {
+    "id": "fbk",
+    "part": "murmel",
+    "x": -0.95,
+    "y": 0.1,
+    "z": 0.45,
+    "yaw": 0
+   }
+  ],
+  "world": "labor",
+  "build": 2,
+  "seconds": 20,
+  "goal": [
+   {
+    "part": "ro",
+    "state": "done"
+   }
+  ]
+ },
+ "feuer": {
+  "what": [
+   {
+    "id": "r2",
+    "part": "rampe",
+    "x": -1.05,
+    "y": 0,
+    "z": 0,
+    "yaw": 0,
+    "params": {
+     "groesse": "klein"
+    }
+   },
+   {
+    "id": "k2",
+    "part": "stahlkugel",
+    "x": -1.15,
+    "y": 0.1,
+    "z": 0,
+    "yaw": 0
+   },
+   {
+    "id": "st",
+    "part": "streichholz",
+    "x": -0.6,
+    "y": 0,
+    "z": 0,
+    "yaw": 0
+   },
+   {
+    "id": "z1",
+    "part": "zuendschnur",
+    "x": -0.4,
+    "y": 0,
+    "z": 0,
+    "yaw": 0
+   },
+   {
+    "id": "z2",
+    "part": "zuendschnur",
+    "x": -0.2,
+    "y": 0,
+    "z": 0,
+    "yaw": 0
+   },
+   {
+    "id": "kn",
+    "part": "knallfrosch",
+    "x": 0,
+    "y": 0,
+    "z": 0.05,
+    "yaw": 0
+   },
+   {
+    "id": "z3",
+    "part": "zuendschnur",
+    "x": 0.05,
+    "y": 0,
+    "z": 0,
+    "yaw": 0
+   },
+   {
+    "id": "ka",
+    "part": "kanone",
+    "x": 0.35,
+    "y": 0,
+    "z": 0,
+    "yaw": 0
+   },
+   {
+    "id": "ri",
+    "part": "dominoriese",
+    "x": 0.8,
+    "y": 0,
+    "z": 0,
+    "yaw": 0
+   },
+   {
+    "id": "ke",
+    "part": "kerze",
+    "x": -0.4,
+    "y": 0,
+    "z": 0.4,
+    "yaw": 0,
+    "params": {
+     "an": true
+    }
+   },
+   {
+    "id": "eis",
+    "part": "eisblock",
+    "x": -0.35,
+    "y": 0,
+    "z": 0.4,
+    "yaw": 0
+   },
+   {
+    "id": "ek",
+    "part": "murmel",
+    "x": -0.35,
+    "y": 0.1,
+    "z": 0.4,
+    "yaw": 0
+   },
+   {
+    "id": "ba",
+    "part": "ballon",
+    "x": 0.1,
+    "y": 0,
+    "z": -0.35,
+    "yaw": 0,
+    "params": {
+     "faden": 0
+    }
+   },
+   {
+    "id": "kb",
+    "part": "kerze",
+    "x": 0.1,
+    "y": 0,
+    "z": -0.5,
+    "yaw": 0,
+    "params": {
+     "an": true
+    }
+   },
+   {
+    "id": "rak",
+    "part": "rakete",
+    "x": 1.0,
+    "y": 0,
+    "z": 0.4,
+    "yaw": 0
+   },
+   {
+    "id": "rz",
+    "part": "zuendschnur",
+    "x": 0.8,
+    "y": 0,
+    "z": 0.4,
+    "yaw": 0
+   },
+   {
+    "id": "rk",
+    "part": "kerze",
+    "x": 0.7,
+    "y": 0,
+    "z": 0.4,
+    "yaw": 0,
+    "params": {
+     "an": true
+    }
+   }
+  ],
+  "world": "sternwarte",
+  "build": 2,
+  "seconds": 22,
+  "goal": [
+   {
+    "part": "rak",
+    "state": "done"
+   }
+  ]
+ },
+ "bahn": {
+  "what": [
+   {
+    "id": "ra",
+    "part": "rampe",
+    "x": -0.95,
+    "y": 0.3,
+    "z": -0.4,
+    "yaw": 0,
+    "params": {
+     "groesse": "gross"
+    }
+   },
+   {
+    "id": "ra2",
+    "part": "rampe",
+    "x": -0.45,
+    "y": 0.05,
+    "z": -0.4,
+    "yaw": 0,
+    "params": {
+     "groesse": "gross"
+    }
+   },
+   {
+    "id": "k",
+    "part": "stahlkugel",
+    "x": -1.15,
+    "y": 0.55,
+    "z": -0.4,
+    "yaw": 0
+   },
+   {
+    "id": "lo",
+    "part": "looping",
+    "x": 0,
+    "y": 0.0,
+    "z": -0.4,
+    "yaw": 0
+   },
+   {
+    "id": "bn",
+    "part": "bande",
+    "x": 0.6,
+    "y": 0,
+    "z": -0.3,
+    "yaw": 45
+   },
+   {
+    "id": "tr",
+    "part": "trichter",
+    "x": -0.8,
+    "y": 0.25,
+    "z": 0.35,
+    "yaw": 0
+   },
+   {
+    "id": "ro",
+    "part": "rohr",
+    "x": -0.8,
+    "y": 0,
+    "z": 0.35,
+    "yaw": 0
+   },
+   {
+    "id": "m1",
+    "part": "murmel",
+    "x": -0.75,
+    "y": 0.6,
+    "z": 0.35,
+    "yaw": 0
+   },
+   {
+    "id": "m2",
+    "part": "murmel",
+    "x": -0.85,
+    "y": 0.8,
+    "z": 0.35,
+    "yaw": 0
+   },
+   {
+    "id": "ko",
+    "part": "korb",
+    "x": 0.0,
+    "y": 0,
+    "z": 0.35,
+    "yaw": 0,
+    "params": {
+     "anzahl": 1
+    }
+   },
+   {
+    "id": "gb",
+    "part": "gummiball",
+    "x": 0.6,
+    "y": 0.6,
+    "z": 0.3,
+    "yaw": 0
+   },
+   {
+    "id": "bk",
+    "part": "bowlingkugel",
+    "x": 0.9,
+    "y": 0.4,
+    "z": 0.3,
+    "yaw": 0
+   },
+   {
+    "id": "po",
+    "part": "podest",
+    "x": 0.95,
+    "y": 0,
+    "z": -0.45,
+    "yaw": 0
+   }
+  ],
+  "world": "kueche",
+  "build": 2,
+  "seconds": 16,
+  "goal": []
+ },
+ "grammophon": {
+  "what": [
+   {
+    "id": "r2",
+    "part": "rampe",
+    "x": -1.05,
+    "y": 0,
+    "z": 0,
+    "yaw": 0,
+    "params": {
+     "groesse": "klein"
+    }
+   },
+   {
+    "id": "k2",
+    "part": "stahlkugel",
+    "x": -1.15,
+    "y": 0.1,
+    "z": 0,
+    "yaw": 0
+   },
+   {
+    "id": "s",
+    "part": "schalter",
+    "x": -0.6,
+    "y": 0,
+    "z": 0,
+    "yaw": 0,
+    "params": {
+     "channel": "rot"
+    }
+   },
+   {
+    "id": "gr",
+    "part": "grammophon",
+    "x": 0,
+    "y": 0,
+    "z": 0,
+    "yaw": 0,
+    "params": {
+     "channel": "rot"
+    }
+   }
+  ],
+  "world": "dachboden",
+  "build": 2,
+  "seconds": 24,
+  "reset": 18,
+  "goal": [
+   {
+    "part": "gr",
+    "state": "done"
+   }
+  ]
+ },
+ "zeitlupe": {
+  "what": [
+   {
+    "id": "r1",
+    "part": "rampe",
+    "x": -1.0,
+    "y": 0,
+    "z": -0.45,
+    "yaw": 0,
+    "params": {
+     "groesse": "gross"
+    }
+   },
+   {
+    "id": "k1",
+    "part": "stahlkugel",
+    "x": -1.2,
+    "y": 0.25,
+    "z": -0.45,
+    "yaw": 0
+   },
+   {
+    "id": "box",
+    "part": "boxhandschuh",
+    "x": -0.45,
+    "y": 0,
+    "z": -0.45,
+    "yaw": 0
+   },
+   {
+    "id": "riese",
+    "part": "dominoriese",
+    "x": -0.15,
+    "y": 0,
+    "z": -0.45,
+    "yaw": 0
+   },
+   {
+    "id": "riese2",
+    "part": "dominoriese",
+    "x": 0.05,
+    "y": 0,
+    "z": -0.45,
+    "yaw": 0
+   },
+   {
+    "id": "reihe",
+    "part": "dominoreihe",
+    "x": 0.35,
+    "y": 0,
+    "z": -0.45,
+    "yaw": 0
+   },
+   {
+    "id": "auto",
+    "part": "aufziehauto",
+    "x": 0.65,
+    "y": 0,
+    "z": -0.45,
+    "yaw": 0
+   },
+   {
+    "id": "g",
+    "part": "glocke",
+    "x": 1.05,
+    "y": 0,
+    "z": -0.45,
+    "yaw": 0
+   },
+   {
+    "id": "r2",
+    "part": "rampe",
+    "x": -1.05,
+    "y": 0,
+    "z": 0,
+    "yaw": 0,
+    "params": {
+     "groesse": "klein"
+    }
+   },
+   {
+    "id": "k2",
+    "part": "murmel",
+    "x": -1.15,
+    "y": 0.1,
+    "z": 0,
+    "yaw": 0
+   },
+   {
+    "id": "kat",
+    "part": "katapult",
+    "x": -0.35,
+    "y": 0,
+    "z": 0,
+    "yaw": 0,
+    "params": {
+     "spannung": "mittel"
+    }
+   },
+   {
+    "id": "gb",
+    "part": "gummiball",
+    "x": -0.5,
+    "y": 0.05,
+    "z": 0,
+    "yaw": 0
+   },
+   {
+    "id": "t",
+    "part": "trampolin",
+    "x": 0.45,
+    "y": 0,
+    "z": 0,
+    "yaw": 0,
+    "params": {
+     "neigung": 15
+    }
+   },
+   {
+    "id": "r3",
+    "part": "rampe",
+    "x": -1.05,
+    "y": 0,
+    "z": 0.45,
+    "yaw": 0,
+    "params": {
+     "groesse": "klein"
+    }
+   },
+   {
+    "id": "r3b",
+    "part": "rampe",
+    "x": -1.05,
+    "y": 0.3,
+    "z": 0.3,
+    "yaw": 0,
+    "params": {
+     "groesse": "klein"
+    }
+   },
+   {
+    "id": "k3",
+    "part": "stahlkugel",
+    "x": -1.15,
+    "y": 0.1,
+    "z": 0.45,
+    "yaw": 0
+   },
+   {
+    "id": "ham",
+    "part": "pendelhammer",
+    "x": -0.2,
+    "y": 0,
+    "z": 0.45,
+    "yaw": 0
+   },
+   {
+    "id": "bow",
+    "part": "bowlingkugel",
+    "x": 0,
+    "y": 0,
+    "z": 0.45,
+    "yaw": 0
+   },
+   {
+    "id": "klotz",
+    "part": "klotz",
+    "x": 0.6,
+    "y": 0,
+    "z": 0.45,
+    "yaw": 0
+   }
+  ],
+  "world": "werkstatt",
+  "build": 2,
+  "seconds": 18,
+  "goal": [
+   {
+    "part": "g",
+    "state": "done"
+   }
+  ],
+  "timeout": 20,
+  "speed": [
+   [
+    2.4,
+    0.25
+   ],
+   [
+    8,
+    0.5
+   ],
+   [
+    11,
+    1
+   ]
+  ]
+ },
+ "doppelt": {
+  "what": [
+   {
+    "id": "r2",
+    "part": "rampe",
+    "x": -1.05,
+    "y": 0,
+    "z": 0,
+    "yaw": 0,
+    "params": {
+     "groesse": "klein"
+    }
+   },
+   {
+    "id": "k2",
+    "part": "stahlkugel",
+    "x": -1.15,
+    "y": 0.1,
+    "z": 0,
+    "yaw": 0
+   },
+   {
+    "id": "st",
+    "part": "streichholz",
+    "x": -0.6,
+    "y": 0,
+    "z": 0,
+    "yaw": 0
+   },
+   {
+    "id": "z1",
+    "part": "zuendschnur",
+    "x": -0.4,
+    "y": 0,
+    "z": 0,
+    "yaw": 0
+   },
+   {
+    "id": "z2",
+    "part": "zuendschnur",
+    "x": -0.2,
+    "y": 0,
+    "z": 0,
+    "yaw": 0
+   },
+   {
+    "id": "kn",
+    "part": "knallfrosch",
+    "x": 0,
+    "y": 0,
+    "z": 0.05,
+    "yaw": 0
+   },
+   {
+    "id": "z3",
+    "part": "zuendschnur",
+    "x": 0.05,
+    "y": 0,
+    "z": 0,
+    "yaw": 0
+   },
+   {
+    "id": "ka",
+    "part": "kanone",
+    "x": 0.35,
+    "y": 0,
+    "z": 0,
+    "yaw": 0
+   },
+   {
+    "id": "ri",
+    "part": "dominoriese",
+    "x": 0.8,
+    "y": 0,
+    "z": 0,
+    "yaw": 0
+   },
+   {
+    "id": "ke",
+    "part": "kerze",
+    "x": -0.4,
+    "y": 0,
+    "z": 0.4,
+    "yaw": 0,
+    "params": {
+     "an": true
+    }
+   },
+   {
+    "id": "eis",
+    "part": "eisblock",
+    "x": -0.35,
+    "y": 0,
+    "z": 0.4,
+    "yaw": 0
+   },
+   {
+    "id": "ek",
+    "part": "murmel",
+    "x": -0.35,
+    "y": 0.1,
+    "z": 0.4,
+    "yaw": 0
+   },
+   {
+    "id": "ba",
+    "part": "ballon",
+    "x": 0.1,
+    "y": 0,
+    "z": -0.35,
+    "yaw": 0,
+    "params": {
+     "faden": 0
+    }
+   },
+   {
+    "id": "kb",
+    "part": "kerze",
+    "x": 0.1,
+    "y": 0,
+    "z": -0.5,
+    "yaw": 0,
+    "params": {
+     "an": true
+    }
+   },
+   {
+    "id": "rak",
+    "part": "rakete",
+    "x": 1.0,
+    "y": 0,
+    "z": 0.4,
+    "yaw": 0
+   },
+   {
+    "id": "rz",
+    "part": "zuendschnur",
+    "x": 0.8,
+    "y": 0,
+    "z": 0.4,
+    "yaw": 0
+   },
+   {
+    "id": "rk",
+    "part": "kerze",
+    "x": 0.7,
+    "y": 0,
+    "z": 0.4,
+    "yaw": 0,
+    "params": {
+     "an": true
+    }
+   }
+  ],
+  "world": "sternwarte",
+  "build": 2,
+  "seconds": 16,
+  "goal": [
+   {
+    "part": "rak",
+    "state": "done"
+   }
+  ],
+  "speed": [
+   [
+    2,
+    2
+   ]
+  ]
+ },
+ "zurueck": {
+  "what": 1,
+  "build": 2,
+  "seconds": 12,
+  "reset": 6
+ },
+ "vergeblich": {
+  "what": [
+   {
+    "id": "k",
+    "part": "murmel",
+    "x": 0,
+    "y": 0,
+    "z": 0,
+    "yaw": 0
+   }
+  ],
+  "world": "labor",
+  "build": 1,
+  "seconds": 12,
+  "goal": [
+   {
+    "part": "k",
+    "state": "nie"
+   }
+  ],
+  "timeout": 3
+ },
+ "titel": {
+  "what": "titel",
+  "build": 3,
+  "seconds": 16
+ },
+ "abspann": {
+  "what": [],
+  "scene": "abspann",
+  "build": 99,
+  "seconds": 20
+ },
+ "reste": {
+  "what": [
+   {
+    "id": "t",
+    "part": "trampolin",
+    "x": 0.6,
+    "y": 0,
+    "z": 0.3,
+    "yaw": 0,
+    "params": {
+     "neigung": 0
+    }
+   },
+   {
+    "id": "gb",
+    "part": "gummiball",
+    "x": 0.6,
+    "y": 0.5,
+    "z": 0.3,
+    "yaw": 0
+   },
+   {
+    "id": "r2",
+    "part": "rampe",
+    "x": -1.05,
+    "y": 0,
+    "z": 0,
+    "yaw": 0,
+    "params": {
+     "groesse": "klein"
+    }
+   },
+   {
+    "id": "k2",
+    "part": "stahlkugel",
+    "x": -1.15,
+    "y": 0.1,
+    "z": 0,
+    "yaw": 0
+   },
+   {
+    "id": "s",
+    "part": "schalter",
+    "x": -0.6,
+    "y": 0,
+    "z": 0,
+    "yaw": 0,
+    "params": {
+     "channel": "rot"
+    }
+   },
+   {
+    "id": "v",
+    "part": "ventilator",
+    "x": -0.4,
+    "y": 0,
+    "z": -0.3,
+    "yaw": 0,
+    "params": {
+     "channel": "rot"
+    }
+   },
+   {
+    "id": "kw",
+    "part": "kerze",
+    "x": 0,
+    "y": 0,
+    "z": -0.3,
+    "yaw": 0,
+    "params": {
+     "an": true
+    }
+   },
+   {
+    "id": "z",
+    "part": "zuendschnur",
+    "x": 0.75,
+    "y": 0,
+    "z": -0.3,
+    "yaw": 0
+   },
+   {
+    "id": "kz",
+    "part": "kerze",
+    "x": 0.6,
+    "y": 0,
+    "z": -0.3,
+    "yaw": 0,
+    "params": {
+     "an": true
+    }
+   },
+   {
+    "id": "kn",
+    "part": "kerze",
+    "x": 0.95,
+    "y": 0,
+    "z": -0.3,
+    "yaw": 0,
+    "params": {
+     "an": false
+    }
+   },
+   {
+    "id": "ham",
+    "part": "pendelhammer",
+    "x": 0,
+    "y": 0,
+    "z": 0.4,
+    "yaw": 0
+   },
+   {
+    "id": "kh",
+    "part": "kerze",
+    "x": -0.4,
+    "y": 0,
+    "z": 0.45,
+    "yaw": 0,
+    "params": {
+     "an": true
+    }
+   },
+   {
+    "id": "mu",
+    "part": "murmel",
+    "x": 0.05,
+    "y": 0,
+    "z": 0.4,
+    "yaw": 0
+   }
+  ],
+  "world": "kueche",
+  "build": 1,
+  "seconds": 14,
+  "goal": []
+ },
+ "weiche": {
+  "what": [
+   {
+    "id": "s1",
+    "part": "schiene",
+    "x": -0.6,
+    "y": 0.1,
+    "z": 0,
+    "yaw": 0
+   },
+   {
+    "id": "s2",
+    "part": "schiene",
+    "x": -0.3,
+    "y": 0.05,
+    "z": 0,
+    "yaw": 0
+   },
+   {
+    "id": "w",
+    "part": "weiche",
+    "x": 0,
+    "y": 0,
+    "z": 0,
+    "yaw": 0
+   },
+   {
+    "id": "k1",
+    "part": "stahlkugel",
+    "x": -0.25,
+    "y": 0.1,
+    "z": 0,
+    "yaw": 0
+   },
+   {
+    "id": "k2",
+    "part": "murmel",
+    "x": -0.5,
+    "y": 0.15,
+    "z": 0,
+    "yaw": 0
+   },
+   {
+    "id": "k3",
+    "part": "stahlkugel",
+    "x": -0.7,
+    "y": 0.15,
+    "z": 0,
+    "yaw": 0
+   }
+  ],
+  "world": "werkstatt",
+  "build": 1,
+  "seconds": 8,
+  "goal": []
+ },
+ "blasebalg": {
+  "world": "dachboden",
+  "what": [
+   {
+    "id": "b",
+    "part": "blasebalg",
+    "x": 0,
+    "y": 0,
+    "z": 0,
+    "yaw": 0
+   },
+   {
+    "id": "k",
+    "part": "stahlkugel",
+    "x": -0.05,
+    "y": 0.45,
+    "z": 0,
+    "yaw": 0
+   },
+   {
+    "id": "c",
+    "part": "kerze",
+    "x": 0.4,
+    "y": 0,
+    "z": 0,
+    "yaw": 0,
+    "params": {
+     "brennt": true
+    }
+   },
+   {
+    "id": "b2",
+    "part": "blasebalg",
+    "x": 0,
+    "y": 0,
+    "z": 0.4,
+    "yaw": 0
+   },
+   {
+    "id": "g",
+    "part": "bowlingkugel",
+    "x": -0.05,
+    "y": 0.6,
+    "z": 0.4,
+    "yaw": 0
+   }
+  ],
+  "build": 1,
+  "seconds": 8,
+  "goal": []
+ },
+ "wasser": {
+  "world": "kueche",
+  "goal": [
+   {
+    "part": "f",
+    "state": "done"
+   }
+  ],
+  "what": [
+   {
+    "id": "r",
+    "part": "rampe",
+    "x": -0.55,
+    "y": 0,
+    "z": 0,
+    "yaw": 0,
+    "params": {
+     "groesse": "klein"
+    }
+   },
+   {
+    "id": "k",
+    "part": "stahlkugel",
+    "x": -0.65,
+    "y": 0.1,
+    "z": 0,
+    "yaw": 0
+   },
+   {
+    "id": "g",
+    "part": "giesskanne",
+    "x": 0,
+    "y": 0,
+    "z": 0,
+    "yaw": 0
+   },
+   {
+    "id": "f",
+    "part": "blume",
+    "x": 0.25,
+    "y": 0,
+    "z": 0,
+    "yaw": 0
+   },
+   {
+    "id": "r2",
+    "part": "rampe",
+    "x": -0.55,
+    "y": 0,
+    "z": 0.4,
+    "yaw": 0,
+    "params": {
+     "groesse": "klein"
+    }
+   },
+   {
+    "id": "k2",
+    "part": "stahlkugel",
+    "x": -0.65,
+    "y": 0.1,
+    "z": 0.4,
+    "yaw": 0
+   },
+   {
+    "id": "g2",
+    "part": "giesskanne",
+    "x": 0,
+    "y": 0,
+    "z": 0.4,
+    "yaw": 0
+   },
+   {
+    "id": "c",
+    "part": "kerze",
+    "x": 0.25,
+    "y": 0,
+    "z": 0.4,
+    "yaw": 0,
+    "params": {
+     "brennt": true
+    }
+   }
+  ],
+  "build": 1,
+  "seconds": 10
+ },
+ "reise": {
+  "world": "werkstatt",
+  "goal": [
+   {
+    "part": "f",
+    "state": "done"
+   }
+  ],
+  "what": [
+   {
+    "id": "r",
+    "part": "rampe",
+    "x": -0.55,
+    "y": 0,
+    "z": 0,
+    "yaw": 0,
+    "params": {
+     "groesse": "klein"
+    }
+   },
+   {
+    "id": "k",
+    "part": "stahlkugel",
+    "x": -0.65,
+    "y": 0.1,
+    "z": 0,
+    "yaw": 0
+   },
+   {
+    "id": "g",
+    "part": "giesskanne",
+    "x": 0,
+    "y": 0,
+    "z": 0,
+    "yaw": 0
+   },
+   {
+    "id": "f",
+    "part": "blume",
+    "x": 0.25,
+    "y": 0,
+    "z": 0,
+    "yaw": 0
+   },
+   {
+    "id": "r2",
+    "part": "rampe",
+    "x": -0.55,
+    "y": 0,
+    "z": 0.4,
+    "yaw": 0,
+    "params": {
+     "groesse": "klein"
+    }
+   },
+   {
+    "id": "k2",
+    "part": "stahlkugel",
+    "x": -0.65,
+    "y": 0.1,
+    "z": 0.4,
+    "yaw": 0
+   },
+   {
+    "id": "g2",
+    "part": "giesskanne",
+    "x": 0,
+    "y": 0,
+    "z": 0.4,
+    "yaw": 0
+   },
+   {
+    "id": "c",
+    "part": "kerze",
+    "x": 0.25,
+    "y": 0,
+    "z": 0.4,
+    "yaw": 0,
+    "params": {
+     "brennt": true
+    }
+   }
+  ],
+  "build": 10,
+  "seconds": 34,
+  "fassung": "plus",
+  "etappe": 1
+ },
+ "uhr": {
+  "what": [
+   {
+    "id": "r",
+    "part": "rampe",
+    "x": -0.55,
+    "y": 0,
+    "z": 0,
+    "yaw": 0,
+    "params": {
+     "groesse": "klein"
+    }
+   },
+   {
+    "id": "k",
+    "part": "stahlkugel",
+    "x": -0.65,
+    "y": 0.1,
+    "z": 0,
+    "yaw": 0
+   },
+   {
+    "id": "u",
+    "part": "kuckucksuhr",
+    "x": 0,
+    "y": 0,
+    "z": 0,
+    "yaw": 0,
+    "params": {
+     "channel": "rot",
+     "sekunden": 3
+    }
+   },
+   {
+    "id": "h",
+    "part": "hoerrohr",
+    "x": 0.2,
+    "y": 0,
+    "z": 0.35,
+    "yaw": 0,
+    "params": {
+     "channel": "blau",
+     "weite": 0.6
+    }
+   },
+   {
+    "id": "d",
+    "part": "drehspiegel",
+    "x": 0.5,
+    "y": 0,
+    "z": 0.35,
+    "yaw": 45,
+    "params": {
+     "channel": "blau"
+    }
+   },
+   {
+    "id": "g",
+    "part": "gummiball",
+    "x": 0.16,
+    "y": 0,
+    "z": 0,
+    "yaw": 0
+   },
+   {
+    "id": "n",
+    "part": "relais",
+    "x": 0.5,
+    "y": 0,
+    "z": -0.35,
+    "yaw": 0,
+    "params": {
+     "a": "blau",
+     "b": "rot",
+     "ausgang": "gelb",
+     "art": "nicht"
+    }
+   }
+  ],
+  "world": "kueche",
+  "build": 1,
+  "seconds": 12,
+  "goal": [
+   {
+    "part": "u",
+    "state": "done"
+   }
+  ]
+ },
+ "aufzug": {
+  "what": [
+   {
+    "id": "p",
+    "part": "paternoster",
+    "x": 0,
+    "y": 0,
+    "z": 0,
+    "yaw": 0,
+    "params": {
+     "channel": "rot",
+     "dauer": true
+    }
+   },
+   {
+    "id": "r",
+    "part": "rampe",
+    "x": -0.35,
+    "y": 0,
+    "z": 0,
+    "yaw": 0,
+    "params": {
+     "groesse": "klein"
+    }
+   },
+   {
+    "id": "k",
+    "part": "stahlkugel",
+    "x": -0.45,
+    "y": 0.1,
+    "z": 0,
+    "yaw": 0
+   },
+   {
+    "id": "m",
+    "part": "murmel",
+    "x": -0.4,
+    "y": 0.1,
+    "z": 0,
+    "yaw": 0
+   }
+  ],
+  "world": "werkstatt",
+  "build": 1,
+  "seconds": 12,
+  "goal": []
+ },
+ "surren": {
+  "what": [
+   {
+    "id": "n",
+    "part": "relais",
+    "x": 0,
+    "y": 0,
+    "z": 0,
+    "yaw": 0,
+    "params": {
+     "a": "gelb",
+     "b": "rot",
+     "ausgang": "gelb",
+     "art": "nicht"
+    }
+   },
+   {
+    "id": "q",
+    "part": "relais",
+    "x": 0.4,
+    "y": 0,
+    "z": 0,
+    "yaw": 0,
+    "params": {
+     "a": "gelb",
+     "b": "gelb",
+     "ausgang": "blau",
+     "art": "und"
+    }
+   }
+  ],
+  "world": "labor",
+  "build": 1,
+  "seconds": 6,
+  "goal": []
+ },
+ "abend": {
+  "world": "werkstatt",
+  "goal": [
+   {
+    "part": "f",
+    "state": "done"
+   }
+  ],
+  "what": [
+   {
+    "id": "r",
+    "part": "rampe",
+    "x": -0.55,
+    "y": 0,
+    "z": 0,
+    "yaw": 0,
+    "params": {
+     "groesse": "klein"
+    }
+   },
+   {
+    "id": "k",
+    "part": "stahlkugel",
+    "x": -0.65,
+    "y": 0.1,
+    "z": 0,
+    "yaw": 0
+   },
+   {
+    "id": "g",
+    "part": "giesskanne",
+    "x": 0,
+    "y": 0,
+    "z": 0,
+    "yaw": 0
+   },
+   {
+    "id": "f",
+    "part": "blume",
+    "x": 0.25,
+    "y": 0,
+    "z": 0,
+    "yaw": 0
+   },
+   {
+    "id": "r2",
+    "part": "rampe",
+    "x": -0.55,
+    "y": 0,
+    "z": 0.4,
+    "yaw": 0,
+    "params": {
+     "groesse": "klein"
+    }
+   },
+   {
+    "id": "k2",
+    "part": "stahlkugel",
+    "x": -0.65,
+    "y": 0.1,
+    "z": 0.4,
+    "yaw": 0
+   },
+   {
+    "id": "g2",
+    "part": "giesskanne",
+    "x": 0,
+    "y": 0,
+    "z": 0.4,
+    "yaw": 0
+   },
+   {
+    "id": "c",
+    "part": "kerze",
+    "x": 0.25,
+    "y": 0,
+    "z": 0.4,
+    "yaw": 0,
+    "params": {
+     "brennt": true
+    }
+   }
+  ],
+  "build": 10,
+  "seconds": 34,
+  "fassung": "pur",
+  "etappe": 6
+ },
+ "bruecke": {
+  "what": [
+   {
+    "id": "r",
+    "part": "rampe",
+    "x": -0.75,
+    "y": 0,
+    "z": 0.3,
+    "yaw": 0,
+    "params": {
+     "groesse": "klein"
+    }
+   },
+   {
+    "id": "k",
+    "part": "stahlkugel",
+    "x": -0.85,
+    "y": 0.1,
+    "z": 0.3,
+    "yaw": 0
+   },
+   {
+    "id": "p",
+    "part": "druckplatte",
+    "x": -0.3,
+    "y": 0,
+    "z": 0.3,
+    "yaw": 0,
+    "params": {
+     "channel": "rot",
+     "gewicht": 0.2
+    }
+   },
+   {
+    "id": "b",
+    "part": "klappbruecke",
+    "x": 0,
+    "y": 0.1,
+    "z": 0,
+    "yaw": 0,
+    "params": {
+     "channel": "rot",
+     "ruhe": "oben"
+    }
+   },
+   {
+    "id": "m",
+    "part": "murmel",
+    "x": -0.1,
+    "y": 0.15,
+    "z": 0,
+    "yaw": 0
+   },
+   {
+    "id": "c",
+    "part": "klappbruecke",
+    "x": 0.4,
+    "y": 0.1,
+    "z": -0.3,
+    "yaw": 0,
+    "params": {
+     "channel": "rot",
+     "ruhe": "unten"
+    }
+   }
+  ],
+  "world": "dachboden",
+  "etappe": 7,
+  "build": 2,
+  "seconds": 10,
+  "goal": []
+ },
+ "verkehrt": {
+  "what": [
+   {
+    "id": "r1",
+    "part": "rampe",
+    "x": -1.05,
+    "y": 0,
+    "z": 0,
+    "yaw": 0,
+    "params": {
+     "groesse": "klein"
+    }
+   },
+   {
+    "id": "k1",
+    "part": "stahlkugel",
+    "x": -1.15,
+    "y": 0.1,
+    "z": 0,
+    "yaw": 0
+   },
+   {
+    "id": "s1",
+    "part": "schalter",
+    "x": -0.6,
+    "y": 0,
+    "z": 0,
+    "yaw": 180,
+    "params": {
+     "channel": "rot"
+    }
+   },
+   {
+    "id": "r2",
+    "part": "rampe",
+    "x": -1.35,
+    "y": 0,
+    "z": 0.4,
+    "yaw": 0,
+    "params": {
+     "groesse": "klein"
+    }
+   },
+   {
+    "id": "k2",
+    "part": "stahlkugel",
+    "x": -1.45,
+    "y": 0.1,
+    "z": 0.4,
+    "yaw": 0
+   },
+   {
+    "id": "s2",
+    "part": "schalter",
+    "x": -0.6,
+    "y": 0,
+    "z": 0.4,
+    "yaw": 0,
+    "params": {
+     "channel": "rot"
+    }
+   }
+  ],
+  "world": "labor",
+  "build": 1,
+  "seconds": 6,
+  "goal": []
+ }
+}

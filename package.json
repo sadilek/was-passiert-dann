@@ -1,0 +1,41 @@
+{
+  "name": "was-passiert-dann",
+  "private": true,
+  "version": "0.1.0",
+  "description": "3D-Knobelspiel mit Kettenreaktionen für den Browser",
+  "license": "MIT",
+  "repository": { "type": "git", "url": "git+https://github.com/sadilek/was-passiert-dann.git" },
+  "type": "module",
+  "scripts": {
+    "dev": "vite --host 127.0.0.1",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview --host 127.0.0.1",
+    "typecheck": "tsc --noEmit",
+    "test": "tools/cpu.sh vitest run",
+    "levels": "tools/fern.sh tools/validate-levels.ts",
+    "shot": "tools/cpu.sh tsx tools/shot.ts",
+    "icons": "tools/cpu.sh tsx tools/icons.ts",
+    "tablet": "tools/cpu.sh tsx pipeline/tablet.ts",
+    "ipad": "tsx tools/ipad.ts",
+    "heimnetz": "tsx tools/heimnetz.ts",
+    "build:pur": "tsc --noEmit && vite build --mode pur --outDir dist-pur"
+  },
+  "dependencies": {
+    "@dimforge/rapier3d-deterministic-compat": "^0.21.0",
+    "meshoptimizer": "1.2.0",
+    "three": "^0.188.0"
+  },
+  "devDependencies": {
+    "@gltf-transform/cli": "^4.5.1",
+    "@gltf-transform/core": "^4.5.1",
+    "@gltf-transform/extensions": "^4.5.1",
+    "@gltf-transform/functions": "^4.5.1",
+    "@types/node": "^26.6.12",
+    "@types/three": "^0.188.0",
+    "playwright-core": "^1.66.1",
+    "tsx": "^4.23.16",
+    "typescript": "^7.1.2",
+    "vite": "^8.4.6",
+    "vitest": "^5.1.2"
+  }
+}

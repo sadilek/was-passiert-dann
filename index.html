@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="de">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover" />
+    <meta name="theme-color" content="#10161e" />
+    <meta name="description" content="Hundertzwanzig halbfertige Maschinen, zwei Tagebücher und die Frage, was dann passiert. Ein Knobelspiel mit Kettenreaktionen." />
+    <title>Was passiert dann?</title>
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="Was passiert dann?" />
+    <meta property="og:description" content="Ein Knobelspiel mit Kettenreaktionen in 3D: 120 halbfertige Maschinen, zwei Tagebücher und die Frage, was dann passiert." />
+    <meta property="og:url" content="https://sadilek.github.io/was-passiert-dann/" />
+    <meta property="og:image" content="https://sadilek.github.io/was-passiert-dann/symbole/vorschau.jpg" />
+    <meta property="og:locale" content="de_DE" />
+    <!--
+      The alarm clock: works without the program, because that is what may be missing. A page that is caught between two versions
+      gets its main file from nobody (tools/ipad/stellvertreter.ts). If that file fails, or nothing moves for a minute while
+      loading, the page loads again, three times at most; then it says what helps.
+    -->
+    <script>
+      if (!/[?&]dev\b/.test(location.search)) (() => {
+        const MERK = 'wpd.wecker', laden = () => document.querySelector('#laden');
+        let davor = '', still = 0;
+        const vergiss = () => { try { sessionStorage.removeItem(MERK); } catch {} };
+        /** @returns false if it has been tried often enough, or if there is nowhere to load from */
+        window.nochmal = () => {
+          let n = 9;
+          try { n = Number(sessionStorage.getItem(MERK) ?? 0); } catch {}
+          if (n >= 3 || (!navigator.onLine && !navigator.serviceWorker?.controller)) return false;
+          sessionStorage.setItem(MERK, n + 1);
+          setTimeout(() => location.reload(), 200 + 1000 * n);
+          return true;
+        };
+        const klemmt = () => {
+          if (nochmal()) return;
+          clearInterval(uhr);
+          const knopf = Object.assign(document.createElement('button'), { type: 'button', className: 'taste haupt', textContent: 'Noch einmal', onclick: () => { vergiss(); location.reload(); } });
+          const kopf = Object.assign(document.createElement('strong'), { textContent: 'Da klemmt etwas.' });
+          laden()?.classList.add('fehler');
+          laden()?.querySelector('.schritt').replaceChildren(kopf, document.createElement('br'), 'Schließ das Spiel ganz und öffne es noch einmal.');
+          laden()?.append(knopf);
+        };
+        addEventListener('error', (e) => e.target.matches?.('script[type=module]') && klemmt(), true);
+        // Counts its own ticks and not the time: while the device is busy or asleep, none come.
+        const uhr = setInterval(() => {
+          const l = laden();
+          if (!l && document.readyState === 'loading') return;
+          if (!l || l.matches('.fertig, .bereit')) return vergiss(), clearInterval(uhr);
+          if (l.matches('.fehler')) return clearInterval(uhr);
+          const jetzt = l.textContent + l.querySelector('.balken')?.getAttribute('aria-valuenow'), einrichten = l.matches('.einrichten');
+          still = jetzt !== davor || document.hidden || l.matches('.pausiert') ? 0 : still + 1;
+          davor = jetzt;
+          if (still < (einrichten ? 180 : 60)) return;
+          still = 0;
+          klemmt();
+        }, 1000);
+      })();
+    </script>
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%2316243a'/%3E%3Cg fill='%23d9b45f'%3E%3Crect x='6' y='8' width='4' height='17' rx='1'/%3E%3Crect x='13' y='8' width='4' height='17' rx='1' transform='rotate(14 15 25)'/%3E%3Crect x='20' y='8' width='4' height='17' rx='1' transform='rotate(38 22 25)'/%3E%3C/g%3E%3C/svg%3E" />
+    <link rel="manifest" href="/manifest.webmanifest" />
+    <link rel="apple-touch-icon" sizes="152x152" href="/symbole/symbol-152.png" />
+    <link rel="apple-touch-icon" sizes="167x167" href="/symbole/symbol-167.png" />
+    <link rel="apple-touch-icon" sizes="180x180" href="/symbole/symbol-180.png" />
+    <meta name="mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-title" content="Was passiert dann?" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+    <link rel="preload" href="/src/ui/fonts/federo.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="stylesheet" href="/src/ui/ui.css" />
+    <!-- On the home screen WebKit takes the status bar off the height although the page lies beneath it: a dark strip at the bottom. -->
+    <style>@media (display-mode: fullscreen), (display-mode: standalone) { :root { height: 100vh } }</style>
+  </head>
+  <body>
+    <canvas id="view" tabindex="0" role="application" aria-label="Werktisch in 3D. Tasten: 1 bis 9 nimmt ein Teil, Pfeile verschieben, Eingabe setzt ab, Leertaste startet."></canvas>
+    <div id="laden" role="status">
+      <p class="marke"><span>Was passiert</span> <span>dann?</span></p>
+      <div class="balken" role="progressbar" aria-label="Laden" aria-valuemin="0" aria-valuemax="100"><i class="fuellstand"></i></div>
+      <p class="schritt">Licht an</p>
+    </div>
+    <div id="drehen">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="8.200" y="2.600" width="7.600" height="13.400" rx="1.300" opacity="0.4" stroke-dasharray="1.200 1.300" /><rect x="5.300" y="13.700" width="13.400" height="7.600" rx="1.300" /><path d="M7.300 16.200v2.600M18.700 5.300c1.900 1.300 2.900 3.300 2.700 5.600M19.600 9.300l1.800 1.900 1.700-2" /></svg>
+      <strong>Bitte drehen</strong>
+      <p>Quer passt der ganze Tisch ins Bild.</p>
+    </div>
+    <noscript>Dieses Spiel braucht JavaScript.</noscript>
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>

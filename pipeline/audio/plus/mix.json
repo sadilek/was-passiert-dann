@@ -1,0 +1,25 @@
+{
+  "bus": {
+    "musik": -0.5,
+    "effekte": -1,
+    "raum": -1.5,
+    "stimme": 0
+  },
+  "pegel": {
+    "domino_klick": -3.5,
+    "roll_*": -2,
+    "lunte_an": -3,
+    "rakete_start": -1.5,
+    "wecker_klingel": -2,
+    "vogel_*": -2,
+    "ui_start": -2,
+    "knarz": -11,
+    "domino_fall": -2.5,
+    "wumm": -3,
+    "lunte": -3,
+    "bett_werkstatt": -3,
+    "bett_dachboden": -2,
+    "glas_holz_s": -2,
+    "holz_holz_s": -2
+  }
+}

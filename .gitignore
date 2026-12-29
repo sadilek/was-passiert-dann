@@ -1,0 +1,23 @@
+node_modules/
+dist/
+pipeline/.venv/
+pipeline/cache/
+pipeline/work/
+.shots/
+*.blend1
+.DS_Store
+*.log
+pipeline/.env
+.env
+.env.*
+dist-pur/
+dist-heimnetz/
+__pycache__/
+# only a stand-in while a room is missing; pipeline/test_env.py makes it
+public/envs/_test/
+
+# ssh name of the second machine for tools/fern.sh
+.fern
+
+# personal: addresses in the home network, …; this repository is public
+*.local.md

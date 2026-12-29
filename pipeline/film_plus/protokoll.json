@@ -1,0 +1,402 @@
+{
+ "haus-an": {
+  "art": "bild",
+  "model": "google/gemini-nano-banana-3",
+  "key": "3dce86af818eecca",
+  "groesse": [
+   2720,
+   1530
+  ],
+  "kosten": 0.0755175,
+  "prompt": "Turn the house in the reference drawing into a real building and photograph it. A tall, narrow, slightly crooked old stone house with a steep slate roof, alone on top of a grassy hill, a round copper-and-zinc observatory dome with an open slit on its tower on the left, exactly like in the drawing: tower with dome left, gabled house with chimney right, small porch door, picket fence, a path winding down the hill. Blue hour just before sunrise, deep blue sky with a few last stars and a thin band of cold light at the horizon, low mist in the valley behind, wind in the tall grass in the foreground. Six windows glow warm amber: two in the tower, two on the upper floor, two on the ground floor, all clearly separate and well visible, and faint light in the dome. Wide establishing shot, the house in the right third and rather large, about half the picture height, seen from slightly below. No rocket, no smoke trail, no people, no socks, no power lines, no animals. Photorealistic frame from a big-budget feature film, shot on a large-format digital cinema camera, natural film grain, no text, no lettering, no signs, no logos, no watermark."
+ },
+ "t-murmel-wan": {
+  "art": "clip",
+  "model": "alibaba/happywan",
+  "key": "be3e9367ed130293",
+  "sekunden": 3,
+  "aufloesung": "480p",
+  "kosten": 0.15,
+  "prompt": "The wooden door in the background trembles from having just slammed, fine dust trickles down from the ceiling through the warm light. The glass marble at the top of the wooden chute shivers for a moment, then slowly starts to roll and runs down the chute towards the lower right, faster and faster, out of the frame. Camera locked off with a tiny shake at the start. Photorealistic live-action macro cinematography, real physics, natural weight, continuous single take, no cuts. No text, no people, no extra objects appear; every object keeps its exact shape, size and number."
+ },
+ "t-luecke-wan": {
+  "art": "clip",
+  "model": "alibaba/happywan",
+  "key": "7e6b6f4bfc33dac1",
+  "sekunden": 4,
+  "aufloesung": "480p",
+  "kosten": 0.2,
+  "prompt": "The row of wooden domino stones tips over from left to right in a wave, one stone after the other, each hitting the next. The last stone falls flat onto the empty table and comes to rest just short of the red tip of the fuse. It does not reach it. Nothing else moves, the red and cream tin rocket stands still on the right. Slow push-in of the camera. Photorealistic live-action macro cinematography, real physics, natural weight, continuous single take, no cuts. No text, no people, no extra objects appear; every object keeps its exact shape, size and number."
+ },
+ "haus-aus": {
+  "art": "bild",
+  "model": "google/gemini-nano-banana-3",
+  "key": "bd5f0482a6663e28",
+  "groesse": [
+   2720,
+   1530
+  ],
+  "kosten": 0.0583995,
+  "prompt": "Edit the reference photograph. Keep camera, framing, room, light, colours and every object exactly as they are, pixel for pixel where possible. The only change: all lights in the house are switched off. Every window is dark and only reflects a little of the blue sky, the opening of the dome is dark, no warm light falls on the walls or on the grass any more. Photorealistic frame from a big-budget feature film, shot on a large-format digital cinema camera, natural film grain, no text, no lettering, no signs, no logos, no watermark."
+ },
+ "abreise": {
+  "art": "bild",
+  "model": "google/gemini-nano-banana-3",
+  "key": "99e19e42b09a7742",
+  "groesse": [
+   2720,
+   1530
+  ],
+  "kosten": 0.062883,
+  "prompt": "The first reference is a photograph of an old inventor's workshop with a large empty oak table. Keep this room, its window light, the table and all the tools in the background exactly as they are. Add on the table, close to the camera and in sharp focus: on the left an open, worn brown leather travelling case with brass latches and straps, its lid standing open to the back, neatly packed with a folded mint-green coat and rolled blank paper; on the right, in the patch of sunlight, a thick closed notebook bound in plain dark leather with a pencil under its elastic band. The two hands of a woman in her sixties, bony, capable, a smudge of ink on one finger, white shirt sleeves rolled up at the wrist, reach in from the bottom right edge of the frame and are just laying a pair of worn brown leather work gloves, one fingertip patched with stitches, down next to the notebook. The gloves look like those in the second reference drawing. Only forearms and hands are visible, no face, no body, no reflection of a person. No goggles. Exactly two hands with five fingers each, exactly two gloves. Photorealistic frame from a big-budget feature film, shot on a large-format digital cinema camera, natural film grain, no text, no lettering, no signs, no logos, no watermark."
+ },
+ "murmel-offen": {
+  "art": "bild",
+  "model": "google/gemini-nano-banana-3",
+  "key": "85a96b0205192266",
+  "groesse": [
+   2720,
+   1530
+  ],
+  "kosten": 0.0735225,
+  "prompt": "Edit the reference photograph. Keep camera, framing, room, light, colours and every object exactly as they are, pixel for pixel where possible. The only change: the wooden door in the background now stands about half open, swung inwards on its hinges on the left side, and through the gap one sees nothing but bright, misty early morning light over a soft green garden, which throws a glow onto the door frame and the wall. The glass marble, the wooden chute with its brass edges, the table and everything else stay unchanged. No people. Photorealistic frame from a big-budget feature film, shot on a large-format digital cinema camera, natural film grain, no text, no lettering, no signs, no logos, no watermark."
+ },
+ "t-tuer": {
+  "art": "clip",
+  "model": "alibaba/happywan",
+  "key": "a0a4735f8726f6d2",
+  "sekunden": 4,
+  "aufloesung": "480p",
+  "kosten": 0.2,
+  "prompt": "At the very start the wooden door in the background swings shut fast and slams into its frame; the bright daylight behind it is cut off and the room becomes darker. The slam shakes the room: the camera jolts a little, fine dust trickles down from the ceiling through the air. Then stillness for a moment. The glass marble at the top of the wooden chute shivers, hesitates, and then slowly starts to roll down the chute towards the lower right, gathering speed, until it leaves the frame. The marble rolls inside the chute the whole time. Photorealistic live-action macro cinematography, real physics, natural weight, continuous single take, no cuts. No text, no extra objects appear; every object keeps its exact shape, size and number."
+ },
+ "t-abreise": {
+  "art": "clip",
+  "model": "alibaba/happywan",
+  "key": "38739d781f291fef",
+  "sekunden": 4,
+  "aufloesung": "480p",
+  "kosten": 0.2,
+  "prompt": "The hands let go of the gloves, reach over to the travelling case on the left and close its lid firmly in one calm movement; the lid falls shut and the hands press the two brass latches down. The gloves and the notebook stay on the table. Only the forearms are ever visible, no face, no body enters the frame. Warm morning light, dust floating in the sunbeam. Slow slide of the camera to the left. Photorealistic live-action macro cinematography, real physics, natural weight, continuous single take, no cuts. No text, no extra objects appear; every object keeps its exact shape, size and number."
+ },
+ "t-haus": {
+  "art": "clip",
+  "model": "alibaba/happywan",
+  "key": "78dcf728cc15ae44",
+  "sekunden": 4,
+  "aufloesung": "480p",
+  "kosten": 0.2,
+  "prompt": "One after another the lit windows of the house go dark, as if someone walked through the rooms and switched off the lamps: first the glow in the dome at the top, then the window high in the tower, then the middle floor window by window, at last the ground floor. Each light switches off abruptly, about every half second, until the whole house is dark. Wind moves the tall grass and the bushes in gusts, mist drifts slowly through the valley, clouds barely move. The house itself stays perfectly rigid. Very slow, steady push-in of the camera. Photorealistic live-action cinematography, real physics, natural weight, continuous single take, no cuts. No text, no extra objects appear; every object keeps its exact shape, size and number."
+ },
+ "stimme-weg-1": {
+  "art": "stimme",
+  "model": "google/gemini-3.8-flash-tts",
+  "key": "",
+  "kosten": 0.006,
+  "geschaetzt": true,
+  "prompt": "Ich bin dann mal weg."
+ },
+ "stimme-weg-2": {
+  "art": "stimme",
+  "model": "google/gemini-3.8-flash-tts",
+  "key": "",
+  "kosten": 0.006,
+  "geschaetzt": true,
+  "prompt": "Ich bin dann mal weg."
+ },
+ "stimme-weg-3": {
+  "art": "stimme",
+  "model": "google/gemini-3.8-flash-tts",
+  "key": "",
+  "kosten": 0.006,
+  "geschaetzt": true,
+  "prompt": "Ich bin dann mal weg."
+ },
+ "stimme-rest-1": {
+  "art": "stimme",
+  "model": "google/gemini-3.8-flash-tts",
+  "key": "",
+  "kosten": 0.006,
+  "geschaetzt": true,
+  "prompt": "Fast fertig. Den Rest schaffst du."
+ },
+ "stimme-rest-2": {
+  "art": "stimme",
+  "model": "google/gemini-3.8-flash-tts",
+  "key": "",
+  "kosten": 0.006,
+  "geschaetzt": true,
+  "prompt": "Fast fertig. Den Rest schaffst du."
+ },
+ "stimme-rest-3": {
+  "art": "stimme",
+  "model": "google/gemini-3.8-flash-tts",
+  "key": "",
+  "kosten": 0.006,
+  "geschaetzt": true,
+  "prompt": "Fast fertig. Den Rest schaffst du."
+ },
+ "musik-1": {
+  "art": "musik",
+  "model": "google/lyria-4",
+  "key": "",
+  "kosten": 0.1,
+  "geschaetzt": true,
+  "prompt": "Opening film of a game about chain-reaction machines: a marble sets off one contraption after another through an old inventor's house, faster and faster, until the chain stops dead one step before the end. D minor, fast 3/4 time felt in one, 205.7 BPM (quarter note), every bar lasts exactly 0.875 seconds, four bars are exactly 3.5 seconds. Constant tempo from the first note to the last, starts on the downbeat at 0:00 without any pickup.\nThe theme is a short turn around the fifth of the key (A, its upper neighbour, back, its lower neighbour, back) in eighth notes that then leaps up to the root D.\n\nTimetable, follow it exactly:\n[0:00.0] 4 bars, attic: a pizzicato bass note on every downbeat, ticking wood, plucked violas on two and three, the theme on a music box. Light, curious, already in full tempo. Chords: Dm | Dm | Gm | A7\n[0:03.5] 4 bars, kitchen: brushes, spoons and teacups join as percussion, pizzicato strings and clarinet play the theme, bouncing. Chords: Dm | Bb | Em7b5 | A7\n[0:07.0] 4 bars, laboratory: marimba and cello ostinato in eighth notes, tremolo strings rise, low timpani on the downbeats, tension growing. Chords: Dm | Dm/C | Bb | A7\n[0:10.5] 4 bars, observatory: the climax, whole orchestra, french horns and violins sing the theme broad and bold, timpani roll, cymbal, glockenspiel. Chords: Gm | Dm/A | Em7b5 | A7\n[0:14.0] 3 bars: everything drops away except a dry staccato of strings and wood that runs downwards like falling dominoes, one hard accent on the downbeat of the third bar at 0:15.75.\n[0:16.6] sudden dead stop. Two seconds of complete silence.\n[0:18.7] a music box alone, very soft and slow, plays the first five notes of the theme, A, B flat, A, G, A, and does not reach the D. It ends open, like a question. Silence. End.\n\nPurely instrumental, absolutely no vocals, no choir, no humming, no speech. Real acoustic instruments recorded close in a warm room, natural dynamics, expressive playing locked to a constant click track. No fade-in, no fade-out, no synthesizers, no sound effects. Warm, dry-humoured, curious, slightly quirky, never childish.\nThe whole recording is only about 23 seconds long."
+ },
+ "musik-2": {
+  "art": "musik",
+  "model": "google/lyria-4",
+  "key": "",
+  "kosten": 0.1,
+  "geschaetzt": true,
+  "prompt": "Opening film of a game about chain-reaction machines: a marble sets off one contraption after another through an old inventor's house, faster and faster, until the chain stops dead one step before the end. D minor, fast 3/4 time felt in one, 205.7 BPM (quarter note), every bar lasts exactly 0.875 seconds, four bars are exactly 3.5 seconds. Constant tempo from the first note to the last, starts on the downbeat at 0:00 without any pickup.\nThe theme is a short turn around the fifth of the key (A, its upper neighbour, back, its lower neighbour, back) in eighth notes that then leaps up to the root D.\n\nTimetable, follow it exactly:\n[0:00.0] 4 bars, attic: a pizzicato bass note on every downbeat, ticking wood, plucked violas on two and three, the theme on a music box. Light, curious, already in full tempo. Chords: Dm | Dm | Gm | A7\n[0:03.5] 4 bars, kitchen: brushes, spoons and teacups join as percussion, pizzicato strings and clarinet play the theme, bouncing. Chords: Dm | Bb | Em7b5 | A7\n[0:07.0] 4 bars, laboratory: marimba and cello ostinato in eighth notes, tremolo strings rise, low timpani on the downbeats, tension growing. Chords: Dm | Dm/C | Bb | A7\n[0:10.5] 4 bars, observatory: the climax, whole orchestra, french horns and violins sing the theme broad and bold, timpani roll, cymbal, glockenspiel. Chords: Gm | Dm/A | Em7b5 | A7\n[0:14.0] 3 bars: everything drops away except a dry staccato of strings and wood that runs downwards like falling dominoes, one hard accent on the downbeat of the third bar at 0:15.75.\n[0:16.6] sudden dead stop. Two seconds of complete silence.\n[0:18.7] a music box alone, very soft and slow, plays the first five notes of the theme, A, B flat, A, G, A, and does not reach the D. It ends open, like a question. Silence. End.\n\nPurely instrumental, absolutely no vocals, no choir, no humming, no speech. Real acoustic instruments recorded close in a warm room, natural dynamics, expressive playing locked to a constant click track. No fade-in, no fade-out, no synthesizers, no sound effects. Warm, dry-humoured, curious, slightly quirky, never childish.\nThe whole recording is only about 23 seconds long."
+ },
+ "murmel-offen'": {
+  "art": "bild",
+  "model": "google/gemini-nano-banana-3",
+  "key": "43c755cfa4639f34",
+  "groesse": [
+   2720,
+   1530
+  ],
+  "kosten": 0.0725745,
+  "prompt": "Edit the reference photograph. Keep camera, framing, room, light, colours and every object exactly as they are, pixel for pixel where possible. The only change: the wooden door in the background now stands about half open, swung inwards on its hinges on the left side, and through the gap one sees nothing but bright, misty early morning light over a soft green garden, which throws a glow onto the door frame and the wall. The wooden chute with its brass edges, the table and everything else stay unchanged. The glass marble on the chute keeps its place, size and its red, white, blue and yellow ribbons inside, but its clear glass is now easy to read: a perfectly round, polished sphere of clear glass with a crisp bright rim, a window reflection on top and a small bright caustic below it. No people. Photorealistic frame from a big-budget feature film, shot on a large-format digital cinema camera, natural film grain, no text, no lettering, no signs, no logos, no watermark."
+ },
+ "t-labor": {
+  "art": "clip",
+  "model": "alibaba/happywan",
+  "key": "e01829029668b9c6",
+  "sekunden": 4,
+  "aufloesung": "480p",
+  "kosten": 0.2,
+  "prompt": "The laser on the left fires: a thin bright red beam shoots out of its lens to the mirror at the back left, jumps from there to the next mirror, and on from mirror to mirror, one segment after the other in quick succession, until it strikes the wick of the candle on the right. The candle bursts into flame. A moment later the fuse at its foot catches fire and a small spark, spitting sparks and trailing white smoke, runs along the fuse on the table towards the left. The mirrors, the laser and the candle never move. Slow push-in of the camera. Photorealistic live-action macro cinematography, real physics, natural weight, continuous single take, no cuts. No text, no extra objects appear; every object keeps its exact shape, size and number."
+ },
+ "e3-tuer-p": {
+  "art": "clip",
+  "model": "alibaba/happywan-prime",
+  "key": "eb315580c5d96cdc",
+  "sekunden": 4,
+  "aufloesung": "1080p",
+  "kosten": 1.12,
+  "prompt": "At the very start the wooden door in the background swings shut fast and slams into its frame; the bright daylight behind it is cut off and the room becomes darker. The slam shakes the room: the camera jolts a little, fine dust trickles down from the ceiling through the air. The glass marble at the top of the wooden chute shivers from the blow, hesitates for half a second, and then starts to roll down the chute towards the lower right, gathering speed, until it leaves the frame. The marble rolls inside the chute the whole time. Photorealistic live-action macro cinematography, real physics, natural weight, continuous single take, no cuts. No text, no extra objects appear; every object keeps its exact shape, size and number."
+ },
+ "e3-tuer": {
+  "art": "clip",
+  "model": "alibaba/happywan",
+  "key": "e2775f27cbabbe0c",
+  "sekunden": 4,
+  "aufloesung": "1080p",
+  "kosten": 0.8,
+  "prompt": "At the very start the wooden door in the background swings shut fast and slams into its frame; the bright daylight behind it is cut off and the room becomes darker. The slam shakes the room: the camera jolts a little, fine dust trickles down from the ceiling through the air. The glass marble at the top of the wooden chute shivers from the blow, hesitates for half a second, and then starts to roll down the chute towards the lower right, gathering speed, until it leaves the frame. The marble rolls inside the chute the whole time. Photorealistic live-action macro cinematography, real physics, natural weight, continuous single take, no cuts. No text, no extra objects appear; every object keeps its exact shape, size and number."
+ },
+ "e1-haus": {
+  "art": "clip",
+  "model": "alibaba/happywan",
+  "key": "10a67ed862209ac4",
+  "sekunden": 4,
+  "aufloesung": "1080p",
+  "kosten": 0.8,
+  "prompt": "One after another the lit windows of the house go dark, as if someone walked through the rooms and switched off the lamps: first the glow in the dome at the top, then the window high in the tower, then the middle floor window by window, at last the ground floor. Each light switches off abruptly, about every half second, until after about three seconds the whole house is dark. The curved shutter of the dome stays open exactly as it is and does not move. Wind moves the tall grass and the bushes in gusts, mist drifts slowly through the valley, clouds barely move. The house itself stays perfectly rigid. Very slow, steady push-in of the camera. Photorealistic live-action cinematography, real physics, natural weight, continuous single take, no cuts. No text, no extra objects appear; every object keeps its exact shape, size and number."
+ },
+ "e2-abreise": {
+  "art": "clip",
+  "model": "alibaba/happywan",
+  "key": "d2d6324524018844",
+  "sekunden": 4,
+  "aufloesung": "1080p",
+  "kosten": 0.8,
+  "prompt": "The hands let go of the gloves, reach over to the travelling case on the left and close its lid firmly in one calm movement; the lid falls shut and the hands press the two brass latches down. The gloves and the notebook stay on the table. Only the forearms are ever visible, no face, no body enters the frame. At the end the closed case, the gloves and the notebook are all in the picture and the hands rest on the case. Warm morning light, dust floating in the sunbeam. The camera stands almost still, only a very slow push-in. Photorealistic live-action macro cinematography, real physics, natural weight, continuous single take, no cuts. No text, no extra objects appear; every object keeps its exact shape, size and number."
+ },
+ "e6-labor": {
+  "art": "clip",
+  "model": "alibaba/happywan",
+  "key": "a8c4f14240c9fb2c",
+  "sekunden": 4,
+  "aufloesung": "1080p",
+  "kosten": 0.8,
+  "prompt": "The laser on the left fires: a thin bright red beam shoots out of its lens to the mirror at the back left, jumps from there to the next mirror, and on from mirror to mirror, one segment after the other in quick succession, until it strikes the wick of the candle on the right. The candle bursts into flame. A moment later the fuse at its foot catches fire and a small spark, spitting sparks and trailing white smoke, runs along the fuse on the table towards the left. The mirrors, the laser and the candle never move. Slow push-in of the camera. Photorealistic live-action macro cinematography, real physics, natural weight, continuous single take, no cuts. No text, no extra objects appear; every object keeps its exact shape, size and number."
+ },
+ "t-kueche": {
+  "art": "clip",
+  "model": "alibaba/happywan",
+  "key": "1adb9007003561c5",
+  "sekunden": 4,
+  "aufloesung": "480p",
+  "kosten": 0.2,
+  "prompt": "With a snap two golden slices of toast pop up out of the chrome toaster, jump a little above it and drop back into the slots, crumbs flying. The brass blades of the table fan start to turn, faster and faster until they blur. The red balloon with its dangling string is caught by the wind and drifts slowly through the picture from right to left in the foreground, bobbing, past the fan and the toaster. The pans on the wall sway a little. Slow slide of the camera to the right. Photorealistic live-action macro cinematography, real physics, natural weight, continuous single take, no cuts. No text, no extra objects appear; every object keeps its exact shape, size and number."
+ },
+ "t-dachboden": {
+  "art": "clip",
+  "model": "alibaba/happywan",
+  "key": "cf002a034805da1a",
+  "sekunden": 4,
+  "aufloesung": "480p",
+  "kosten": 0.2,
+  "prompt": "The glass marble on the right shoots down the wooden rail through the shafts of sunlight, drops off its end onto the raised end of the wooden seesaw, and the seesaw tips over with a thud, its raised end hitting the base while the other end flies up. At that moment the yellow clockwork toy van jolts into motion, the brass key on its roof turning, and drives off to the right towards the camera and out of the frame. Dust swirls in the light. The camera follows the marble with a slow pan to the left. Photorealistic live-action macro cinematography, real physics, natural weight, continuous single take, no cuts. No text, no extra objects appear; every object keeps its exact shape, size and number."
+ },
+ "t-funke": {
+  "art": "clip",
+  "model": "alibaba/happywan",
+  "key": "ee60e431365e3c25",
+  "sekunden": 4,
+  "aufloesung": "480p",
+  "kosten": 0.2,
+  "prompt": "A bright crackling spark races along the burning fuse from the left towards the bundle of red firecrackers, spitting golden sparks and trailing white smoke, its warm light flickering over the table top and the domino stones. The camera glides forward close to the table, past the spark, towards the row of dominoes and the red and cream tin rocket under the open dome full of stars. The dominoes, the firecrackers and the rocket stand completely still. Photorealistic live-action macro cinematography, real physics, natural weight, continuous single take, no cuts. No text, no extra objects appear; every object keeps its exact shape, size and number."
+ },
+ "t-labor2": {
+  "art": "clip",
+  "model": "alibaba/happywan",
+  "key": "6271bb1233d68117",
+  "sekunden": 4,
+  "aufloesung": "480p",
+  "kosten": 0.2,
+  "prompt": "The laser on the left fires: a thin bright red beam shoots out of its lens to the mirror at the back left, jumps from there to the next mirror, and on from mirror to mirror, one segment after the other in quick succession, until it strikes the wick of the candle on the right. The candle bursts into flame. A moment later the fuse at its foot catches fire and a small spark, spitting sparks and trailing white smoke, runs along the fuse on the table towards the left. The mirrors, the laser and the candle never move. Slow push-in of the camera. Photorealistic live-action macro cinematography, real physics, natural weight, continuous single take, no cuts. No text, no extra objects appear; every object keeps its exact shape, size and number."
+ },
+ "dachboden-murmel": {
+  "art": "bild",
+  "model": "google/gemini-nano-banana-3",
+  "key": "b31b2edcf001e4b9",
+  "groesse": [
+   2720,
+   1530
+  ],
+  "kosten": 0.065784,
+  "prompt": "Edit the first reference photograph. Keep camera, framing, attic, sunbeams, rail, seesaw, toy van and everything else exactly as they are, pixel for pixel where possible. The only change: the glass marble lying on the wooden rail at the upper right becomes the marble of the second reference: a round sphere of clear glass with red, white, blue and yellow ribbons inside. Same place, same size, touching the rail, lit by the sun from behind so that its rim glows. Photorealistic frame from a big-budget feature film, shot on a large-format digital cinema camera, natural film grain, no text, no lettering, no signs, no logos, no watermark."
+ },
+ "t-kueche2": {
+  "art": "clip",
+  "model": "alibaba/happywan",
+  "key": "d3e489322fd9495a",
+  "sekunden": 4,
+  "aufloesung": "480p",
+  "kosten": 0.2,
+  "prompt": "Right at the start, with a snap, two golden slices of toast pop up out of the chrome toaster, jump a little above it and drop back into the slots, crumbs flying. The brass blades of the table fan start to turn, faster and faster until they blur. The red balloon with its dangling string is caught by the wind and drifts through the picture from right to left in the foreground, bobbing, until it floats in front of the toaster. The pans on the wall sway a little. The camera stands almost still, only a very slow push-in; toaster, fan and balloon stay in the picture. Photorealistic live-action macro cinematography, real physics, natural weight, continuous single take, no cuts. No text, no extra objects appear; every object keeps its exact shape, size and number."
+ },
+ "e4-dachboden": {
+  "art": "clip",
+  "model": "alibaba/happywan",
+  "key": "4c942c3a2ef88005",
+  "sekunden": 4,
+  "aufloesung": "1080p",
+  "kosten": 0.8,
+  "prompt": "The glass marble on the right shoots down the wooden rail through the shafts of sunlight, drops off its end onto the raised end of the wooden seesaw, and the seesaw tips over with a thud, its raised end hitting the base while the other end flies up. At that moment the yellow clockwork toy van jolts into motion, the brass key on its roof turning, and drives off to the right towards the camera and out of the frame. Dust swirls in the light. The camera follows the marble with a slow pan to the left. Photorealistic live-action macro cinematography, real physics, natural weight, continuous single take, no cuts. No text, no extra objects appear; every object keeps its exact shape, size and number."
+ },
+ "e6-labor2": {
+  "art": "clip",
+  "model": "alibaba/happywan",
+  "key": "086167983cda3258",
+  "sekunden": 4,
+  "aufloesung": "1080p",
+  "kosten": 0.8,
+  "prompt": "The laser on the left fires: a thin bright red beam shoots out of its lens to the mirror at the back left, jumps from there to the next mirror, and on from mirror to mirror, one segment after the other in quick succession, until it strikes the wick of the candle on the right. The candle bursts into flame. A moment later the fuse at its foot catches fire and a small spark, spitting sparks and trailing white smoke, runs along the fuse on the table towards the left. The mirrors, the laser and the candle never move. Slow push-in of the camera. Photorealistic live-action macro cinematography, real physics, natural weight, continuous single take, no cuts. No text, no extra objects appear; every object keeps its exact shape, size and number."
+ },
+ "t-luecke": {
+  "art": "clip",
+  "model": "alibaba/happywan",
+  "key": "e0ecd06bea13978c",
+  "sekunden": 4,
+  "aufloesung": "480p",
+  "kosten": 0.2,
+  "prompt": "A flash and a few sparks from a small explosion just outside the left edge of the picture. The row of wooden domino stones on the left tips over from left to right in a fast wave, one stone after the other, each hitting the next with a click. The last stone of the row falls into the empty gap and lands flat on the table. It does not reach the three stones on the other side of the gap: these three stay upright and do not move at all, and neither do the matchbox and the red and cream tin rocket. After two seconds everything is completely still, only a little smoke drifts away on the left. Slow push-in of the camera that comes to rest. Photorealistic live-action macro cinematography, real physics, natural weight, continuous single take, no cuts. No text, no extra objects appear; every object keeps its exact shape, size and number."
+ },
+ "e7-funke": {
+  "art": "clip",
+  "model": "alibaba/happywan",
+  "key": "8e2f413740358f3d",
+  "sekunden": 4,
+  "aufloesung": "1080p",
+  "kosten": 0.8,
+  "prompt": "A bright crackling spark races along the burning fuse from the left towards the bundle of red firecrackers, spitting golden sparks and trailing white smoke, its warm light flickering over the table top and the domino stones. The camera glides forward close to the table, past the spark, towards the row of dominoes and the red and cream tin rocket under the open dome full of stars. The dominoes, the firecrackers and the rocket stand completely still. Photorealistic live-action macro cinematography, real physics, natural weight, continuous single take, no cuts. No text, no extra objects appear; every object keeps its exact shape, size and number."
+ },
+ "e5-kueche": {
+  "art": "clip",
+  "model": "alibaba/happywan",
+  "key": "aa0b4bca80974ca6",
+  "sekunden": 4,
+  "aufloesung": "1080p",
+  "kosten": 0.8,
+  "prompt": "Right at the start, with a snap, two golden slices of toast pop up out of the chrome toaster, jump a little above it and drop back into the slots, crumbs flying. The brass blades of the table fan start to turn, faster and faster until they blur. The red balloon with its dangling string is caught by the wind and drifts through the picture from right to left in the foreground, bobbing, until it floats in front of the toaster. The pans on the wall sway a little. The camera stands almost still, only a very slow push-in; toaster, fan and balloon stay in the picture. Photorealistic live-action macro cinematography, real physics, natural weight, continuous single take, no cuts. No text, no extra objects appear; every object keeps its exact shape, size and number."
+ },
+ "e8-luecke": {
+  "art": "clip",
+  "model": "alibaba/happywan",
+  "key": "1ce10ac2c8efaafe",
+  "sekunden": 4,
+  "aufloesung": "1080p",
+  "kosten": 0.8,
+  "prompt": "A flash and a few sparks from a small explosion just outside the left edge of the picture. The row of wooden domino stones on the left tips over from left to right in a fast wave, one stone after the other, each hitting the next with a click. The last stone of the row falls into the empty gap and lands flat on the table. It does not reach the three stones on the other side of the gap: these three stay upright and do not move at all, and neither do the matchbox and the red and cream tin rocket. After two seconds everything is completely still, only a little smoke drifts away on the left. Slow push-in of the camera that comes to rest. Photorealistic live-action macro cinematography, real physics, natural weight, continuous single take, no cuts. No text, no extra objects appear; every object keeps its exact shape, size and number."
+ },
+ "stimme-rest-d-1": {
+  "art": "stimme",
+  "model": "google/gemini-3.8-flash-tts",
+  "key": "",
+  "kosten": 0.006,
+  "geschaetzt": true,
+  "prompt": "Fast fertig. Den Rest schaffst du."
+ },
+ "stimme-rest-d-2": {
+  "art": "stimme",
+  "model": "google/gemini-3.8-flash-tts",
+  "key": "",
+  "kosten": 0.006,
+  "geschaetzt": true,
+  "prompt": "Fast fertig. Den Rest schaffst du."
+ },
+ "stimme-rest-d-3": {
+  "art": "stimme",
+  "model": "google/gemini-3.8-flash-tts",
+  "key": "",
+  "kosten": 0.006,
+  "geschaetzt": true,
+  "prompt": "Fast fertig. Den Rest schaffst du."
+ },
+ "stimme-rest-e-1": {
+  "art": "stimme",
+  "model": "google/gemini-3.8-flash-tts",
+  "key": "",
+  "kosten": 0.006,
+  "geschaetzt": true,
+  "prompt": "So. Fast fertig. Und den Rest, den schaffst du."
+ },
+ "stimme-rest-e-2": {
+  "art": "stimme",
+  "model": "google/gemini-3.8-flash-tts",
+  "key": "",
+  "kosten": 0.006,
+  "geschaetzt": true,
+  "prompt": "So. Fast fertig. Und den Rest, den schaffst du."
+ },
+ "stimme-rest-e-3": {
+  "art": "stimme",
+  "model": "google/gemini-3.8-flash-tts",
+  "key": "",
+  "kosten": 0.006,
+  "geschaetzt": true,
+  "prompt": "So. Fast fertig. Und den Rest, den schaffst du."
+ },
+ "stimme-rest-f-1": {
+  "art": "stimme",
+  "model": "google/gemini-3.8-flash-tts",
+  "key": "",
+  "kosten": 0.006,
+  "geschaetzt": true,
+  "prompt": "Ich bin gleich so weit. Fast fertig. Den Rest schaffst du."
+ },
+ "stimme-rest-f-2": {
+  "art": "stimme",
+  "model": "google/gemini-3.8-flash-tts",
+  "key": "",
+  "kosten": 0.006,
+  "geschaetzt": true,
+  "prompt": "Ich bin gleich so weit. Fast fertig. Den Rest schaffst du."
+ },
+ "stimme-rest-f-3": {
+  "art": "stimme",
+  "model": "google/gemini-3.8-flash-tts",
+  "key": "",
+  "kosten": 0.006,
+  "geschaetzt": true,
+  "prompt": "Ich bin gleich so weit. Fast fertig. Den Rest schaffst du."
+ }
+}

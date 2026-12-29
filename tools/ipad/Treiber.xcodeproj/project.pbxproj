@@ -1,0 +1,44 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {};
+	objectVersion = 56;
+	objects = {
+		A00000000000000000000001 /* Project */ = {
+			isa = PBXProject;
+			attributes = { BuildIndependentTargetsInParallel = 1; };
+			buildConfigurationList = A00000000000000000000010;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = de;
+			hasScannedForEncodings = 0;
+			knownRegions = (de, Base);
+			mainGroup = A00000000000000000000002;
+			productRefGroup = A00000000000000000000003;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (A00000000000000000000004);
+		};
+		A00000000000000000000002 = { isa = PBXGroup; children = (A00000000000000000000005, A00000000000000000000003); sourceTree = "<group>"; };
+		A00000000000000000000003 = { isa = PBXGroup; children = (A00000000000000000000006); name = Products; sourceTree = "<group>"; };
+		A00000000000000000000005 = { isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Treiber.swift; sourceTree = "<group>"; };
+		A00000000000000000000006 = { isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = Treiber.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		A00000000000000000000007 = { isa = PBXBuildFile; fileRef = A00000000000000000000005; };
+		A00000000000000000000008 = { isa = PBXSourcesBuildPhase; buildActionMask = 2147483647; files = (A00000000000000000000007); runOnlyForDeploymentPostprocessing = 0; };
+		A00000000000000000000004 /* Treiber */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = A00000000000000000000011;
+			buildPhases = (A00000000000000000000008);
+			buildRules = ();
+			dependencies = ();
+			name = Treiber;
+			productName = Treiber;
+			productReference = A00000000000000000000006;
+			productType = "com.apple.product-type.bundle.ui-testing";
+		};
+		A00000000000000000000020 = { isa = XCBuildConfiguration; name = Debug; buildSettings = { SDKROOT = iphoneos; IPHONEOS_DEPLOYMENT_TARGET = 18.0; SWIFT_VERSION = 5.0; ONLY_ACTIVE_ARCH = YES; }; };
+		A00000000000000000000021 = { isa = XCBuildConfiguration; name = Debug; buildSettings = { PRODUCT_NAME = Treiber; PRODUCT_BUNDLE_IDENTIFIER = "de.was-passiert-dann.treiber"; GENERATE_INFOPLIST_FILE = YES; TARGETED_DEVICE_FAMILY = "1,2"; CODE_SIGNING_ALLOWED = NO; }; };
+		A00000000000000000000010 = { isa = XCConfigurationList; buildConfigurations = (A00000000000000000000020); defaultConfigurationName = Debug; };
+		A00000000000000000000011 = { isa = XCConfigurationList; buildConfigurations = (A00000000000000000000021); defaultConfigurationName = Debug; };
+	};
+	rootObject = A00000000000000000000001;
+}

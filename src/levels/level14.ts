@@ -1,0 +1,45 @@
+import type { LevelDef } from '../sim/types.ts';
+
+export const level14: LevelDef = {
+  n: 14, world: 'labor', title: 'Tauwetter',
+  goalText: 'Bring die Glocke zum Läuten.',
+  story: 'Eis ist die geduldigste Uhr, die ich kenne. Drei Sekunden im Strahl, dann gibt es den Weg frei. Nur aufziehen kann man es nicht.',
+  goal: [{ part: 'glocke', state: 'done' }],
+  fixed: [
+    { id: 'laser', part: 'laser', x: -1.05, y: 0, z: -0.4, yaw: 270, params: { channel: 'rot', dauer: true } },
+    { id: 'startrampe', part: 'rampe', x: -0.7, y: 0, z: 0.35, yaw: 0, params: { groesse: 'klein' } },
+    { id: 'murmel', part: 'murmel', x: -0.8, y: 0.1, z: 0.35, yaw: 0 },
+    { id: 'eis', part: 'eisblock', x: -0.55, y: 0, z: 0.35, yaw: 0 },
+    { id: 'hammer', part: 'pendelhammer', x: -0.15, y: 0, z: -0.1, yaw: 0 },
+    { id: 'filz', part: 'druckplatte', x: 0, y: 0, z: -0.15, yaw: 0, params: { channel: 'blau', gewicht: 0.2 } },
+    { id: 'podest', part: 'podest', x: 0.75, y: 0, z: -0.1, yaw: 0, params: { hoehe: 0.1 } },
+    { id: 'stein1', part: 'domino', x: 0.7, y: 0.1, z: -0.1, yaw: 0 },
+    { id: 'stein2', part: 'domino', x: 0.75, y: 0.1, z: -0.1, yaw: 0 },
+    { id: 'stein3', part: 'domino', x: 0.8, y: 0.1, z: -0.1, yaw: 0 },
+    { id: 'stein4', part: 'domino', x: 0.85, y: 0.1, z: -0.1, yaw: 0 },
+    { id: 'podest2', part: 'podest', x: 1, y: 0, z: -0.05, yaw: 90, params: { hoehe: 0.1 } },
+    { id: 'podest3', part: 'podest', x: 1, y: 0, z: 0.25, yaw: 90, params: { hoehe: 0.1 } },
+    { id: 'kurve', part: 'dominokurve', x: 1.05, y: 0.1, z: -0.1, yaw: 0, params: { richtung: 'rechts' } },
+    { id: 'stein5', part: 'domino', x: 1.05, y: 0.1, z: 0.1, yaw: 270 },
+    { id: 'stein6', part: 'domino', x: 1.05, y: 0.1, z: 0.15, yaw: 270 },
+    { id: 'stein7', part: 'domino', x: 1.05, y: 0.1, z: 0.2, yaw: 270 },
+    { id: 'glocke', part: 'glocke', x: 1.05, y: 0.1, z: 0.3, yaw: 0 },
+  ],
+  inventory: [
+    { part: 'spiegel', count: 2 }, { part: 'eisblock', count: 1 }, { part: 'bande', count: 1 }, { part: 'rampe', count: 1 }, { part: 'kerze', count: 1, params: { an: true } },
+  ],
+  solution: [
+    { part: 'spiegel', x: -1.05, y: 0, z: 0.55, yaw: 45 },
+    { part: 'spiegel', x: -0.55, y: 0, z: 0.55, yaw: 135 },
+    { part: 'eisblock', x: -0.55, y: 0, z: 0.1, yaw: 0 },
+    { part: 'bande', x: 0.05, y: 0, z: 0.35, yaw: 135 },
+    { part: 'rampe', x: 0.45, y: 0, z: -0.1, yaw: 180, params: { groesse: 'klein' } },
+  ],
+  hints: [
+    'Das Licht ist sofort da, die Murmel nicht. Reißt der Faden zu früh, schlägt der Hammer ins Leere.',
+    'Ein Eisblock hält auch Licht auf. Steht ein zweiter im Strahl, hat die Murmel drei Sekunden Zeit bis zur Druckplatte.',
+    'Ein Spiegel vorn links in den Strahl, einer vor das erste Eis, sodass das Licht nach hinten zum Faden läuft. Das zweite Eis dazwischen. Die Bande lenkt die Murmel auf die Druckplatte, und die kleine Rampe führt von dort hinauf zu den Steinen.',
+  ],
+  parParts: 5,
+  camera: { target: [0, 0.08, 0], azimuth: 12, polar: 52, distance: 2.5 },
+};
