@@ -1,8 +1,8 @@
 import { existsSync, readdirSync, readFileSync, statSync } from 'node:fs';
 import { describe, expect, it } from 'vitest';
-import { ERSTE_LADUNG, NEBENBEI, satzVon } from '../src/app/build.ts';
+import { ERSTE_LADUNG, satzVon } from '../src/app/build.ts';
 import { neueTeile, nochNicht } from '../src/app/lieferung.ts';
-import { NUR_MESSLAUF } from '../src/app/verzeichnis.ts';
+import { NEBENBEI, NUR_MESSLAUF } from '../src/app/verzeichnis.ts';
 import { reihenfolge, stufeVon, ZIMMER } from '../src/app/zimmer.ts';
 import { ueberfluessig } from '../src/game/fassung-dateien.ts';
 import { BAND1, GELIEFERT, LEVELS } from '../src/levels/index.ts';

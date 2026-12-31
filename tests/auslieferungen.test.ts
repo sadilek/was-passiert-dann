@@ -88,6 +88,13 @@ class Tablet {
     await this.installiere(v);
     return true;
   }
+  /** Somebody opens this address: what the worker answers with, or null if it leaves that to the server. */
+  oeffne(pfad: string, mode = 'navigate'): Promise<Response> | null {
+    vi.stubGlobal('__DATEIEN__', this.aktiv!.v);
+    let r: Promise<Response> | null = null;
+    this.aktiv!.hoerer['fetch']!({ request: { url: SCOPE + pfad, method: 'GET', mode, headers: new Headers() }, waitUntil: () => {}, respondWith: (x: Promise<Response>) => { r = x; } });
+    return r;
+  }
   /** The game asks for a file; the active worker answers. */
   async hole(pfad: string): Promise<Uint8Array | null> {
     vi.stubGlobal('__DATEIEN__', this.aktiv!.v);
@@ -235,5 +242,14 @@ describe('Auslieferungen hintereinander', () => {
     expect([...server.anfragen].sort()).toEqual(neuIn(alt, neu));
     expect(server.anfragen.some((p) => /-(12|13)\.js$/.test(p))).toBe(false);
     await stimmt(neu);
+  });
+
+  it('Wer das Spiel schon kennt, bekommt trotzdem das Video der README und nicht das Spiel', async () => {
+    const start = server.dateien.get('index.html')!;
+    for (const pfad of ['', '?level=3', 'index.html', 'irgendwas']) expect(new Uint8Array(await (await tablet.oeffne(pfad))!.arrayBuffer()), pfad).toEqual(start);
+    // The page that shows the video asks for it once more, in parts.
+    for (const mode of ['navigate', 'no-cors']) expect(tablet.oeffne('video/was-passiert-dann.mp4', mode)).toBeNull();
+    // From there index.html would not find its own files.
+    expect(tablet.oeffne('gibt/es/nicht')).toBeNull();
   });
 });

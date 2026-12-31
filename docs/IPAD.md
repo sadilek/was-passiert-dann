@@ -517,6 +517,9 @@ npx tsx tools/ipad/mac.ts && npm run heimnetz -- --aus pipeline/cache/ipad/mac -
   einen Service Worker, der nicht antwortet. Weitere Schalter stehen im Kopf der Datei.
   Stand 27.12.2026, alle vier Läufe gleichzeitig auf dem vollen Mac (Last 30 bis 50): 50-mal von 88c420ac118f und zweimal 60 Fassungen,
   kein Hänger, Spielstand jedes Mal unverändert. Gemessen in Chrome; wie Safari auf dem iPad wechselt, ist nicht gemessen.
+- Was neben dem Spiel liegt und nicht dazugehört (`NEBENBEI`: Startbilder, Linkbild, Video der README), überlässt der Service Worker dem
+  Server, ebenso jede Unterseite, die er nicht kennt. Bis zum 31.12.2026 antwortete er dort mit der Startseite: Wer das Spiel schon einmal
+  offen hatte, sah statt des Videos eine kaputte Seite.
 - `?messlauf` fragt zuerst den Server, holt eine neuere Version, wechselt und misst erst dann.
 
 ### Wenn die Grafik verloren geht
@@ -556,7 +559,8 @@ npx tsx tools/ipad/mac.ts && npm run heimnetz -- --aus pipeline/cache/ipad/mac -
   gerade mitkommt, und der goldene Umriss kam obendrauf: eine Maske so groß wie das Bild und dreizehn Abfragen für jeden Bildpunkt.
   Jetzt liegt die Maske als kleines Quadrat um das Teil (`src/render/engine-outline.ts`), und nur dort wird abgefragt. Auf dem Mac
   sank der Aufschlag je Bild in den Levels 1 und 12 von bis zu 0,45 auf rund 0,1 ms, bei 2 bis 4,5 ms Grafikzeit; in Level 60 ging
-  der Unterschied in den Schwankungen unter. Am Gerät ist die Wirkung nicht gemessen.
+  der Unterschied in den Schwankungen unter. Auf dem Pixel
+  schwenkt es seitdem ohne Ruckeln (nach Augenschein, nicht gemessen).
 - Schatten und Vollbild prüft `tools/oeffentlich.ts` (Durchgang „telefon“). Es genügt die Kennung eines Android-Browsers auf dem Mac.
 
 ## Der Tablet-Satz (`npm run tablet`)

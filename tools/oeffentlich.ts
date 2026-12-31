@@ -85,6 +85,12 @@ for (const art of (process.argv.includes('--nur-rechner') ? ['rechner'] : ['rech
   await p2.screenshot({ path: join(bilder, `${art}-5-level14.png`) });
   const reg = await p2.evaluate(async () => { const r = await navigator.serviceWorker.getRegistration(); return [r?.scope, !!r?.active, Object.keys(localStorage)]; });
   sag(reg[0] === SEITE && reg[1] === true, `${art}: Service Worker ${JSON.stringify(reg)}`);
+  // The service worker is there by now, and it must leave the README's video alone.
+  const p3 = await c.newPage();
+  await p3.goto(`${SEITE}video/was-passiert-dann.mp4`).catch((e: Error) => meldungen.push(e.message.split('\n')[0]!));
+  const film = await p3.waitForFunction(() => { const v = document.querySelector('video'); return v && v.readyState > 1 && v.currentTime > 0.5 && [v.videoWidth, v.videoHeight, Math.round(v.duration)]; }, undefined, { timeout: 30_000 }).then((h) => h.jsonValue(), () => null);
+  await p3.screenshot({ path: join(bilder, `${art}-6-video.png`) });
+  sag(film !== null, `${art}: Video der README läuft ${film}`);
   sag(!meldungen.length, `${art}: Konsole ${JSON.stringify([...new Set(meldungen)])}`);
   await b.close();
 }

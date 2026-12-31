@@ -1,6 +1,6 @@
 import type { Geraet } from '../game/geraet.ts';
 import { STELLVERTRETER, TEIL } from './stellvertreter.ts';
-import { antwort, dateienFuer, FERTIG, hashVon, NETZ, NUR_MESSLAUF, speicherName, speicherUrl, verzeichnisVon } from './verzeichnis.ts';
+import { antwort, dateienFuer, FERTIG, hashVon, NEBENBEI, NETZ, NUR_MESSLAUF, speicherName, speicherUrl, verzeichnisVon } from './verzeichnis.ts';
 import type { Verzeichnis } from './verzeichnis.ts';
 
 /*
@@ -92,7 +92,12 @@ sw.addEventListener('fetch', (e) => {
   if (!/^(GET|HEAD)$/.test(request.method) || !url.href.startsWith(scope) || request.headers.has(NETZ)) return;
   let pfad = decodeURIComponent(url.pathname.slice(new URL(scope).pathname.length));
   if (pfad === 'sw.js' || pfad === 'dateien.json' || pfad === 'neu' || pfad.startsWith(NUR_MESSLAUF)) return; // `neu`: emergency exit of tools/heimnetz.ts
-  if (request.mode === 'navigate' && (pfad === '' || !__DATEIEN__.dateien[pfad])) pfad = 'index.html';
+  // Not in the list, but on the server: whoever had played before got the game instead of the README's video.
+  if (NEBENBEI.test(pfad)) return;
+  if (request.mode === 'navigate' && !__DATEIEN__.dateien[pfad]) {
+    if (pfad.includes('/')) return; // index.html would not find its own files from there
+    pfad = 'index.html';
+  }
   const datei = __DATEIEN__.dateien[pfad];
   // The list is complete. The game asks for a few files that need not exist; that must also work without internet.
   if (!datei) {

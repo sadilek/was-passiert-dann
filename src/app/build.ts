@@ -4,7 +4,7 @@ import { join, relative, resolve } from 'node:path';
 import { rolldown } from 'rolldown';
 import { runnerImport } from 'vite';
 import type { Plugin } from 'vite';
-import { NUR_MESSLAUF } from './verzeichnis.ts';
+import { NEBENBEI, NUR_MESSLAUF } from './verzeichnis.ts';
 import type { Satz, Verzeichnis } from './verzeichnis.ts';
 
 /** Limits of GitHub Pages. */
@@ -14,8 +14,6 @@ const GROESSTE = 100e6, ALLES = 1e9;
  * notebook. It must not grow with it. Checked by tests/zimmer.test.ts (without the program) and tools/ipad/mac.ts.
  */
 export const ERSTE_LADUNG = { tablet: 127.8, rechner: 95.9, programm: 6.7 };
-/** Published next to the game, never loaded by it: start pictures (iPadOS fetches them when the app is installed), the picture for links, the README's video. */
-export const NEBENBEI = /^symbole\/(start-|vorschau)|^video\//;
 const WELTEN = ['werkstatt', 'dachboden', 'kueche', 'labor', 'sternwarte'];
 
 /** Not imported directly: the dev server restarts whenever something changes that its configuration imports, and that would be every level. */

@@ -17,6 +17,8 @@ export interface Datei { pfad: string; hash: string; bytes: number }
 export const NETZ = 'x-wpd-netz';
 /** Folder of the build that only `?messlauf` reads: neither kept for playing offline nor part of the version. */
 export const NUR_MESSLAUF = 'tablet-klein/';
+/** Published next to the game, never loaded by it: start pictures (iPadOS fetches them when the app is installed), the picture for links, the README's video. */
+export const NEBENBEI = /^symbole\/(start-|vorschau)|^video\//;
 /** Marks that a version was once completely on the device. */
 export const FERTIG = 'fertig';
 
