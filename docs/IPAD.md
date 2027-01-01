@@ -310,6 +310,18 @@ Spitzen in MB auf dem Mac, ohne den Treiberblock (streng gerechnet, höchstens 2
 
   `speicher.ts --nur tagebuch`, ganzer Grafikprozess auf dem Mac: beim Bandwechsel vorher 381 bis 397 MB durchgehend, jetzt 371 bis 383 und nach rund zehn Sekunden
   332 bis 351. Der Sprung um rund 100 MB, sobald überhaupt Zeichnungen erscheinen, bleibt. Auch ohne Mischmodus, ohne Einblenden und mit eigenen Ebenen je Bild war er da.
+- **Seite erneuern (Absturz am 01.01.2027, 10:51, beim Wechsel von Level 66 zu 67, Fassung `a21c05a43d16`):** Laut Systemprotokoll beendete iPadOS den
+  Grafikprozess bei 300,3 MB (`ActiveSoft 300 MB`, dann `highwater`), gut eine Sekunde nach dem Öffnen. Gewarnt hatte es ihn erst ab 10:49, bei 234 bis 248 MB. Die Seite war seit
+  dem Vorabend offen und rund 137 Minuten bespielt; der Prozess wuchs langsam, und der Levelwechsel gab den Rest. In einer frischen Seite braucht derselbe Wechsel höchstens 209 (Mac).
+  - **Auf dem iPad nachgemessen** (Level 66 im Zeitraffer gestartet und abgebrochen, 118-mal in 3 Minuten): Der Grafikprozess wächst dabei von rund 172 auf 210 MB, die Seite von 700 auf 790.
+    Eine neue Seite bringt den Grafikprozess auf 164 zurück, danach wächst er wieder gleich schnell.
+  - **Es liegt nicht an der Oberfläche:** Ohne jede CSS-Bewegung wuchs er genauso (185 auf 230). Auf dem Mac sah es erst nach der Teileleiste aus, aber dort streuen gleiche Läufe zwischen
+    0 und 60 MB, erst recht, wenn etwas anderes die Grafikkarte benutzt. Solche Vergleiche nur mit mehreren Läufen je Variante und freier Karte glauben.
+  - **Es liegt auch nicht am Spiel:** Nach je 20 Starts und erzwungenem Aufräumen gibt es in Chrome keinen Puffer, keine Textur, keine Bindung und keine Geometrie mehr als vorher. Der Rest
+    bleibt demnach in WebKit liegen; was es ist, steht nicht fest. Nur das Ende der Seite gibt es frei.
+  - **Abhilfe** (`src/app/abnutzung.ts`, nur WebKit auf dem Tablet): Nach 100 Starts oder 45 Minuten öffnet das nächste Level in einer neuen Seite. Nach einer Pause im Hintergrund ab 5 Minuten
+    reicht ein Drittel davon, und wer bei einem einzigen Level bleibt, bekommt sie nach dem Doppelten zwischen zwei Starts. Der Aufbau bleibt, es zählt nicht als Absturz und sieht aus wie ein
+    Zimmerwechsel. Nur der Ton wartet danach auf die nächste Berührung. `?frisch=0` schaltet es ab, `speicher.ts` misst damit. Prüfung: `ui-test.ts --nur erneuern`. Ausgeliefert seit 01.01.2027, 16:25, als `154679a64aa5`.
 - **Unfallprotokoll** (`src/app/vorfall.ts`): Geht die Grafik verloren oder war die Seite plötzlich weg, schickt das Spiel seine letzten 40 Schritte (Level, Start, Seiten im
   Tagebuch) mit Uhrzeit, Fassung und Speicherzahlen an den Rechner, von dem es kommt. Es landet bei den Messungen in `dist-heimnetz/messungen/`, erkennbar am Feld `vorfall`. Höchstens
   zwanzig am Tag, nichts Persönliches, kein fremder Server.
@@ -321,7 +333,8 @@ Spitzen in MB auf dem Mac, ohne den Treiberblock (streng gerechnet, höchstens 2
 - **Direkt auf dem iPad messen:** `npx tsx tools/ipad/ipad-speicher.ts` zeichnet mit Apples Instruments auf, wie groß GPU-Prozess und Seite über die Zeit
   sind, roh und ohne Abzug, und endet mit Strg-C oder nach `--minuten 30`. Das iPad muss am Kabel hängen, entsperrt sein und den
   Entwicklermodus an haben; über WLAN geht es nicht. Ergebnis mit Bild in `pipeline/cache/ipad/geraet/`. Die Aufnahme kennt alle Prozesse des
-  Geräts, deshalb wird sie sofort gelöscht, und nur `com.apple.WebKit.*` bleibt. Es wird einmal je Sekunde gemessen, kürzere Spitzen können fehlen.
+  Geräts, deshalb wird sie sofort gelöscht, und nur `com.apple.WebKit.*` bleibt. Es wird einmal je Sekunde gemessen, kürzere Spitzen können fehlen. **Kurz halten:** 7,5 Minuten unter Last waren 26 GB,
+  und `xctrace` brauchte danach 27 Minuten, bis das Ergebnis da war. Lieber wenige Sekunden vor und nach dem Versuch. Während einer Aufnahme kein `devicectl` benutzen, das trennt die Verbindung.
 - „Gerät messen“ kennt den Prozess nicht, aber was ihn füllt: Es zeigt je Raum die meisten gleichzeitig offenen Befehlspuffer (rot
   ab 17) und Shadermodule (rot ab 41).
 - Wer die Oberfläche ändert: `filter`, `backdrop-filter`, Blenden über den ganzen Bildschirm und Bilder, die nicht genau in ihrer Größe gezeigt

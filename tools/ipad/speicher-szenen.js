@@ -1,7 +1,15 @@
 // Runs in the page before the game does (tools/ipad/speicher.ts, which puts SZENE and OPT in front) and tells the meter
 // what the game is busy with. The names of the phases are what the table shows.
 const phase = (name) => webkit.messageHandlers.phase.postMessage(name);
-const warte = (s) => new Promise((r) => setTimeout(r, s * 1000));
+// While the display of the Mac sleeps, WebKit lets the clock of a page tick once a second and asks for no pictures, and then
+// nothing grows that does grow on a tablet. A worker keeps its pace.
+const wecker = new Map(), uhr = new Worker(URL.createObjectURL(new Blob(['onmessage = ({ data: [nr, ms] }) => setTimeout(() => postMessage(nr), ms)'])));
+let weckNr = 0;
+uhr.onmessage = ({ data }) => { const f = wecker.get(data); wecker.delete(data); f?.(); };
+const nach = (f, ms) => { wecker.set(++weckNr, f); uhr.postMessage([weckNr, ms]); return weckNr; };
+window.setTimeout = (f, ms = 0, ...a) => nach(() => f(...a), ms);
+window.clearTimeout = (nr) => { wecker.delete(nr); };
+const warte = (s) => new Promise((r) => nach(r, s * 1000));
 const bis = async (f, s, was) => {
   for (const ende = performance.now() + s * 1000; performance.now() < ende; await warte(0.05)) if (f()) return;
   throw new Error(`${was}: nicht innerhalb von ${s} s`);
@@ -14,12 +22,14 @@ if (!OPT.transient) {
 }
 
 // With the display asleep nobody calls for new pictures, and what the graphics card does not use for a while no longer counts.
+// OPT.takt: milliseconds between two pictures instead of the pace of the display, to see in minutes what takes hours.
 const bild = window.requestAnimationFrame.bind(window);
+let gerufen = 0;
 window.requestAnimationFrame = (f) => {
   let da = false;
   const einmal = (t) => { if (!da) { da = true; f(t); } };
-  setTimeout(() => einmal(performance.now()), 50);
-  return bild(einmal);
+  nach(() => einmal(performance.now()), OPT.takt || (performance.now() - gerufen > 1000 ? 16 : 50));
+  return bild((t) => { gerufen = performance.now(); einmal(t); });
 };
 
 /** Phases may lie inside each other: the innermost counts, and when it ends the outer one goes on. */
@@ -106,6 +116,7 @@ if (SZENE === 'messlauf') {
     await warte(2);
   }
   if (SZENE === 'kind') return kind(g);
+  if (SZENE === 'leck') return leck(g);
   if (SZENE === 'wechsel') {
     // Like „Gerät messen“ and back: every time a new page in the same window. What the old one leaves behind adds up.
     const n = Number(sessionStorage.getItem('speicher.wechsel') ?? 0), url = new URL(location.href);

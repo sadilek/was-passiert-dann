@@ -1875,6 +1875,44 @@ const TESTS: Record<string, () => Promise<void>> = {
     }
   },
 
+  /** After long play the page is replaced by a new one, and nobody loses anything by it. */
+  async erneuern() {
+    const p = await Player.open('&level=1&geraet=tablet', { width: 1366, height: 1024 });
+    const worn = (starts: number) => p.page.evaluate((n) => {
+      Object.assign(window, { __alt: true });
+      Object.assign((window.__game.app as unknown as { wear: object }).wear, { starts: n });
+    }, starts);
+    const fresh = async (n: number) => {
+      await p.page.waitForFunction(() => !(window as unknown as { __alt?: boolean }).__alt && window.__game?.ready, undefined, { timeout: 60_000 });
+      await p.ready(n);
+    };
+    await p.drag(await p.tray(0), await p.pixel(0.1, 0, 0));
+    await worn(40);
+    const back = (minutes: number) => p.page.evaluate((m) => {
+      Object.assign((window.__game.app as unknown as { wear: object }).wear, { weg: Date.now() - m * 60_000 });
+      document.dispatchEvent(new Event('visibilitychange'));
+    }, minutes);
+    await back(1);
+    await p.page.waitForTimeout(900);
+    check(await p.page.evaluate(() => '__alt' in window), 'nach einer Minute Pause bleibt die Seite');
+    await back(6);
+    await fresh(1);
+    check((await p.parts()).length === 1, 'nach langer Pause kommt eine neue Seite, und das Teil liegt noch da');
+    await worn(100);
+    await p.page.evaluate(() => void window.__game.app!.openLevel(2));
+    await fresh(2);
+    check(await p.page.evaluate(() => !localStorage.getItem('wpd.verlust') && window.__game.app!.save.data.current === 2), 'nach vielen Starts öffnet Level 2 in einer neuen Seite, und das zählt nicht als Absturz');
+    await p.drag(await p.tray(0), await p.pixel(0.1, 0, 0));
+    await worn(199);
+    await p.page.evaluate(() => window.__game.start());
+    await p.page.waitForTimeout(700);
+    check(await p.page.evaluate(() => '__alt' in window), 'im Lauf bleibt die Seite');
+    await p.page.evaluate(() => window.__game.session.reset());
+    await fresh(2);
+    check((await p.parts()).length === 1, 'wer sehr lange an einem Level sitzt, bekommt sie zwischen zwei Starts, mit seinem Aufbau');
+    await p.close();
+  },
+
   /** Ten plans on a page have to be easy to hit and to be seen whole, on every tablet and either way up. */
   async zehn() {
     for (const [width, height] of [[1366, 1024], [1024, 1366], [1194, 834], [834, 1194], [1133, 744], [744, 1133], [1280, 720]] as const) {

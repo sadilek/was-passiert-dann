@@ -1,5 +1,6 @@
+import { Abnutzung, LANGE } from '../app/abnutzung.ts';
 import { ladeWenn } from '../app/index.ts';
-import { hier } from '../app/rueckkehr.ts';
+import { hier, neuLaden } from '../app/rueckkehr.ts';
 import { spur } from '../app/vorfall.ts';
 import { geraet } from '../game/geraet.ts';
 import { allParts, cardOf, getPart, goalMet, hasPart } from '../sim/index.ts';
@@ -278,7 +279,11 @@ export class App {
       this.buildPose = this.buildPose && this.seat();
     });
     window.addEventListener('pagehide', () => this.save.flush());
-    document.addEventListener('visibilitychange', () => document.hidden && this.save.flush());
+    document.addEventListener('visibilitychange', () => {
+      if (document.hidden) this.save.flush();
+      const due = this.wear.hintergrund(document.hidden);
+      if (due && !this.busy && !this.projector && !anyPageOpen() && this.card.hidden && !engine.recovering) void this.renew(this.mode === 'titel' ? null : this.session.level.n);
+    });
     window.addEventListener('hashchange', () => void this.openLink());
     matchMedia('(prefers-reduced-motion: reduce)').addEventListener('change', () => this.applySettings());
   }
@@ -378,6 +383,30 @@ export class App {
 
   // ---------------------------------------------------------------- scenes
 
+  private wear = new Abnutzung();
+  /**
+   * Goes to a level (0 = building freely, null = title) in a new page, see src/app/abnutzung.ts. The curtain closes first, as
+   * for a change of rooms, and the loading page is made of the same paper.
+   */
+  private async renew(n: number | null): Promise<void> {
+    this.token++;
+    this.busy = true;
+    this.bench.cancel();
+    stopTale();
+    spur('Neue Seite');
+    this.veil.replaceChildren();
+    this.veil.classList.add('zu');
+    await wait(420);
+    hier(n);
+    // A level in the address would win over the place to come back to.
+    const to = new URL(location.href);
+    to.searchParams.delete('level');
+    history.replaceState(null, '', to);
+    this.save.flush();
+    neuLaden();
+    await new Promise(() => {});
+  }
+
   /** Room change behind a curtain with the room's name; without a change nothing is covered. */
   private async enter(world: WorldId): Promise<boolean> {
     const mine = ++this.token;
@@ -459,6 +488,7 @@ export class App {
   }
 
   async openTitle(): Promise<void> {
+    if (this.wear.faellig()) return this.renew(null);
     // The player's own latest machine is the best title picture there is.
     const last = Object.entries(this.save.data.levels).filter(([n, r]) => r.solution?.length && this.progress.exists(Number(n)))
       .map(([n, r]) => ({ l: this.levels.find((x) => x.n === Number(n))!, parts: r.solution! })).at(-1);
@@ -532,6 +562,7 @@ export class App {
   async openLevel(n: number): Promise<void> {
     const l = this.levels.find((x) => x.n === n);
     if (!l) return;
+    if (this.wear.faellig()) return this.renew(n);
     if (!(await this.enter(l.world))) return;
     this.show('level');
     hier(n);
@@ -557,6 +588,7 @@ export class App {
   }
 
   async openSandbox(m?: { world: WorldId; parts: Draft[]; name?: string }): Promise<void> {
+    if (!m && this.wear.faellig()) return this.renew(0);
     const box = m ?? this.save.data.sandbox;
     if (!(await this.enter(box.world))) return;
     this.show('frei');
@@ -706,9 +738,11 @@ export class App {
     }
     const run = p !== 'build';
     if (p !== 'won') spur(p === 'run' ? 'Start' : 'Aufbau');
+    if (p === 'run') this.wear.start();
     this.root.toggleAttribute('data-lauf', run);
     this.hud.state(!run ? 'start' : this.replay !== null ? 'ende' : 'aufbau');
     if (!run) {
+      if (this.wear.faellig(LANGE) && !this.busy) return void this.renew(this.session.level.n);
       this.redraw();
       this.hud.done([]);
       this.hud.say(null);
@@ -1543,6 +1577,7 @@ export class App {
 
   /** Call once per frame, after engine.render(): overlays then sit exactly on the picture just drawn. */
   frame(dt: number): void {
+    this.wear.frame(dt);
     const s = this.session;
     const build = this.building();
     // A part that stands fixed counts as selected while its slip is open.

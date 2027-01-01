@@ -16,6 +16,7 @@ import { drawing, loadDrawings } from './ui/pictures.ts';
  *   &film=1       with ?dev&ui=1: also show the opening film on the first start
  *   &level=3      skip the title and open this level        &alle=1  every level is unlocked
  *   ?variante=pur another edition, if its files are there (src/game/variante.ts)
+ *   ?frisch=0     never replaces the page by a new one after long play (src/app/abnutzung.ts)
  *   ?messlauf     measures this device room by room and shows one page of results (src/app/messlauf.ts)
  */
 const query = new URLSearchParams(location.search);

@@ -105,6 +105,8 @@ final class Fuehler: NSObject, WKScriptMessageHandler {
 let umgebung = ProcessInfo.processInfo.environment
 let fuehler = umgebung["WPD_MESSUNG"].map { Fuehler($0) }
 setvbuf(stdout, nil, _IOLBF, 0)
+/// The system slows down whoever has no window in front.
+let wach = ProcessInfo.processInfo.beginActivity(options: [.userInitiated, .latencyCritical], reason: "Messung")
 let app = NSApplication.shared
 app.setActivationPolicy(.accessory)
 let ohr = Ohr(), config = WKWebViewConfiguration()

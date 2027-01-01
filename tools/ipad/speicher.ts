@@ -20,6 +20,9 @@
  * direkt    the level right away, without a title before it, as after a loss but in a fresh browser; only when asked for
  * messlauf  ?messlauf from beginning to end
  * kind      a child plays level 1 to 4 and mostly builds, --minuten 20 (speicher-kind.js); raw sizes over time, only when asked for
+ * leck      one thing over and over at many times the pace, --tun start (or ruhe, kurz, level), --minuten 2, --level 66: what does it
+ *           leave behind? --css '<rules>' tries out a remedy, --neu opens the page anew at the end; only when asked for. The same run
+ *           varies by up to 60 MB, more while something else uses the graphics card: repeat it before believing it
  * wechsel   a level, then the page is opened anew, five times over: does the old page give everything back?
  * tagebuch  a level right away, then the notebook on top of it while shaders wait: volume to volume, page by page, closed, twice over
  * dauer     all levels several times, to see whether anything keeps growing; half an hour and more, only when asked for
@@ -60,6 +63,7 @@ const SZENEN: Record<string, { level: number[]; kurz?: boolean; frist: number }>
   spiel: { level: gross, frist: 150 + 50 * gross.length }, eilig: { level: gewaehlt?.slice(0, 3) ?? [13, 4, 19], frist: 300 }, alle: { level: [...alleLevels, alleLevels[0]!], kurz: true, frist: 100 + 30 * alleLevels.length },
   film: { level: [], frist: 200 }, verlust: { level: [gross.at(-1)!], frist: 240 }, direkt: { level: [gross.at(-1)!], frist: 120 }, messlauf: { level: [], frist: 900 },
   kind: { level: gewaehlt ?? [1, 2, 3, 4], frist: Number(opt('minuten', '20')) * 60 + 300 },
+  leck: { level: gewaehlt ?? [66], frist: Number(opt('minuten', '2')) * 80 + 240 },
   wechsel: { level: gewaehlt ?? [30, 120], frist: 90 * 5 },
   tagebuch: { level: gewaehlt ?? [9], frist: 240 },
   dauer: { level: Array.from({ length: oft }, (_, i) => alleLevels[i % alleLevels.length]!), kurz: true, frist: 40 * oft },
@@ -129,11 +133,11 @@ const { port } = server.httpServer!.address() as { port: number };
 const version = entwurf ? 'Entwurf' : /"version":"(\w+)"/.exec(readFileSync(join(dist, 'dateien.json'), 'utf8'))?.[1];
 const alles: Record<string, Phase[]> = {};
 let schlecht = 0;
-for (const szene of opt('nur', Object.keys(SZENEN).filter((s) => !['dauer', 'kind', 'direkt'].includes(s)).join(',')).split(',')) {
+for (const szene of opt('nur', Object.keys(SZENEN).filter((s) => !['dauer', 'kind', 'leck', 'direkt'].includes(s)).join(',')).split(',')) {
   const { level, kurz = false, frist } = SZENEN[szene]!;
   const skript = join(tmp, `${szene}.js`), messung = join(tmp, `${szene}.txt`);
-  writeFileSync(skript, `${opt('dazu') && readFileSync(opt('dazu'), 'utf8')}\n{const SZENE = ${JSON.stringify(szene)}, OPT = ${JSON.stringify({ level, kurz, runden: 5, transient: a.includes('--transient'), minuten: Number(opt('minuten', '20')), nur: opt('tun') && opt('tun').split(',') })};\n${readFileSync(join(hier, 'speicher-szenen.js'), 'utf8')}\n${szene === 'kind' ? readFileSync(join(hier, 'speicher-kind.js'), 'utf8') : ''}}`);
-  const url = `http://127.0.0.1:${port}/?geraet=tablet&stumm&sw=0${szene === 'messlauf' ? '&messlauf=neu' : '&alle=1'}${szene === 'direkt' ? `&level=${level[0]}` : ''}${entwurf ? '&entwurf' : ''}`;
+  writeFileSync(skript, `${opt('dazu') && readFileSync(opt('dazu'), 'utf8')}\n{const SZENE = ${JSON.stringify(szene)}, OPT = ${JSON.stringify({ level, kurz, runden: 5, transient: a.includes('--transient'), minuten: Number(opt('minuten', szene === 'leck' ? '2' : '20')), nur: opt('tun') && opt('tun').split(','), takt: szene === 'leck' ? 8 : 0, css: opt('css'), neu: a.includes('--neu') })};\n${readFileSync(join(hier, 'speicher-szenen.js'), 'utf8')}\n${['kind', 'leck'].includes(szene) ? readFileSync(join(hier, `speicher-${szene}.js`), 'utf8') : ''}}`);
+  const url = `http://127.0.0.1:${port}/?geraet=tablet&stumm&sw=0&frisch=0${szene === 'messlauf' ? '&messlauf=neu' : '&alle=1'}${szene === 'direkt' ? `&level=${level[0]}` : ''}${entwurf ? '&entwurf' : ''}`;
   const r = await laufe([url, resolve(`.shots/ipad/speicher-${szene}.png`), '!!document.documentElement.dataset.speicher',
     'document.documentElement.dataset.speicher'], { WPD_MESSUNG: messung, WPD_SKRIPT: skript, WPD_FRIST: String(frist), ...(a.includes('--aufstellung') ? { WPD_AUFSTELLUNG: '1' } : {}) });
   const phasen = lies(messung), am = phasen.reduce((x, y) => (y.spitze > x.spitze ? y : x));
@@ -149,7 +153,7 @@ for (const szene of opt('nur', Object.keys(SZENEN).filter((s) => !['dauer', 'kin
       console.log(`  Die Seite wächst mit jedem Wechsel: ${ruhe.map((m) => m.toFixed(0)).join(', ')} MiB, erlaubt ist das ${MEHR}-Fache`);
     }
   }
-  if (szene === 'kind') {
+  if (szene === 'kind' || szene === 'leck') {
     kindBericht(messung);
     if (!ok) schlecht++;
     continue;
